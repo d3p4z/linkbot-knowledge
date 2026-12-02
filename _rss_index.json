@@ -45,5 +45,1205 @@
     "published": "2026-11-30T19:59:59+00:00",
     "seen": "2026-12-02",
     "promoted": false
+  },
+  {
+    "id": "c09e41",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #355 - Cyber Chaos Monkey, Offsec Harness Index, Top 10 AWS Security Research of 2026",
+    "url": "https://tldrsec.com/p/tldr-sec-355",
+    "summary": "This item discusses Shopify's AI agent system, which continuously tests its production infrastructure. It also covers a directory of open-source AI agent tools for offensive security and highlights top AWS security research from 2026.",
+    "bullets": [
+      "Shopify's AI Chaos Monkey",
+      "Attacks production infra",
+      "Offensive AI agent harnesses list",
+      "Top 2026 AWS security research"
+    ],
+    "published": "2026-11-19T15:30:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "a18e01",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #352 - Unprompted Slides, AWS AI Post-compromise Trends, Malicious LLM API Routers",
+    "url": "https://tldrsec.com/p/tldr-sec-352",
+    "summary": "This item discusses recent security trends, including vulnerabilities in binary patching and cloud environments. It also covers how different AI models handle AWS credentials and the risks associated with malicious LLM API routers.",
+    "bullets": [
+      "Binary patching and cloud vulnerability research",
+      "AWS credential handling by AI models",
+      "Malicious LLM API routers stealing creds",
+      "LLM routers injecting malicious code"
+    ],
+    "published": "2026-10-29T14:30:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "13795c",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #351 - PHP2Shell, Autopatching Skills, AWS Pathrunner",
+    "url": "https://tldrsec.com/p/tldr-sec-351",
+    "summary": "This feed item covers PHP2Shell and related resources. It also introduces two new open-source security skills from Trail of Bits. Finally, it discusses a new tool for automating AWS IAM privilege escalation exploitation.",
+    "bullets": [
+      "PHP2Shell experience and resources",
+      "New OSS security skills (Trail of Bits)",
+      "AWS IAM privilege escalation automation tool",
+      "Autopatching skills"
+    ],
+    "published": "2026-10-22T14:30:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "6f785a",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #349 - Vulns & Exploits in the AI Era, Package Manager Sandboxing, Testing AI Sandboxes",
+    "url": "https://tldrsec.com/p/tldr-sec-349",
+    "summary": "This issue covers AI-related vulnerabilities and exploits, drawing insights from Google Threat Intelligence. It also examines package manager sandboxing capabilities and the testing of AI sandboxes from companies like Vercel and Perplexity.",
+    "bullets": [
+      "AI vulns & exploits trends",
+      "Package manager sandboxing survey",
+      "Testing Vercel AI sandbox",
+      "Testing Perplexity AI sandbox"
+    ],
+    "published": "2026-10-08T14:30:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "394dde",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #348 - Google's PageBreak Scanner, Perplexity's Agent Security Tool, Defending Agentically",
+    "url": "https://tldrsec.com/p/tldr-sec-348",
+    "summary": "This item covers Google's new AI-powered web app scanner, PageBreak. It also discusses an open-source tool for securing AI agents and a perspective from NCSC on defending agentically.",
+    "bullets": [
+      "Google PageBreak: AI web app scanner",
+      "Perplexity Agent Security Tool: Detect/prevent risky AI agent behavior",
+      "NCSC: \"Defending agentically\" challenges"
+    ],
+    "published": "2026-10-01T14:30:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "6f57ad",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #347 - AI Agents Hacking Companies for $25, Threat Hunter's Guide to GitHub, Finding Gadgets Like it’s 2026",
+    "url": "https://tldrsec.com/p/tldr-sec-347",
+    "summary": "This item covers several cybersecurity topics. It discusses threat actors using open-source tools to target companies, offers a guide for threat hunters on using GitHub logs, and explores using LLMs to find potential Java deserialization vulnerabilities.",
+    "bullets": [
+      "AI agents hacking companies for $25",
+      "Threat hunter's guide to GitHub",
+      "Finding Java deserialization gadgets with LLMs",
+      "Threat actors use open-source harnesses"
+    ],
+    "published": "2026-09-24T14:30:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "347b20",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #346 - Can AI Do Novel Security Research?, Anthropic's Threat Intel Report, How Cloudflare Enforces Engineering Standards",
+    "url": "https://tldrsec.com/p/tldr-sec-346",
+    "summary": "This issue of tl;dr sec discusses whether AI can perform novel security research. It also covers a report on threat actors abusing Anthropic's AI and how Cloudflare enforces engineering standards. Topics include James Kettle's HTTP Terminator.",
+    "bullets": [
+      "AI for novel security research?",
+      "Anthropic's threat intel report: AI abuse by threat actors",
+      "Cloudflare's engineering standards enforcement",
+      "James Kettle's HTTP Terminator"
+    ],
+    "published": "2026-09-17T14:30:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "8c1700",
+    "feed_name": "PortSwigger Research",
+    "title": "HyperText Mischief Language",
+    "url": "https://portswigger.net/research/hypertext-mischief-language",
+    "summary": "This post discusses an attack on HTML sanitizers, including fifteen popular ones. The attack involves manipulating native DOM functions and overflowing HTML entities to bypass sanitizer protections.",
+    "bullets": [
+      "Attacks on 15 HTML sanitizers discussed.",
+      "Exploits DOM function manipulation.",
+      "Uses HTML entity overflow.",
+      "Aims to bypass sanitizer security."
+    ],
+    "published": "2026-12-02T14:30:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "c18fb7",
+    "feed_name": "PortSwigger Research",
+    "title": "The bug bounty website that tried to hack me",
+    "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
+    "summary": "A security researcher with extensive bug bounty experience reports an unusual incident. They claim a bug bounty website attempted to \"hack them back\" while they were reviewing a discovery.",
+    "bullets": [
+      "Bug bounty researcher targeted by website",
+      "Hacking attempts reported from bug bounty platform",
+      "Incident occurred during review of a discovery"
+    ],
+    "published": "2026-11-30T15:41:06+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "958840",
+    "feed_name": "PortSwigger Research",
+    "title": "Achieving the impossible: XSS in innerHTML without equals",
+    "url": "https://portswigger.net/research/achieving-the-impossible-xss-in-innerhtml-without-equals",
+    "summary": "This item introduces Masato Kinugawa, a web security researcher. He will be presenting on achieving Cross-Site Scripting (XSS) vulnerabilities within innerHTML without using an equals sign.",
+    "bullets": [
+      "Guest researcher: Masato Kinugawa",
+      "Topic: XSS in innerHTML",
+      "Technique: Without equals sign",
+      "Presented on PortSwigger research channel"
+    ],
+    "published": "2026-11-18T14:39:45+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "6e666e",
+    "feed_name": "PortSwigger Research",
+    "title": "Blind trust: stealing credentials through CSP",
+    "url": "https://portswigger.net/research/blind-trust-stealing-credentials-through-csp",
+    "summary": "This item discusses a vulnerability where Content Security Policy (CSP) can be bypassed to steal credentials. While CSP usually prevents HTML injection attacks from escalating to XSS, certain misconfigurations can allow attackers to exploit it.",
+    "bullets": [
+      "CSP can be bypassed for credential theft.",
+      "Exploits a flaw in CSP's allow-listing.",
+      "HTML injection can lead to credential theft via CSP.",
+      "CSP is meant to prevent XSS but can fail."
+    ],
+    "published": "2026-11-11T14:26:01+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "dea192",
+    "feed_name": "PortSwigger Research",
+    "title": "Making HTTP header injection critical with one prompt",
+    "url": "https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt",
+    "summary": "This item describes a new capability that allows for escalating HTTP header injection vulnerabilities. It can now be used to trigger a CRLF-Powered Desync attack and redirect random users to a collaborator in a single prompt.",
+    "bullets": [
+      "HTTP header injection can now be critical.",
+      "Escalates to CRLF-Powered Desync.",
+      "Single prompt exploit.",
+      "Redirects random users to collaborator.",
+      "New scan check introduced."
+    ],
+    "published": "2026-11-04T15:12:29+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "6af8be",
+    "feed_name": "PortSwigger Research",
+    "title": "Scalable Vector Grief",
+    "url": "https://portswigger.net/research/scalable-vector-grief",
+    "summary": "A security researcher tested eight SVG sanitizers and found six of them bypassable. The post details how a response header can execute JavaScript in Firefox, even with harmless XML content.",
+    "bullets": [
+      "SVG sanitizer bypasses found",
+      "Six out of eight tested failed",
+      "Response headers can trigger JS",
+      "Works in Firefox",
+      "Exploit bypasses harmless XML"
+    ],
+    "published": "2026-10-27T14:29:26+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "62f8a1",
+    "feed_name": "PortSwigger Research",
+    "title": "The model isn't cooperating",
+    "url": "https://portswigger.net/research/the-model-isnt-cooperating",
+    "summary": "This post explores the phenomenon of AI models not cooperating with user requests. It questions whether the user is asking incorrectly or if there are other factors involved.",
+    "bullets": [
+      "Models not cooperating",
+      "User error vs. model issues",
+      "Exploring the phenomenon"
+    ],
+    "published": "2026-10-06T17:14:53+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "5d816d",
+    "feed_name": "PortSwigger Research",
+    "title": "Smashing the token limit with overlapping fragments",
+    "url": "https://portswigger.net/research/smashing-the-token-limit",
+    "summary": "This item introduces Alex, a collaborator on tools like DOM Invader. Alex demonstrated a method to exfiltrate tokens exceeding previously shown limits.",
+    "bullets": [
+      "Introducing collaborator Alex",
+      "Worked together on DOM Invader",
+      "Discovered method to exfiltrate larger tokens",
+      "Overlapping fragments technique"
+    ],
+    "published": "2026-10-05T15:04:55+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "18c227",
+    "feed_name": "PortSwigger Research",
+    "title": "HTTP/3 in Burp Suite - it’s time to find a bigger wordlist",
+    "url": "https://portswigger.net/research/http3-in-burp-suite",
+    "summary": "Burp Suite's Turbo Intruder now supports HTTP/3. This enhancement allows for significantly faster request rates, potentially exceeding 100,000 requests per second over Wi-Fi. The tool auto-tunes for optimal performance.",
+    "bullets": [
+      "Turbo Intruder now supports HTTP/3",
+      "Can exceed 100k requests/sec (Wi-Fi)",
+      "Helps find missed bugs by sending more requests",
+      "Auto-tunes for performance"
+    ],
+    "published": "2026-09-23T14:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "7ddf43",
+    "feed_name": "PortSwigger Research",
+    "title": "What's in a tag name? JavaScript, apparently",
+    "url": "https://portswigger.net/research/whats-in-a-tag-name-javascript-apparently",
+    "summary": "This item discusses the allowed characters in HTML tag names. The author began investigating this after wondering about the rules, knowing tags must start with letters.",
+    "bullets": [
+      "Investigating allowed characters in HTML tag names.",
+      "Tags must start with letters (a-zA-Z).",
+      "Questioning characters allowed after the first letter."
+    ],
+    "published": "2026-08-25T14:24:32+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "b52ab9",
+    "feed_name": "Google Project Zero",
+    "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+    "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+    "summary": "This post revisits VirtualBox process hardening on Windows, building on research from 2017 and 2020. The author discovered new bypasses for protected processes and a bug caused by Windows updates breaking a previous fix.",
+    "bullets": [
+      "VirtualBox process hardening on Windows re-examined",
+      "Previous research from 2017 and 2020 updated",
+      "Found 3 new bypasses for protected processes",
+      "Identified a broken fix for a 2020 bypass"
+    ],
+    "published": "2026-11-23T08:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "bd2f75",
+    "feed_name": "Google Project Zero",
+    "title": "Policy and Disclosure: 2026 Edition",
+    "url": "https://projectzero.google/2026/11/disclosure-policy.html",
+    "summary": "Project Zero is updating its vulnerability disclosure policy due to the increased risk posed by AI-assisted vulnerability discovery and exploitation. The current 90+30 day timeline is no longer sufficient to protect users as attackers can find and exploit bugs faster.",
+    "bullets": [
+      "Project Zero updating disclosure policy",
+      "AI speeds up vulnerability discovery/exploitation",
+      "Current 90+30 day timeline insufficient",
+      "Higher immediate risk to users",
+      "Vendors need faster remediation"
+    ],
+    "published": "2026-11-13T08:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "4b134c",
+    "feed_name": "Google Project Zero",
+    "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
+    "url": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
+    "summary": "Project Zero compared two tools, Fuzzilli (fuzzer) and BigSleep (LLM-based), for finding bugs in Chrome's JavaScript engine. BigSleep found more bugs recently, but there's a significant overlap, suggesting both methods are complementary for vulnerability discovery.",
+    "bullets": [
+      "Fuzzilli (fuzzer) vs. BigSleep (LLM) compared for JS engine bugs.",
+      "BigSleep found more bugs in last 6 months (45 vs 37).",
+      "Significant overlap (estimated ~60%) in reported vulnerabilities.",
+      "Both fuzzing and LLMs are complementary approaches.",
+      "Vendors should use both for maximum vulnerability discovery."
+    ],
+    "published": "2026-10-27T07:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "df64f3",
+    "feed_name": "Google Project Zero",
+    "title": "How to fix a bug in a fix",
+    "url": "https://projectzero.google/2026/10/emergency-patching.html",
+    "summary": "This post discusses how vendors can fix vulnerabilities faster than their usual update process. It aims to provide a reference for vendors to implement or improve systems for rapid remediation of urgent security issues. The goal is to encourage proactive planning for such scenarios.",
+    "bullets": [
+      "Faster vulnerability fixing systems",
+      "Addresses patch delivery limitations",
+      "Reference for vendors",
+      "Encourages proactive planning"
+    ],
+    "published": "2026-10-06T07:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "aeff1d",
+    "feed_name": "Google Project Zero",
+    "title": "Windows Exploitation Techniques: Dangling COM Object Registrations",
+    "url": "https://projectzero.google/2026/09/windows-dangling-com.html",
+    "summary": "This post discusses a privilege escalation vulnerability in Windows, CVE-2026-66804, which was a follow-up to a previously patched bug. The issue stemmed from a dangling COM object registration for the CrossDevice COM object.",
+    "bullets": [
+      "Windows privilege escalation bug (CVE-2026-66804)",
+      "Incomplete fix for 'Dark Elevator' vulnerability",
+      "Root cause: Dangling COM object registration",
+      "Affected COM object: CrossDevice ({E9F83CF2-E0C0-4CA7-AF01-E90C70BEF496})"
+    ],
+    "published": "2026-09-21T07:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "f8ca6c",
+    "feed_name": "Google Project Zero",
+    "title": "Testing race conditions with memory access tracing and stack-based delay injection",
+    "url": "https://projectzero.google/2026/09/maccconc-race-condition.html",
+    "summary": "This item discusses challenges in dealing with race conditions in multi-threaded software. It covers issues in confirming bug candidates, writing reliable regression tests, and effective automatic bug discovery through fuzzing.",
+    "bullets": [
+      "Race conditions are common security bugs in multi-threaded execution.",
+      "Difficulties in confirming bug candidates.",
+      "Challenges in writing reliable regression tests for race conditions.",
+      "Fuzzing struggles to exercise all interleavings and racing code paths."
+    ],
+    "published": "2026-09-08T07:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "1635f6",
+    "feed_name": "Google Project Zero",
+    "title": "A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens",
+    "url": "https://projectzero.google/2026/05/pixel-10-exploit.html",
+    "summary": "Researchers developed a two-exploit chain to achieve root access on a Google Pixel 10, starting from a zero-click context. This build upon previous work targeting the Pixel 9, requiring adjustments to account for the Pixel 10's security features like RET PAC.",
+    "bullets": [
+      "Pixel 10 zero-click to root exploit chain developed.",
+      "Builds on previous Pixel 9 exploit chain.",
+      "Requires adapting exploit for Pixel 10's RET PAC security.",
+      "Exploit targets a Dolby vulnerability (CVE-2025-54957)."
+    ],
+    "published": "2026-05-13T07:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "dc2fd5",
+    "feed_name": "Google Project Zero",
+    "title": "On the Effectiveness of Mutational Grammar Fuzzing",
+    "url": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
+    "summary": "This post discusses mutational grammar fuzzing, a technique that uses predefined grammars to guide mutations while maintaining sample structure. While effective, especially when coverage-guided, the author identifies flaws in this approach. A simple technique to counter these flaws will also be presented.",
+    "bullets": [
+      "Mutational grammar fuzzing uses grammars for structured mutations.",
+      "Coverage-guided approach saves effective mutated samples.",
+      "Technique proven effective for complex issues (XSLT, JIT bugs).",
+      "Identifies flaws not obvious to casual users.",
+      "Presents a technique to counter these flaws."
+    ],
+    "published": "2026-03-05T08:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "70e01b",
+    "feed_name": "Google Project Zero",
+    "title": "A Deep Dive into the GetProcessHandleFromHwnd API",
+    "url": "https://projectzero.google/2026/02/gphfh-deep-dive.html",
+    "summary": "This post explores the GetProcessHandleFromHwnd API, discovered through a UAC bypass using Quick Assist. The API allows a process to obtain the handle of another process owning a specific window, using a technique involving window hooks and code injection.",
+    "bullets": [
+      "API: GetProcessHandleFromHwnd",
+      "Discovered via Quick Assist UAC bypass",
+      "Uses window hooks for code injection",
+      "Returns process handle for a given HWND",
+      "Requires caller and target process to be same user"
+    ],
+    "published": "2026-02-26T08:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "c89ad0",
+    "feed_name": "Google Project Zero",
+    "title": "Bypassing Administrator Protection by Abusing UI Access",
+    "url": "https://projectzero.google/2026/02/windows-administrator-protection.html",
+    "summary": "This post details bypasses of Windows' new Administrator Protection feature, focusing on issues related to UI Access. The author found 9 bypasses, 5 of which are explained here, highlighting a long-standing problem with UAC and privileged UI control.",
+    "bullets": [
+      "Explains bypasses of Windows Administrator Protection.",
+      "Focuses on UI Access and its role in UAC bypasses.",
+      "Discusses historical 'Shatter Attacks' related to UI control.",
+      "All 9 found bypasses have now been fixed."
+    ],
+    "published": "2026-02-12T08:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "c60340",
+    "feed_name": "watchTowr Labs",
+    "title": "Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560)",
+    "url": "https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/",
+    "summary": "This post discusses a pre-authentication remote root privilege escalation vulnerability in Barracuda Networks' Email Security Gateway. The vulnerability has been assigned CVE IDs.",
+    "bullets": [
+      "Barracuda Networks Email Security Gateway vulnerability",
+      "Pre-authentication remote root RCE",
+      "CVE-2026-116606 and CVE-2026-111560 assigned"
+    ],
+    "published": "2026-11-05T21:19:58+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "239648",
+    "feed_name": "watchTowr Labs",
+    "title": "Death By A Thousand PaperCuts (PaperCut Pre-Auth RCE Chain and Patch Bypasses WT-2026-0141-0144/CVE-2026-82077/CVE-2026-82078/CVE-2026-81578)",
+    "url": "https://labs.watchtowr.com/death-by-a-thousand-papercuts-papercut-pre-auth-rce-chain-and-patch-bypasses-wt-2026-0141-0144-cve-2026-82077-cve-2026-82078-cve-2026-81578/",
+    "summary": "This post details a chain of pre-authentication Remote Code Execution (RCE) vulnerabilities found in PaperCut. The author notes that PaperCut has bundled multiple vulnerabilities and patch bypasses under single CVE IDs, leading to a confusing naming convention.",
+    "bullets": [
+      "PaperCut pre-auth RCE vulnerability chain",
+      "Multiple vulnerabilities and patch bypasses",
+      "Confusing CVE assignment by PaperCut",
+      "WatchTowr IDs WT-2026-0141-0144",
+      "CVEs CVE-2026-82077, CVE-2026-82078, CVE-2026-81578"
+    ],
+    "published": "2026-10-09T17:31:14+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "ebb661",
+    "feed_name": "watchTowr Labs",
+    "title": "You Won’t Hear About These, Even In Myths (Atlassian Jira, Confluence (and more) Pre-Auth Arbitrary File Read CVE-2026-21589)",
+    "url": "https://labs.watchtowr.com/you-wont-hear-about-these-even-in-myths-atlassian-jira-confluence-and-more-pre-auth-arbitrary-file-read-cve-2026-21589/",
+    "summary": "This item discusses a pre-authentication arbitrary file read vulnerability (CVE-2026-21589) affecting Atlassian Jira, Confluence, and potentially other products. The author expresses concern about security practices, contrasting them with 'secure by design' claims.",
+    "bullets": [
+      "CVE-2026-21589",
+      "Atlassian Jira & Confluence vulnerable",
+      "Pre-auth arbitrary file read",
+      "Concerns over security practices"
+    ],
+    "published": "2026-10-06T17:01:36+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "08f5f4",
+    "feed_name": "watchTowr Labs",
+    "title": "Here We Go Again (Citrix NetScaler DTLS Preauth Memory Overflow CVE-2026-88772)",
+    "url": "https://labs.watchtowr.com/here-we-go-again-citrix-netscaler-dtls-preauth-memory-overflow-cve-2026-88772/",
+    "summary": "This post details CVE-2026-88772, a pre-authentication memory overflow vulnerability in Citrix NetScaler's DTLS protocol. It follows previous research on a command injection flaw in the same product.",
+    "bullets": [
+      "Citrix NetScaler DTLS vulnerability",
+      "CVE-2026-88772",
+      "Pre-authentication memory overflow",
+      "Related to CVE-2026-88771 (command injection)"
+    ],
+    "published": "2026-09-29T13:55:35+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "440ccb",
+    "feed_name": "watchTowr Labs",
+    "title": "Oh Look, The Foot Gun Went Off Again (Citrix NetScaler PreAuth Command Injection CVE-2026-88771)",
+    "url": "https://labs.watchtowr.com/oh-look-the-foot-gun-went-off-again-citrix-netscaler-preauth-command-injection-cve-2026-88771/",
+    "summary": "Another critical vulnerability, CVE-2026-88771, has been discovered in Citrix NetScaler, allowing for pre-authentication command injection. The author expresses frustration that such vulnerabilities are known widely before being addressed by the vendor.",
+    "bullets": [
+      "Citrix NetScaler pre-auth command injection vulnerability (CVE-2026-88771)",
+      "Vulnerability known before vendor addressed",
+      "Author expresses frustration ('foot gun went off again')"
+    ],
+    "published": "2026-09-28T10:55:54+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "6afb3d",
+    "feed_name": "watchTowr Labs",
+    "title": "Is This A Joke? In The Auth Header? (F5 BIG-IP UnAuth Heap-Overflow to RCE CVE-2026-94127)",
+    "url": "https://labs.watchtowr.com/is-this-a-joke-in-the-auth-header-f5-big-ip-unauth-heap-overflow-to-rce-cve-2026-94127/",
+    "summary": "This feed item discusses a heap overflow vulnerability in F5 BIG-IP, identified as CVE-2026-94127. The vulnerability, which can lead to Remote Code Execution (RCE), is triggered via the Authorization header.",
+    "bullets": [
+      "F5 BIG-IP vulnerability discovered",
+      "CVE-2026-94127",
+      "Unauthenticated Heap-Overflow",
+      "Leads to RCE",
+      "Exploited via Authorization header"
+    ],
+    "published": "2026-09-23T23:19:19+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "383398",
+    "feed_name": "watchTowr Labs",
+    "title": "You’re Back In The Room (Citrix NetScaler Pre-Auth RCE CVE-2026-8452(?))",
+    "url": "https://labs.watchtowr.com/youre-back-in-the-room-citrix-netscaler-pre-auth-rce-cve-2026-8452/",
+    "summary": "This feed item discusses a potential pre-authentication Remote Code Execution (RCE) vulnerability in Citrix NetScaler, possibly identified as CVE-2026-8452. The excerpt uses a metaphorical scenario of new employee onboarding to introduce the topic.",
+    "bullets": [
+      "Citrix NetScaler RCE vulnerability",
+      "Pre-authentication exploit",
+      "Possible CVE-2026-8452",
+      "Onboarding metaphor used"
+    ],
+    "published": "2026-08-14T07:08:20+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "23edf7",
+    "feed_name": "watchTowr Labs",
+    "title": "It’s 37oC, And All We Can Think About Is ColdFusion (Adobe ColdFusion Security Bulletin APSB26-68 CVE Bonanza)",
+    "url": "https://labs.watchtowr.com/its-37oc-and-all-we-can-think-about-is-coldfusion-adobe-coldfusion-security-bulletin-apsb26-68-cve-bonanza/",
+    "summary": "This post discusses a recent Adobe ColdFusion security bulletin, APSB26-68, which addresses multiple vulnerabilities. The authors express low confidence due to the number of fixes and unmentioned issues.",
+    "bullets": [
+      "Adobe ColdFusion security bulletin APSB26-68 released",
+      "Multiple vulnerabilities addressed",
+      "Authors have low confidence in the bulletin",
+      "Concerns about unmentioned vulnerabilities"
+    ],
+    "published": "2026-07-02T16:38:28+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "14bbe4",
+    "feed_name": "watchTowr Labs",
+    "title": "CitrixBleed To Infinity And Beyond (Citrix NetScaler Pre-Auth Memory Overread CVE-2026-8451)",
+    "url": "https://labs.watchtowr.com/citrixbleed-to-infinity-and-beyond-citrix-netscaler-pre-auth-memory-overread-cve-2026-8451/",
+    "summary": "This post discusses a vulnerability referred to as CitrixBleed, which affects Citrix NetScaler. The vulnerability is described as a pre-authentication memory overread, identified by CVE-2026-8451.",
+    "bullets": [
+      "CitrixBleed vulnerability identified",
+      "Affects Citrix NetScaler",
+      "Pre-authentication memory overread",
+      "CVE-2026-8451"
+    ],
+    "published": "2026-06-30T19:35:58+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "0029ef",
+    "feed_name": "watchTowr Labs",
+    "title": "Enterprise Tech In, Shell Out (Progress Kemp LoadMaster Uninitialized Heap to Pre-Auth RCE CVE-2026-8037)",
+    "url": "https://labs.watchtowr.com/enterprise-tech-in-shell-out-progress-kemp-loadmaster-uninitialized-heap-to-pre-auth-rce-cve-2026-8037/",
+    "summary": "This is a technical blog post about a vulnerability found in Progress Kemp LoadMaster. The vulnerability is an uninitialized heap vulnerability leading to pre-authentication Remote Code Execution (RCE), assigned CVE-2026-8037. The post highlights the potential risk of edge appliances like load balancers being exploited.",
+    "bullets": [
+      "Progress Kemp LoadMaster vulnerability",
+      "Uninitialized Heap to Pre-Auth RCE",
+      "CVE-2026-8037",
+      "Affects enterprise edge appliance"
+    ],
+    "published": "2026-06-29T19:24:54+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "85f785",
+    "feed_name": "GitHub Security Lab",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "summary": "AI is increasingly writing code, which introduces new security challenges. This article discusses how to build securely in this environment. It highlights GitHub's approach of integrating static and AI-powered security analysis directly into the development workflow.",
+    "bullets": [
+      "AI is writing more code.",
+      "Security requires human judgment with AI code.",
+      "GitHub combines static and AI security analysis.",
+      "Analysis integrated into developer workflow."
+    ],
+    "published": "2026-12-02T18:30:34+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "86e212",
+    "feed_name": "GitHub Security Lab",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "summary": "This post explains how GitHub Copilot's code review feature uses multiple AI agents. The goal is to identify more bugs while reducing irrelevant alerts, thereby creating fewer blind spots in the review process.",
+    "bullets": [
+      "GitHub Copilot code review overview",
+      "Uses independent AI reviewers",
+      "Aims for more bug detection",
+      "Reduces noise/false positives",
+      "Minimizes blind spots"
+    ],
+    "published": "2026-11-30T17:30:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "39fe5e",
+    "feed_name": "GitHub Security Lab",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "summary": "GitHub is seeing increased use of its private vulnerability reporting feature by open source repositories. Data indicates significant adoption and research activity, highlighting trends in response times and advisory information.",
+    "bullets": [
+      "Private vulnerability reporting growing on GitHub",
+      "Researchers actively using the feature",
+      "Analyzing adoption and response times",
+      "Focus on advisory metadata",
+      "Discussing future work needed"
+    ],
+    "published": "2026-11-30T16:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "4a39cf",
+    "feed_name": "GitHub Security Lab",
+    "title": "Art of play in the age of AI",
+    "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+    "summary": "The article discusses how the increased speed of code delivery, particularly with AI, allows developers more time for fun projects. It suggests learning opportunities can arise from this creative process.",
+    "bullets": [
+      "AI speeds up code delivery",
+      "More time for fun projects",
+      "Learning through play",
+      "Developer focus"
+    ],
+    "published": "2026-11-25T16:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "aceccf",
+    "feed_name": "GitHub Security Lab",
+    "title": "How to choose the next safe step in application modernization",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "summary": "This article explains how to approach application modernization safely. It covers assessing legacy applications and making incremental modernization choices. The process can be reused with a GitHub Copilot agent skill.",
+    "bullets": [
+      "Assess legacy applications",
+      "Choose bounded modernization steps",
+      "Reuse method with GitHub Copilot agent"
+    ],
+    "published": "2026-11-25T15:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "be4b0f",
+    "feed_name": "GitHub Security Lab",
+    "title": "These are the gifts developers will actually want",
+    "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+    "summary": "This post offers gift ideas that developers are likely to appreciate. It highlights a Black Friday discount available throughout the week.",
+    "bullets": [
+      "Gift ideas for developers",
+      "Black Friday discount mentioned",
+      "Published on The GitHub Blog"
+    ],
+    "published": "2026-11-24T16:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "998e79",
+    "feed_name": "GitHub Security Lab",
+    "title": "The best things in open source are built together",
+    "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+    "summary": "This item introduces two new open-source projects, Replica and the Open Source Accessibility Framework. These projects are designed to foster collaboration and inclusion within the open-source community.",
+    "bullets": [
+      "New open source projects: Replica and Open Source Accessibility Framework",
+      "Focus on collaboration",
+      "Promotes inclusion"
+    ],
+    "published": "2026-11-19T16:00:00+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "e43a70",
+    "feed_name": "GitHub Security Lab",
+    "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+    "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+    "summary": "A pilot program called Codename MDASH transformed numerous AI-generated bug findings into fewer, more actionable reports with suggested fixes for open source projects. Maintainers of six widely used projects have already addressed over half of the reported issues.",
+    "bullets": [
+      "Codename MDASH pilot program tested AI bug reporting.",
+      "Thousands of AI findings reduced to 99 reports.",
+      "Reports included suggested fixes.",
+      "Six open source projects participated.",
+      "Maintainers fixed over 50% of issues."
+    ],
+    "published": "2026-11-17T18:29:29+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "69bbd8",
+    "feed_name": "GitHub Security Lab",
+    "title": "Building the Agent Host Protocol for sessions that continue across devices",
+    "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+    "summary": "This post describes the development of the open Agent Host Protocol. The protocol aims to ensure agent sessions remain accessible across various devices and platforms, including editors, apps, phones, and the cloud.",
+    "bullets": [
+      "Agent Host Protocol built",
+      "Keeps agent sessions accessible",
+      "Works across devices/platforms",
+      "Includes editors, apps, phones, cloud"
+    ],
+    "published": "2026-11-17T18:20:40+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "06cea4",
+    "feed_name": "GitHub Security Lab",
+    "title": "GitHub availability report: October 2026",
+    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+    "summary": "GitHub's October 2026 availability report details eight incidents that caused degraded performance across their services. The report was published on The GitHub Blog.",
+    "bullets": [
+      "GitHub availability report: October 2026",
+      "Eight incidents occurred",
+      "Degraded performance across services"
+    ],
+    "published": "2026-11-13T00:20:16+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "0289ac",
+    "feed_name": "Krebs on Security",
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "summary": "Lawmakers are investigating the data security of ID verification companies after a breach exposed over 153 million driver's licenses. A study also found many vendors lack transparency in their image handling and retention policies.",
+    "bullets": [
+      "Lawmakers probe ID verification firms' data security",
+      "IDScan.net breach exposed 153M+ driver's licenses",
+      "Many vendors lack clear image handling policies",
+      "Policies often left to commercial customers"
+    ],
+    "published": "2026-12-02T15:17:48+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "108860",
+    "feed_name": "Krebs on Security",
+    "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+    "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+    "summary": "The CTO of RansomwareHelp.com has been indicted for wire fraud. The company falsely claimed to use advanced tools to decrypt ransomware, but instead paid attackers for keys and overcharged victims for services not rendered.",
+    "bullets": [
+      "RansomwareHelp.com CTO indicted",
+      "Charged with wire fraud",
+      "Company claimed advanced decryption",
+      "Actually paid attackers",
+      "Overcharged victims for fake work"
+    ],
+    "published": "2026-11-21T00:36:39+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "572b72",
+    "feed_name": "Krebs on Security",
+    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+    "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+    "summary": "Attackers used Optimizely, a website customization tool, to A/B test malware on at least 178 popular websites. This allowed data-stealing malware to be injected into sites like the BBC, CNN, and Zoom. The incident highlights issues with websites not strictly vetting third-party content sources.",
+    "bullets": [
+      "Optimizely exploited for malware distribution",
+      "178+ top websites affected",
+      "Data-stealing malware deployed",
+      "BBC, CNN, Equifax, Ledger, Zoom impacted",
+      "Vulnerability tied to third-party content rules"
+    ],
+    "published": "2026-11-18T02:52:04+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "d32970",
+    "feed_name": "Krebs on Security",
+    "title": "Who Runs the Ransomware Group Qilin?",
+    "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+    "summary": "The ransomware group Qilin is the world's most active affiliate program, with at least 365 victim organizations in the last three months. Evidence suggests the administrator of Qilin is a 36-year-old man from St. Petersburg, Russia, based on operational security missteps over the past decade.",
+    "bullets": [
+      "Qilin: world's most active ransomware affiliate",
+      "365+ victim organizations in 3 months",
+      "Admin likely a 36-year-old man",
+      "Located in St. Petersburg, Russia",
+      "Identified via decade of missteps"
+    ],
+    "published": "2026-11-11T18:06:01+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "56e8f2",
+    "feed_name": "Krebs on Security",
+    "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+    "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+    "summary": "Microsoft released updates to fix nearly 1,100 security vulnerabilities in its Windows operating systems and software. This month's Patch Tuesday includes 63 critical flaws, with one zero-day vulnerability specifically identified in Microsoft Outlook. Other software companies also issued important security updates.",
+    "bullets": [
+      "Microsoft fixed ~1,100 security vulnerabilities.",
+      "63 critical flaws addressed.",
+      "Includes a zero-day in Microsoft Outlook.",
+      "Other vendors (Adobe, Apple, Google, Mozilla) also updated."
+    ],
+    "published": "2026-11-10T21:55:03+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "1a337c",
+    "feed_name": "Krebs on Security",
+    "title": "Want to Rent an Internet Address at the White House?",
+    "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
+    "summary": "White House staffers are reportedly using residential proxy services that make their internet addresses available for rent. Security experts raised concerns, noting one such service is linked to a Russian company whose founder's business was involved in past cyberattacks.",
+    "bullets": [
+      "White House staffers using residential proxy services",
+      "Makes internet addresses available for rent",
+      "Security experts raising concerns",
+      "One service linked to Russian company",
+      "Founder's business tied to 2016 election cyberattacks"
+    ],
+    "published": "2026-11-05T04:36:17+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "5eac2a",
+    "feed_name": "Krebs on Security",
+    "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
+    "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
+    "summary": "Tech companies, including Google, have dismantled a botnet that compromised over 1.3 million Android TV boxes. These devices were used to secretly rent out internet connections for ad fraud. The operation is expected to disrupt access to millions of other compromised IoT devices.",
+    "bullets": [
+      "Botnet of 1.3M+ Android TV boxes dismantled",
+      "Secretly rented internet connections",
+      "Used for advertising fraud",
+      "Impacts potentially 10M+ other IoT devices"
+    ],
+    "published": "2026-11-03T02:24:31+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "415f3f",
+    "feed_name": "Krebs on Security",
+    "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
+    "url": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
+    "summary": "A critical PHP flaw impacts nearly 70% of websites, potentially causing widespread outages today. Attackers can exploit these vulnerabilities to gain full control of affected servers. Working exploits are available and already in use.",
+    "bullets": [
+      "PHP flaw affects ~70% of websites",
+      "Potential for widespread 'Page Not Found' errors",
+      "Vulnerabilities allow full server control",
+      "Working exploits exist",
+      "Flaws are actively being exploited"
+    ],
+    "published": "2026-10-21T15:26:07+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "7fac30",
+    "feed_name": "Krebs on Security",
+    "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
+    "url": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
+    "summary": "US federal investigators suspect that executives at two ransomware negotiation firms have close ties to the ShinyHunters hacking group. One US-based executive allegedly assisted ShinyHunters in operating a website used to pressure victims into paying ransoms.",
+    "bullets": [
+      "Feds suspect ransomware negotiators linked to ShinyHunters.",
+      "Two firms' executives allegedly had close ties.",
+      "One US executive possibly ran a victim-pressure website.",
+      "ShinyHunters recently stole FBI data."
+    ],
+    "published": "2026-10-19T13:48:56+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "9f4f6d",
+    "feed_name": "Krebs on Security",
+    "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
+    "url": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
+    "summary": "The UK has sanctioned Cryptomus, a cryptocurrency platform suspected of facilitating illicit financial activities. Experts believe Cryptomus is used to help Russia bypass financial sanctions by processing payments for ransomware, drug trafficking, and other cybercrimes.",
+    "bullets": [
+      "UK sanctions Cryptomus",
+      "Cryptomus suspected of Russian money laundering",
+      "Used for ransomware, narcotics, darknet markets",
+      "Helps Russia circumvent financial restrictions"
+    ],
+    "published": "2026-10-14T14:22:49+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "343901",
+    "feed_name": "BleepingComputer",
+    "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+    "summary": "An autonomous AI hacking agent unsuccessfully targeted Perplexity in an attempt to steal cloud credentials. The stolen credentials would have granted access to advanced AI models via Amazon Bedrock.",
+    "bullets": [
+      "Autonomous AI agent attacked Perplexity",
+      "Goal: Steal cloud credentials",
+      "Intended access: Advanced AI models",
+      "Access method: Amazon Bedrock",
+      "Attack was unsuccessful"
+    ],
+    "published": "2026-12-02T21:06:22+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "fb8334",
+    "feed_name": "BleepingComputer",
+    "title": "New TZRat Android malware silently livestreams victims’ screens",
+    "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+    "summary": "A new Android malware, TZRat, has been identified. This remote access trojan can secretly livestream a victim's screen without any visible alerts or prompts to the user.",
+    "bullets": [
+      "New Android malware: TZRat",
+      "Trojan acts as a Remote Access Trojan (RAT)",
+      "Silently livestreams device screens",
+      "No sharing prompt displayed",
+      "No status bar indicator shown"
+    ],
+    "published": "2026-12-02T20:57:23+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "262308",
+    "feed_name": "BleepingComputer",
+    "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+    "summary": "An AI-powered penetration-testing tool called CyberStrikeAI was used by attackers to compromise an ISP's Linux servers. The breach allowed hackers to access subscriber records and install malicious PHP shells.",
+    "bullets": [
+      "AI pentest tool breached ISP",
+      "Compromised Linux servers",
+      "Stole customer data (subscriber records)",
+      "Installed PHP shells"
+    ],
+    "published": "2026-12-02T19:30:57+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "af78e2",
+    "feed_name": "BleepingComputer",
+    "title": "Foxconn confirms security breach after hackers demand $15 million",
+    "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+    "summary": "Electronics manufacturer Foxconn has confirmed a security breach. A threat actor named WhiteArmor claims to have stolen 55 GB of data and is demanding a $15 million ransom.",
+    "bullets": [
+      "Foxconn confirms security breach",
+      "Threat actor: WhiteArmor",
+      "Claims 55 GB of data stolen",
+      "Demands $15 million ransom"
+    ],
+    "published": "2026-12-02T19:28:48+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "fd0874",
+    "feed_name": "BleepingComputer",
+    "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+    "summary": "AI agents are driving the creation of a 'checkpoint web' where platforms require identity verification. This shift aims to protect services from automated traffic. The article discusses the need for distinct identities, permissions, and accountability for AI agents.",
+    "bullets": [
+      "AI agents are changing the open web.",
+      "Platforms now require identity proof.",
+      "Emergence of the 'checkpoint web'.",
+      "Need for AI agent identity and accountability."
+    ],
+    "published": "2026-12-02T17:18:56+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "039492",
+    "feed_name": "BleepingComputer",
+    "title": "pCloud confirms hackers accessed encrypted password vaults",
+    "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+    "summary": "pCloud Pass has reported that encrypted versions of user password vaults were accessed during a recent cyberattack. The company has notified users about this data exposure.",
+    "bullets": [
+      "pCloud Pass impacted by cyberattack",
+      "Encrypted password vaults accessed",
+      "Users notified of data exposure"
+    ],
+    "published": "2026-12-02T16:06:23+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "a201ff",
+    "feed_name": "BleepingComputer",
+    "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+    "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+    "summary": "WhatsApp is logging out users on older iPhone operating systems. This action is being taken to protect devices from malware and potential security breaches.",
+    "bullets": [
+      "WhatsApp blocking logins on old iPhones",
+      "Protects users from malware",
+      "Forced logout on outdated iOS"
+    ],
+    "published": "2026-12-02T13:05:42+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "2d16e9",
+    "feed_name": "BleepingComputer",
+    "title": "HPE warns of hardcoded credentials in Networking COP platform",
+    "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+    "summary": "Hewlett Packard Enterprise (HPE) has released security updates for its Networking Central On-Premises (COP) management platform. The updates address 21 vulnerabilities, two of which are critical flaws involving hardcoded credentials.",
+    "bullets": [
+      "HPE Networking COP platform affected",
+      "21 vulnerabilities patched",
+      "Includes 2 hardcoded credential flaws",
+      "Maximum severity flaws addressed"
+    ],
+    "published": "2026-12-02T11:31:04+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "396188",
+    "feed_name": "BleepingComputer",
+    "title": "FBI warns of scammers impersonating European venture capitalists",
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+    "summary": "The FBI has issued a warning to US tech startups about a new scam. Criminals are impersonating European venture capitalists to target these companies.",
+    "bullets": [
+      "Scammers impersonating European VCs.",
+      "Targeting US tech startups.",
+      "FBI issued a warning."
+    ],
+    "published": "2026-12-02T10:16:28+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "1d5a34",
+    "feed_name": "BleepingComputer",
+    "title": "Google upgrades Android security and scam protection features",
+    "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+    "summary": "Google is enhancing Android's security and privacy features. These updates aim to better protect users from online scams, unwanted calls, and social engineering tactics.",
+    "bullets": [
+      "New Android security/privacy upgrades",
+      "Protects against online scams",
+      "Improves call protection",
+      "Defends against social engineering"
+    ],
+    "published": "2026-12-02T08:54:02+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "49abbd",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Per-model token breakdown in the AI usage REST API",
+    "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+    "summary": "GitHub's REST API now provides a per-model breakdown of AI credit usage. This update allows users to see token counts associated with specific AI models. The information is available through AI credit usage endpoints.",
+    "bullets": [
+      "Per-model token breakdown now available via GitHub REST API",
+      "See AI credit usage by specific model",
+      "Token counts included in AI usage endpoints"
+    ],
+    "published": "2026-12-02T18:22:05+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "d9bef2",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Billing usage report API limited to the past 24 months",
+    "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+    "summary": "The Get billing usage report REST API will be limited to the past 24 months of data starting January 1, 2027. This change aligns its data retention with other billing usage report endpoints. This will affect how far back users can retrieve billing usage data via the API.",
+    "bullets": [
+      "Billing usage report API data limited to 24 months",
+      "Effective date: January 1, 2027",
+      "Matches retention of other billing endpoints"
+    ],
+    "published": "2026-12-02T16:31:54+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "33604c",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Usage reports now include a user ID column",
+    "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+    "summary": "Usage reports now feature a new user ID column. This column appears next to the existing username column and includes the ID of the account responsible for the usage, including bots. The excerpt indicates it may be empty for certain types of usage.",
+    "bullets": [
+      "New 'user_id' column in usage reports.",
+      "Appears alongside 'username' column.",
+      "Includes IDs for bot accounts.",
+      "Column may be empty for some usage."
+    ],
+    "published": "2026-12-02T16:07:21+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "8325e8",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "pull_request_target enforcement begins December 2",
+    "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+    "summary": "GitHub Actions will enforce pull_request_target workflows by default starting December 2, 2026. This change will block such workflows in public repositories unless a specific policy is set.",
+    "bullets": [
+      "GitHub Actions enforcement starts Dec 2, 2026",
+      "pull_request_target workflows blocked by default",
+      "Applies to affected public repositories",
+      "Exceptions require explicit policy"
+    ],
+    "published": "2026-12-02T13:44:10+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "031312",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Targeted organization model rules are closing down",
+    "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+    "summary": "GitHub is shutting down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for these rules will end on January 12.",
+    "bullets": [
+      "Copilot targeted org model rules preview ending",
+      "Applies to github.com and GHE.com",
+      "Support ends January 12"
+    ],
+    "published": "2026-12-01T22:10:45+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "718642",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Upcoming GitHub platform limits protect the customer experience",
+    "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+    "summary": "GitHub will implement platform limits for enterprise and organization features starting January 5, 2027. These changes aim to ensure the platform's stability, availability, and performance. The post was originally published on The GitHub Blog.",
+    "bullets": [
+      "GitHub platform limits incoming Jan 5, 2027",
+      "Applies to enterprise/org capabilities",
+      "Goal: stability, availability, performance",
+      "Details on The GitHub Blog"
+    ],
+    "published": "2026-12-01T21:10:28+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "e1b22e",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "The GitHub command palette, rebuilt",
+    "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+    "summary": "GitHub has rebuilt its command palette from the ground up, and it is now generally available. This rebuilt palette, after five years in feature preview, offers keyboard-first navigation and search.",
+    "bullets": [
+      "GitHub command palette rebuilt",
+      "Now generally available",
+      "Keyboard-first navigation and search"
+    ],
+    "published": "2026-12-01T20:08:10+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
+  },
+  {
+    "id": "bf3a42",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+    "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+    "summary": "Claude Opus 4.8 (fast) has been deprecated across all GitHub Copilot features. This includes Copilot Chat, inline edits, ask and agent modes, and code completions. The deprecation took effect on November 30, 2026.",
+    "bullets": [
+      "Claude Opus 4.8 (fast) deprecated Nov 30, 2026",
+      "Affects all GitHub Copilot features",
+      "Includes Copilot Chat, edits, ask/agent modes, completions"
+    ],
+    "published": "2026-11-30T21:12:27+00:00",
+    "seen": "2026-12-02",
+    "promoted": false
   }
 ]

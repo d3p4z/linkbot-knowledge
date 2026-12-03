@@ -1275,5 +1275,21 @@
     "published": "2026-10-15T14:30:00+00:00",
     "seen": "2026-12-02",
     "promoted": false
+  },
+  {
+    "id": "fc9230",
+    "feed_name": "BleepingComputer",
+    "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+    "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+    "summary": "Osaic Wealth, an independent broker-dealer and investment adviser, has experienced a data breach. The incident exposed sensitive personal information belonging to 3.3 million individuals.",
+    "bullets": [
+      "Osaic Wealth data breach",
+      "Personal info exposed",
+      "Impacts 3.3 million people",
+      "Broker-dealer/investment adviser affected"
+    ],
+    "published": "2026-12-02T22:32:39+00:00",
+    "seen": "2026-12-03",
+    "promoted": false
   }
 ]

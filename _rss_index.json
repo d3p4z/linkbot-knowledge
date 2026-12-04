@@ -1291,5 +1291,279 @@
     "published": "2026-12-02T22:32:39+00:00",
     "seen": "2026-12-03",
     "promoted": false
+  },
+  {
+    "id": "a90dd2",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #356 - Honeypots that hack Artex back, Perplexity vs an AI attacker, Testing MCP Servers with Burp Suite",
+    "url": "https://tldrsec.com/p/tldr-sec-356",
+    "summary": "This item covers security topics including honeypots that target offensive AI agents. It also discusses Perplexity's defense against an AI attacker and using Burp Suite for testing MCP servers.",
+    "bullets": [
+      "Honeypots exploit offensive AI",
+      "Perplexity's AI attacker defense",
+      "Burp Suite for MCP server testing"
+    ],
+    "published": "2026-12-03T15:30:00+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "31511d",
+    "feed_name": "BleepingComputer",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+    "summary": "DoorDash has experienced a data breach. Threat actors utilized automated AI tools to compromise their systems and access customer data. The company is now informing affected users.",
+    "bullets": [
+      "DoorDash data breach",
+      "AI-powered cyberattack",
+      "Customer information stolen",
+      "Users being notified"
+    ],
+    "published": "2026-12-04T01:08:48+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "b598ad",
+    "feed_name": "BleepingComputer",
+    "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+    "summary": "Apple removed 19 fake apps from the App Store that pretended to be Meta's Ad Manager. These malicious apps were designed to steal users' Facebook account access.",
+    "bullets": [
+      "Fake Meta Ad Manager apps found on App Store",
+      "19 apps removed by Apple",
+      "Impersonated official Meta tool",
+      "Stole Facebook account access"
+    ],
+    "published": "2026-12-03T22:14:03+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "61a159",
+    "feed_name": "BleepingComputer",
+    "title": "American Bar Association battles AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+    "summary": "The American Bar Association (ABA) has temporarily taken its website offline. This action is a response to ongoing AI-powered cyberattacks that have been disrupting their services for over a week.",
+    "bullets": [
+      "ABA website offline due to cyberattack",
+      "Attack uses AI capabilities",
+      "Disruption ongoing for over a week"
+    ],
+    "published": "2026-12-03T21:39:06+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "fe2613",
+    "feed_name": "BleepingComputer",
+    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+    "summary": "A critical flaw has been found in vBulletin forum software. This vulnerability allows unauthenticated attackers to execute remote code. They can run PHP functions or OS commands by sending a single request.",
+    "bullets": [
+      "Critical vBulletin vulnerability",
+      "Remote code execution (RCE)",
+      "Unauthenticated attackers can exploit",
+      "Allows running PHP functions",
+      "Allows running OS commands"
+    ],
+    "published": "2026-12-03T21:04:26+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "e25efd",
+    "feed_name": "BleepingComputer",
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+    "summary": "A critical Linux kernel vulnerability, existing for about 21 years, has been discovered. Attackers can exploit this flaw using specially crafted IPv6 packets to bypass firewall rules.",
+    "bullets": [
+      "Critical Linux kernel flaw",
+      "Dates back ~21 years",
+      "Lets attackers bypass firewalls",
+      "Uses crafted IPv6 packets",
+      "Remote exploitation possible"
+    ],
+    "published": "2026-12-03T19:21:39+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "7fb3d9",
+    "feed_name": "BleepingComputer",
+    "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+    "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+    "summary": "Attackers are evolving the use of ClickFix beyond simple script downloads. It's now integrated into malvertising campaigns and used for lateral movement and deploying Remote Access Trojans (RATs). The item discusses methods to disrupt these extended attack chains.",
+    "bullets": [
+      "ClickFix now part of longer attack chains",
+      "Used for malvertising lures",
+      "Facilitates lateral movement",
+      "Deploying Remote Access Trojans (RATs)",
+      "Guidance on breaking attack chains"
+    ],
+    "published": "2026-12-03T15:01:11+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "445d49",
+    "feed_name": "BleepingComputer",
+    "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+    "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+    "summary": "An ongoing device code phishing campaign has successfully registered over 400 rogue Windows devices within Microsoft Entra ID. These malicious devices have infiltrated the environments of 305 different organizations.",
+    "bullets": [
+      "Device-code phishing campaign active",
+      "Over 400 rogue Windows devices registered",
+      "Targeted 305 Microsoft Entra tenants",
+      "Attack aims to plant unauthorized devices"
+    ],
+    "published": "2026-12-03T14:14:17+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "56d93e",
+    "feed_name": "BleepingComputer",
+    "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+    "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+    "summary": "Three zero-click attacks named ReLeak have been discovered that can bypass security measures in Microsoft 365 Copilot. These attacks potentially allow an attacker to steal confidential data from internal emails without user interaction.",
+    "bullets": [
+      "ReLeak attacks target Microsoft 365 Copilot.",
+      "Bypass prompt injection protections.",
+      "Enable zero-click data theft.",
+      "Extract confidential info from emails.",
+      "No user interaction required."
+    ],
+    "published": "2026-12-03T13:30:00+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "8f2edf",
+    "feed_name": "BleepingComputer",
+    "title": "UK announces ransomware payment ban for public sector orgs",
+    "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+    "summary": "The UK is banning public sector organizations and critical infrastructure providers from paying ransoms if they are hit by ransomware attacks. This new policy aims to deter cybercriminals by removing the financial incentive.",
+    "bullets": [
+      "UK public sector organizations banned from paying ransomware",
+      "Critical national infrastructure providers also included",
+      "Ransom payment ban announced",
+      "Policy aims to deter cybercriminals"
+    ],
+    "published": "2026-12-03T11:33:14+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "d69e68",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+    "summary": "Microsoft's November 2026 Windows updates are causing cloud sync issues for Autodesk users. The problems specifically affect those who installed the KB5132061 security update or the KB5132043 hotpatch on Windows 11. Users are reporting errors related to their cloud synchronization.",
+    "bullets": [
+      "November Windows updates cause Autodesk cloud sync errors",
+      "Affects Windows 11 users",
+      "KB5132061 and KB5132043 identified as causes",
+      "Cloud sync functionality is broken"
+    ],
+    "published": "2026-12-03T10:20:08+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "e3cd57",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "GitHub Copilot server-to-server authentication is now generally available",
+    "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+    "summary": "GitHub Copilot's server-to-server authentication is now generally available. This feature, previously in public preview, allows services and agents using the Copilot SDK to authenticate using short-lived credentials.",
+    "bullets": [
+      "GitHub Copilot server-to-server auth is GA.",
+      "Supports services/agents with Copilot SDK.",
+      "Uses short-lived credentials."
+    ],
+    "published": "2026-12-04T01:29:34+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "e6d521",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Pull request Overview updates for comments and reviews",
+    "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+    "summary": "GitHub's pull request Overview page has been updated to improve how users manage branches, the merge queue, and scan comments and reviews.",
+    "bullets": [
+      "Pull request Overview page improvements",
+      "Easier branch management",
+      "Enhanced merge queue control",
+      "Better scanning of comments/reviews"
+    ],
+    "published": "2026-12-04T00:30:02+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "7e8094",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+    "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+    "summary": "GitHub Copilot's code review feature now includes dependency vulnerability and license compliance scans. These scans can identify risky dependencies when they are added to a pull request, allowing for fixes before merging.",
+    "bullets": [
+      "Copilot code review now scans dependencies.",
+      "Flags risky dependencies in pull requests.",
+      "Checks for license compliance.",
+      "Fix issues before merging.",
+      "Features are in public preview."
+    ],
+    "published": "2026-12-03T23:47:58+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "53afca",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Focused issue timeline in public preview",
+    "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
+    "summary": "GitHub is releasing a new feature for focused issue timelines in public preview. This aims to make it easier to follow conversations on issues without excessive scrolling.",
+    "bullets": [
+      "New focused issue timeline in public preview",
+      "Improves issue conversation tracking",
+      "Reduces need for scrolling and 'Load more'"
+    ],
+    "published": "2026-12-03T20:26:56+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "b3750d",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+    "summary": "GitHub Copilot has added 17 new connectors for services like Azure DevOps, Trello, and Cypress. These connectors are in public preview and integrate with GitHub-verified MCP servers. This expands the number of supported services beyond the existing 30+ integrations.",
+    "bullets": [
+      "17 new services connect to GitHub Copilot",
+      "Includes Azure DevOps, Trello, Cypress",
+      "Uses GitHub-verified MCP servers",
+      "Connectors now in public preview",
+      "Over 30 services already supported"
+    ],
+    "published": "2026-12-03T20:05:47+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
+  },
+  {
+    "id": "69b4fe",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "SHA-256 Git repositories are now in public preview",
+    "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+    "summary": "GitHub is launching public preview support for Git repositories using SHA-256. This offers a more secure alternative to SHA-1 for new repositories.",
+    "bullets": [
+      "SHA-256 Git repos now in public preview",
+      "Available on github.com",
+      "Also on GitHub Enterprise Cloud with data residency",
+      "More secure than SHA-1"
+    ],
+    "published": "2026-12-03T17:11:20+00:00",
+    "seen": "2026-12-04",
+    "promoted": false
   }
 ]

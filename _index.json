@@ -1281,5 +1281,25 @@
     "file_path": "github/tools/ai/2026-07-21_open-kritt-ai-powered-vulnerability-discovery-platform.md",
     "saved": "2026-07-21",
     "summary_snippet": "open-kritt is an open-source, self-hosted platform that orchestrates AI agents to find vulnerabilities in code. It breaks down research into tasks, runs them in parallel, and aggregates findings with "
+  },
+  {
+    "url": "https://tldrsec.com/p/tldr-sec-355",
+    "title": "[tl;dr sec] #355 - Cyber Chaos Monkey, Offsec Harness Index, Top 10 AWS Security Research of 2026",
+    "type": "article",
+    "verdict": "SKIM_THE_ORIGINAL",
+    "subfolder": "appsec",
+    "tags": [
+      "AI",
+      "cloud security",
+      "vulnerability research",
+      "offensive security",
+      "AWS",
+      "Java",
+      "Project Zero",
+      "incident response"
+    ],
+    "file_path": "articles/appsec/2026-12-05_tl-dr-sec-355-cyber-chaos-monkey-offsec-harness-index-top-10-aws-security-resear.md",
+    "saved": "2026-12-05",
+    "summary_snippet": "This is a weekly newsletter summarizing recent developments in application security, cloud security, and AI security. It covers topics like AI agents for security testing, new vulnerabilities, cloud s"
   }
 ]

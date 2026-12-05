@@ -1411,5 +1411,27 @@
     "file_path": "articles/appsec/2026-12-05_ai-pentest-tool-used-to-breach-isp-s-linux-servers-steal-customer-data.md",
     "saved": "2026-12-05",
     "summary_snippet": "This article reports on a cyberattack where threat actors used an AI-assisted penetration testing framework, CyberStrikeAI, to breach an ISP's Linux servers and steal customer data. The attack involve"
+  },
+  {
+    "url": "https://tldrsec.com/p/tldr-sec-354",
+    "title": "[tl;dr sec] #354 - ARTEX & Agentic Hacking in the Wild, The Patchless Window, Backporting Security Fixes",
+    "type": "article",
+    "verdict": "SKIM_THE_ORIGINAL",
+    "subfolder": "appsec",
+    "tags": [
+      "AI",
+      "agentic hacking",
+      "vulnerability management",
+      "cloud security",
+      "AWS IAM",
+      "SageMaker",
+      "Athena",
+      "patching",
+      "LLMs",
+      "open source security"
+    ],
+    "file_path": "articles/appsec/2026-12-05_tl-dr-sec-354-artex-agentic-hacking-in-the-wild-the-patchless-window-backporting.md",
+    "saved": "2026-12-05",
+    "summary_snippet": "This newsletter issue covers several critical application security topics including agentic hacking frameworks like ARTEX, challenges in patching and vulnerability remediation, and security misconfigu"
   }
 ]

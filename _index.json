@@ -1433,5 +1433,24 @@
     "file_path": "articles/appsec/2026-12-05_tl-dr-sec-354-artex-agentic-hacking-in-the-wild-the-patchless-window-backporting.md",
     "saved": "2026-12-05",
     "summary_snippet": "This newsletter issue covers several critical application security topics including agentic hacking frameworks like ARTEX, challenges in patching and vulnerability remediation, and security misconfigu"
+  },
+  {
+    "url": "https://tldrsec.com/p/tldr-sec-350",
+    "title": "[tl;dr sec] #350 - Reverse Engineer Anything, Tracking AI-integrated Malware, Test-driving Jev",
+    "type": "article",
+    "verdict": "READ_THIS",
+    "subfolder": "appsec",
+    "tags": [
+      "reverse engineering",
+      "AI",
+      "malware analysis",
+      "cloud security",
+      "offensive security",
+      "LLMs",
+      "vulnerability research"
+    ],
+    "file_path": "articles/appsec/2026-12-05_tl-dr-sec-350-reverse-engineer-anything-tracking-ai-integrated-malware-test-driv.md",
+    "saved": "2026-12-05",
+    "summary_snippet": "This is a weekly digest of cybersecurity news and research, focusing on application security, cloud security, and offensive/defensive techniques, with a significant emphasis on the impact of AI in the"
   }
 ]

@@ -1301,5 +1301,25 @@
     "file_path": "articles/appsec/2026-12-05_tl-dr-sec-355-cyber-chaos-monkey-offsec-harness-index-top-10-aws-security-resear.md",
     "saved": "2026-12-05",
     "summary_snippet": "This is a weekly newsletter summarizing recent developments in application security, cloud security, and AI security. It covers topics like AI agents for security testing, new vulnerabilities, cloud s"
+  },
+  {
+    "url": "https://tldrsec.com/p/tldr-sec-352",
+    "title": "[tl;dr sec] #352 - Unprompted Slides, AWS AI Post-compromise Trends, Malicious LLM API Routers",
+    "type": "article",
+    "verdict": "SKIM_THE_ORIGINAL",
+    "subfolder": "appsec",
+    "tags": [
+      "AI",
+      "LLM",
+      "Cloud Security",
+      "AWS",
+      "Vulnerability Research",
+      "Post-Compromise",
+      "Red Team",
+      "Firmware Analysis"
+    ],
+    "file_path": "articles/appsec/2026-12-05_tl-dr-sec-352-unprompted-slides-aws-ai-post-compromise-trends-malicious-llm-api.md",
+    "saved": "2026-12-05",
+    "summary_snippet": "This is a newsletter summarizing recent developments in AI and security. It covers topics like using AI for firmware patching, understanding LLM behavior with AWS credentials, and attacks targeting LL"
   }
 ]

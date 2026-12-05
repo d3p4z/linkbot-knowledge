@@ -1393,5 +1393,23 @@
     "file_path": "articles/appsec/2026-12-05_how-to-choose-the-next-safe-step-in-application-modernization.md",
     "saved": "2026-12-05",
     "summary_snippet": "This article outlines a methodology for safely modernizing legacy applications by first gathering evidence about their current state, then choosing the least disruptive approach to implement changes, "
+  },
+  {
+    "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+    "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+    "type": "article",
+    "verdict": "READ_THIS",
+    "subfolder": "appsec",
+    "tags": [
+      "AI",
+      "cyberattack",
+      "Linux",
+      "ISP",
+      "data breach",
+      "penetration testing"
+    ],
+    "file_path": "articles/appsec/2026-12-05_ai-pentest-tool-used-to-breach-isp-s-linux-servers-steal-customer-data.md",
+    "saved": "2026-12-05",
+    "summary_snippet": "This article reports on a cyberattack where threat actors used an AI-assisted penetration testing framework, CyberStrikeAI, to breach an ISP's Linux servers and steal customer data. The attack involve"
   }
 ]

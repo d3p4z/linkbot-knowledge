@@ -1338,5 +1338,26 @@
     "file_path": "research/appsec/2026-12-05_making-http-header-injection-critical-with-one-prompt.md",
     "saved": "2026-12-05",
     "summary_snippet": "This research details how HTTP header injection can be escalated to a CRLF-Powered Desync attack, enabling exploitation to redirect users to an attacker-controlled domain. It introduces a new scan che"
+  },
+  {
+    "url": "https://labs.watchtowr.com/you-wont-hear-about-these-even-in-myths-atlassian-jira-confluence-and-more-pre-auth-arbitrary-file-read-cve-2026-21589/",
+    "title": "You Won’t Hear About These, Even In Myths (Atlassian Jira, Confluence (and more) Pre-Auth Arbitrary File Read CVE-2026-21589)",
+    "type": "article",
+    "verdict": "READ_THIS",
+    "subfolder": "appsec",
+    "tags": [
+      "cve",
+      "atlassian",
+      "jira",
+      "confluence",
+      "bitbucket",
+      "arbitrary file read",
+      "path traversal",
+      "web security",
+      "vulnerability research"
+    ],
+    "file_path": "articles/appsec/2026-12-05_you-won-t-hear-about-these-even-in-myths-atlassian-jira-confluence-and-more-pre.md",
+    "saved": "2026-12-05",
+    "summary_snippet": "This article details the discovery and exploitation of CVE-2026-21589, a pre-authentication arbitrary file read vulnerability affecting multiple Atlassian Data Center products. It explains how the vul"
   }
 ]

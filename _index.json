@@ -1321,5 +1321,22 @@
     "file_path": "articles/appsec/2026-12-05_tl-dr-sec-352-unprompted-slides-aws-ai-post-compromise-trends-malicious-llm-api.md",
     "saved": "2026-12-05",
     "summary_snippet": "This is a newsletter summarizing recent developments in AI and security. It covers topics like using AI for firmware patching, understanding LLM behavior with AWS credentials, and attacks targeting LL"
+  },
+  {
+    "url": "https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt",
+    "title": "Making HTTP header injection critical with one prompt",
+    "type": "research",
+    "verdict": "SKIM_THE_ORIGINAL",
+    "subfolder": "appsec",
+    "tags": [
+      "HTTP header injection",
+      "CRLF-Powered Desync",
+      "Burp AT",
+      "request smuggling",
+      "vulnerability exploitation"
+    ],
+    "file_path": "research/appsec/2026-12-05_making-http-header-injection-critical-with-one-prompt.md",
+    "saved": "2026-12-05",
+    "summary_snippet": "This research details how HTTP header injection can be escalated to a CRLF-Powered Desync attack, enabling exploitation to redirect users to an attacker-controlled domain. It introduces a new scan che"
   }
 ]

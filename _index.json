@@ -1452,5 +1452,22 @@
     "file_path": "articles/appsec/2026-12-05_tl-dr-sec-350-reverse-engineer-anything-tracking-ai-integrated-malware-test-driv.md",
     "saved": "2026-12-05",
     "summary_snippet": "This is a weekly digest of cybersecurity news and research, focusing on application security, cloud security, and offensive/defensive techniques, with a significant emphasis on the impact of AI in the"
+  },
+  {
+    "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+    "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+    "type": "article",
+    "verdict": "SUMMARY_IS_ENOUGH",
+    "subfolder": "appsec",
+    "tags": [
+      "github",
+      "oauth",
+      "authentication",
+      "security",
+      "tokens"
+    ],
+    "file_path": "articles/appsec/2026-12-05_new-github-apps-and-oauth-apps-require-expiring-user-tokens.md",
+    "saved": "2026-12-05",
+    "summary_snippet": "GitHub is enforcing expiring user access tokens for all new GitHub Apps and OAuth apps starting January 5, 2027. This change aims to limit the exposure of leaked tokens."
   }
 ]

@@ -1819,5 +1819,67 @@
     "published": "2026-12-04T09:57:29+00:00",
     "seen": "2026-12-05",
     "promoted": false
+  },
+  {
+    "id": "90ab45",
+    "feed_name": "BleepingComputer",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "summary": "Analytics platform Mixpanel experienced a security breach. Threat actors accessed their systems by exploiting a vulnerability in third-party software.",
+    "bullets": [
+      "Mixpanel security breach disclosed",
+      "Third-party software vulnerability exploited",
+      "Unauthorized access to systems"
+    ],
+    "published": "2026-12-05T20:33:30+00:00",
+    "seen": "2026-12-06",
+    "promoted": false
+  },
+  {
+    "id": "530b71",
+    "feed_name": "BleepingComputer",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+    "summary": "Researchers from Anthropic and OpenAI independently found flaws in internet cryptography. These weaknesses affect the security protocols currently used online.",
+    "bullets": [
+      "Anthropic and OpenAI found flaws.",
+      "Weaknesses in internet cryptography confirmed.",
+      "Security of the internet potentially impacted."
+    ],
+    "published": "2026-12-05T19:29:11+00:00",
+    "seen": "2026-12-06",
+    "promoted": false
+  },
+  {
+    "id": "ef06b7",
+    "feed_name": "BleepingComputer",
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "summary": "GL.iNet has confirmed they used reverse shells to connect to customer routers after a security breach in November. They reportedly used an IP address that had previously been identified as suspicious by researchers.",
+    "bullets": [
+      "GL.iNet used reverse shells on customer routers.",
+      "This happened during a breach response.",
+      "The breach occurred in November.",
+      "An IP address flagged as suspicious was used."
+    ],
+    "published": "2026-12-05T15:05:15+00:00",
+    "seen": "2026-12-06",
+    "promoted": false
+  },
+  {
+    "id": "674379",
+    "feed_name": "BleepingComputer",
+    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+    "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+    "summary": "CTM360 reports on fake Google Play and App Store pages being used to distribute casino scams. These fraudulent pages mimic legitimate app stores to trick users into downloading malicious applications.",
+    "bullets": [
+      "Fake Google Play/App Store pages found",
+      "Used to push casino scams",
+      "Mimic legitimate app store interfaces",
+      "Trick users into downloading malware"
+    ],
+    "published": "2026-12-05T14:10:19+00:00",
+    "seen": "2026-12-06",
+    "promoted": false
   }
 ]

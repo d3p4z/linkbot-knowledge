@@ -1963,5 +1963,178 @@
     "published": "2026-12-06T15:13:25+00:00",
     "seen": "2026-12-07",
     "promoted": false
+  },
+  {
+    "id": "f58d01",
+    "feed_name": "GitHub Security Lab",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "summary": "Copilot Fusion is a new system that ranks #1 among coding agents according to the Artificial Analysis Coding Agent Index. It achieves this by intelligently selecting models, workflows, and reasoning efforts for coding tasks. This approach also results in a significantly lower cost, at one-third the price of comparable solutions.",
+    "bullets": [
+      "Copilot Fusion ranks #1 among coding agents.",
+      "Achieves top ranking on Artificial Analysis Coding Agent Index.",
+      "Optimizes model, workflow, and reasoning for coding tasks.",
+      "Operates at one-third the cost of alternatives."
+    ],
+    "published": "2026-12-07T16:54:29+00:00",
+    "seen": "2026-12-08",
+    "promoted": false
+  },
+  {
+    "id": "108991",
+    "feed_name": "BleepingComputer",
+    "title": "AARP takes systems offline over AI-related security concerns",
+    "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+    "summary": "AARP has temporarily taken some of its online systems offline. This action is in response to security concerns driven by rapid advancements in artificial intelligence. The disruption affects member access to accounts and services.",
+    "bullets": [
+      "AARP systems offline",
+      "AI-related security concerns",
+      "Disrupted member access"
+    ],
+    "published": "2026-12-08T01:25:53+00:00",
+    "seen": "2026-12-08",
+    "promoted": false
+  },
+  {
+    "id": "8e3ff0",
+    "feed_name": "BleepingComputer",
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+    "summary": "Hackers are creating numerous fake repositories on GitHub that mimic popular Windows applications. These malicious repositories are being used in 'ClickFix' attacks to distribute information-stealing malware.",
+    "bullets": [
+      "GitHub used for fake Windows apps",
+      "Impersonating popular software",
+      "Distributing info-stealing malware",
+      "Via 'ClickFix' attacks"
+    ],
+    "published": "2026-12-07T22:32:02+00:00",
+    "seen": "2026-12-08",
+    "promoted": false
+  },
+  {
+    "id": "900f3d",
+    "feed_name": "BleepingComputer",
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+    "summary": "NHN Cloud's infrastructure was breached by hackers. The attackers exploited vulnerabilities found in NVIDIA GPU drivers to gain access.",
+    "bullets": [
+      "NHN Cloud breach confirmed",
+      "Exploited NVIDIA driver flaws",
+      "Hackers compromised infrastructure"
+    ],
+    "published": "2026-12-07T22:15:18+00:00",
+    "seen": "2026-12-08",
+    "promoted": false
+  },
+  {
+    "id": "39b617",
+    "feed_name": "BleepingComputer",
+    "title": "LG Energy Solution cyberattack disrupts global production",
+    "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+    "summary": "LG Energy Solution Co. has halted global production due to a cyberattack detected over the weekend. The company took this precautionary measure across all its facilities.",
+    "bullets": [
+      "LG Energy Solution cyberattacked",
+      "Global production suspended",
+      "Precautionary measure implemented"
+    ],
+    "published": "2026-12-07T20:30:40+00:00",
+    "seen": "2026-12-08",
+    "promoted": false
+  },
+  {
+    "id": "5e1d08",
+    "feed_name": "BleepingComputer",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "summary": "HashiCorp experienced a breach where hackers compromised bot accounts. This allowed them to run credential-stealing workflows across 12 repositories, potentially exposing keys used for publishing software.",
+    "bullets": [
+      "HashiCorp GitHub accounts breached",
+      "Hackers accessed bot accounts",
+      "Credential-stealing workflows deployed",
+      "12 repositories affected",
+      "Vault & Terraform providers targeted",
+      "Release-signing credentials possibly stolen"
+    ],
+    "published": "2026-12-07T18:25:28+00:00",
+    "seen": "2026-12-08",
+    "promoted": false
+  },
+  {
+    "id": "d31e58",
+    "feed_name": "BleepingComputer",
+    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+    "summary": "Cybercriminals are using the hype around GTA VI to distribute malware like infostealers and remote access tools. This activity targets gamers' payment information and can lead to compromised gaming PCs exposing corporate credentials.",
+    "bullets": [
+      "GTA VI hype used for cybercrime",
+      "Distribution of infostealers and malware",
+      "Targeting gamer payment info",
+      "Compromised PCs expose corporate data"
+    ],
+    "published": "2026-12-07T15:00:10+00:00",
+    "seen": "2026-12-08",
+    "promoted": false
+  },
+  {
+    "id": "29bcb9",
+    "feed_name": "BleepingComputer",
+    "title": "DoorDash hack allegedly exposed 274 million email addresses",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+    "summary": "The DoorDash hack, disclosed last week, allegedly resulted in the exposure of 274 million unique email addresses. Breach notification service Have I Been Pwned received these alleged addresses.",
+    "bullets": [
+      "DoorDash hack impacts 274 million emails",
+      "HIBP received alleged breach data",
+      "Addresses possibly exposed"
+    ],
+    "published": "2026-12-07T14:51:42+00:00",
+    "seen": "2026-12-08",
+    "promoted": false
+  },
+  {
+    "id": "8386c7",
+    "feed_name": "BleepingComputer",
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+    "summary": "TeamViewer has alerted customers to a critical vulnerability chain allowing remote code execution. Users are strongly advised to apply immediate patches to their systems to prevent exploitation.",
+    "bullets": [
+      "TeamViewer RCE vulnerability chain",
+      "Max severity",
+      "Remote code execution possible",
+      "Immediate patching urged"
+    ],
+    "published": "2026-12-07T12:21:42+00:00",
+    "seen": "2026-12-08",
+    "promoted": false
+  },
+  {
+    "id": "e3895e",
+    "feed_name": "BleepingComputer",
+    "title": "NRG Energy discloses data breach exposing customer information",
+    "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+    "summary": "NRG Energy, a Fortune 500 company, has announced a data breach. Attackers successfully stole personal information belonging to an unspecified number of its customers.",
+    "bullets": [
+      "NRG Energy data breach",
+      "Customer personal information stolen",
+      "Number of affected customers unknown"
+    ],
+    "published": "2026-12-07T11:18:27+00:00",
+    "seen": "2026-12-08",
+    "promoted": false
+  },
+  {
+    "id": "a230d2",
+    "feed_name": "BleepingComputer",
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+    "summary": "CISA has issued a warning regarding a vulnerability in Microsoft Azure API Management. This flaw, tracked as CVE-2026-139934, has already been exploited by attackers to steal API credentials. Government agencies have been ordered to address this issue.",
+    "bullets": [
+      "CISA alerts on Microsoft Azure APIM flaw.",
+      "CVE-2026-139934 exploited for credential theft.",
+      "Government agencies ordered to mitigate.",
+      "API credentials are at risk."
+    ],
+    "published": "2026-12-07T09:34:17+00:00",
+    "seen": "2026-12-08",
+    "promoted": false
   }
 ]

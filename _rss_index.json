@@ -2136,5 +2136,295 @@
     "published": "2026-12-07T09:34:17+00:00",
     "seen": "2026-12-08",
     "promoted": false
+  },
+  {
+    "id": "1a14ee",
+    "feed_name": "PortSwigger Research",
+    "title": "Racing past HTTPS-First",
+    "url": "https://portswigger.net/research/racing-past-https-first",
+    "summary": "This item discusses a CORS vulnerability found in Chrome 157 related to HTTPS upgrades. A flaw in how Chrome checks trusted insecure protocols allowed a page to force a plain HTTP navigation, bypassing HTTPS.",
+    "bullets": [
+      "Chrome 157 CORS vulnerability",
+      "HTTPS-Upgrades code flaw",
+      "Allows plain HTTP navigation",
+      "Bypasses security checks"
+    ],
+    "published": "2026-12-08T14:28:00+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "dffb78",
+    "feed_name": "GitHub Security Lab",
+    "title": "Secure your repository in two minutes with gh secure",
+    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+    "summary": "gh secure is a new, free command-line extension from GitHub. It quickly enables core security settings for public repositories.",
+    "bullets": [
+      "gh secure command-line extension",
+      "Free tool",
+      "Secures public repositories",
+      "Enables core security settings",
+      "Fast setup (2 minutes)"
+    ],
+    "published": "2026-12-08T20:06:26+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "84f11d",
+    "feed_name": "Krebs on Security",
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "summary": "Microsoft released over 1,300 security patches for its software, marking one of its largest Patch Tuesday updates. Additionally, the company issued a warning about an actively exploited zero-day vulnerability in Exchange Server's Outlook Web Access that allows attackers to access mailboxes.",
+    "bullets": [
+      "Microsoft patched 1,300+ security flaws.",
+      "Second-largest Patch Tuesday ever.",
+      "Warning issued for Exchange zero-day.",
+      "Outlook Web Access vulnerability exploited.",
+      "Attackers can read/send email from mailboxes."
+    ],
+    "published": "2026-12-09T00:42:14+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "932979",
+    "feed_name": "BleepingComputer",
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+    "summary": "AI company Anthropic has updated its policies to stop its models from creating new ways to break cryptography. This comes as there are concerns about a potential weakness in elliptic curve cryptography (ECC).",
+    "bullets": [
+      "Anthropic restricts AI-assisted cryptanalysis",
+      "Concerns over ECC weakness",
+      "Updated AI usage policy"
+    ],
+    "published": "2026-12-08T22:56:57+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "aca43a",
+    "feed_name": "BleepingComputer",
+    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+    "summary": "Threat actors used an AI-assisted attack framework to compromise three organizations. The attacks targeted Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution, and resulted in the theft of authentication secrets.",
+    "bullets": [
+      "AI-assisted hackers targeted Apereo CAS",
+      "Compromised three organizations",
+      "Stole authentication secrets",
+      "Used LLM-assisted attack framework",
+      "Apereo CAS is an open-source SSO solution"
+    ],
+    "published": "2026-12-08T22:26:09+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "9ebed0",
+    "feed_name": "BleepingComputer",
+    "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+    "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+    "summary": "AGCO Corporation has reported a cybersecurity incident impacting its PTx precision agriculture technology business. The attack has disrupted manufacturing operations and is causing delays in customer order fulfillment.",
+    "bullets": [
+      "AGCO cyberattack disclosed",
+      "Impacts PTx precision agriculture tech",
+      "Manufacturing operations disrupted",
+      "Customer orders delayed"
+    ],
+    "published": "2026-12-08T21:55:55+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "4d2292",
+    "feed_name": "BleepingComputer",
+    "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+    "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+    "summary": "A supply-chain attack impacted eight WordPress plugins from ExtendThemes. The attack injected malicious JavaScript through notification feeds. This resulted in the creation of rogue administrator accounts on affected sites.",
+    "bullets": [
+      "ExtendThemes plugins compromised",
+      "Supply-chain attack",
+      "Malicious JavaScript executed",
+      "Rogue admin accounts created",
+      "Affected 8 WordPress plugins"
+    ],
+    "published": "2026-12-08T20:55:48+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "db45dd",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+    "summary": "Microsoft has released the Windows 10 KB5134642 extended security update. This update includes fixes from the December 2026 Patch Tuesday and other bug and security changes.",
+    "bullets": [
+      "Windows 10 KB5134642 released",
+      "Extended Security Update (ESU)",
+      "Includes December 2026 Patch Tuesday fixes",
+      "Contains bug fixes",
+      "Includes security changes"
+    ],
+    "published": "2026-12-08T19:55:16+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "11217b",
+    "feed_name": "BleepingComputer",
+    "title": "Texas Workforce Commission down for days amid account hijack reports",
+    "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+    "summary": "The Texas Workforce Commission (TWC) has taken its online systems offline for emergency maintenance. This outage follows reports of user accounts being hijacked, with attackers changing contact information and banking details.",
+    "bullets": [
+      "TWC systems offline for days",
+      "Citing emergency maintenance",
+      "Reports of account hijackings",
+      "Attackers changed email, bank details, MFA"
+    ],
+    "published": "2026-12-08T19:34:56+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "0a98f4",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+    "summary": "Microsoft's December 2026 Patch Tuesday addresses a record 1,541 vulnerabilities. This includes two zero-day flaws that have already been exploited in attacks. Two other publicly disclosed flaws were also fixed.",
+    "bullets": [
+      "December 2026 Patch Tuesday released",
+      "1,541 vulnerabilities patched",
+      "Includes 2 exploited zero-days",
+      "Also fixes 2 disclosed flaws"
+    ],
+    "published": "2026-12-08T19:03:53+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "920b30",
+    "feed_name": "BleepingComputer",
+    "title": "New macOS malware hides remote access behind virtual display",
+    "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+    "summary": "A new info-stealing malware for macOS, written in Rust, has been discovered. It's called LawfulRAT and it hides its remote access capabilities by appearing as a system component. The malware allows attackers to control infected Macs and manipulate their web browsers remotely.",
+    "bullets": [
+      "New macOS malware: LawfulRAT",
+      "Written in Rust",
+      "Info-stealer",
+      "Hides remote access",
+      "Mimics system components",
+      "Remote browser manipulation"
+    ],
+    "published": "2026-12-08T18:55:03+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "36db8f",
+    "feed_name": "BleepingComputer",
+    "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+    "summary": "Microsoft released Windows 11 cumulative updates KB5135566 and KB5131087. These updates are for versions 26H2/25H2/24H2 and 26H1. They aim to fix security issues, bugs, and introduce new features.",
+    "bullets": [
+      "Windows 11 updates released",
+      "KB5135566 & KB5131087",
+      "Addresses security vulnerabilities",
+      "Fixes bugs",
+      "Adds new features"
+    ],
+    "published": "2026-12-08T18:41:02+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "68b378",
+    "feed_name": "BleepingComputer",
+    "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+    "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "summary": "Nestlé is investigating a cyberattack. Two hacking groups have claimed responsibility and stated they stole corporate data.",
+    "bullets": [
+      "Nestlé investigating cyberattack",
+      "Two hacking groups claim breach",
+      "Corporate data allegedly stolen"
+    ],
+    "published": "2026-12-08T16:41:24+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "22011e",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Dependabot self-hosted runners will require Docker 23+",
+    "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+    "summary": "Dependabot updates on self-hosted runners will require Docker Engine 23.0.0 or higher starting February 1, 2027. This change applies to users who manually pull Dependabot images.",
+    "bullets": [
+      "Dependabot self-hosted runners require Docker 23+",
+      "Effective February 1, 2027",
+      "Applies to manual Dependabot image pulls"
+    ],
+    "published": "2026-12-08T22:21:55+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "4aa5f2",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Dependabot alerts now pause on inactive repositories",
+    "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+    "summary": "GitHub has introduced a change to Dependabot alerts, now automatically pausing them for repositories that have been inactive for a year. Archived alerts can be restored if needed. This aims to streamline alert management for less active projects.",
+    "bullets": [
+      "Dependabot alerts now pause on inactive repos.",
+      "Inactive repos defined as no activity in past year.",
+      "Existing alerts are archived, not deleted.",
+      "Alerts can be restored at any time."
+    ],
+    "published": "2026-12-08T21:56:45+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "554d2a",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Manage custom pattern dry runs via REST API",
+    "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+    "summary": "You can now manage secret scanning custom pattern dry runs using the REST API. This includes starting, monitoring, and cancelling these dry runs.",
+    "bullets": [
+      "Manage secret scanning custom pattern dry runs via REST API",
+      "Start, monitor, and cancel dry runs",
+      "New API functionality"
+    ],
+    "published": "2026-12-08T21:56:25+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "17a567",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+    "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+    "summary": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. This feature flags supported secrets found in workflow logs, complementing the existing masking capabilities.",
+    "bullets": [
+      "Secret scanning for GitHub Actions workflow logs is GA.",
+      "Flags supported secrets in logs.",
+      "Adds to existing masking."
+    ],
+    "published": "2026-12-08T21:48:06+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
+  },
+  {
+    "id": "433f47",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "New Lightfield detector, fewer Google false positives",
+    "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+    "summary": "GitHub's secret scanning now has expanded detection coverage. This update includes a new Lightfield detector and aims to reduce false positives for Google-related findings.",
+    "bullets": [
+      "Secret scanning coverage expanded",
+      "New Lightfield detector added",
+      "Fewer Google false positives"
+    ],
+    "published": "2026-12-08T19:32:08+00:00",
+    "seen": "2026-12-09",
+    "promoted": false
   }
 ]

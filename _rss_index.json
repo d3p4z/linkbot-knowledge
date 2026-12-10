@@ -2426,5 +2426,262 @@
     "published": "2026-12-08T19:32:08+00:00",
     "seen": "2026-12-09",
     "promoted": false
+  },
+  {
+    "id": "f6eded",
+    "feed_name": "GitHub Security Lab",
+    "title": "GitHub availability report: November 2026",
+    "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "summary": "This is the GitHub availability report for November 2026. It details five incidents that occurred during the month, leading to degraded performance across GitHub's services.",
+    "bullets": [
+      "GitHub availability report: November 2026",
+      "Five incidents reported",
+      "Degraded performance across services"
+    ],
+    "published": "2026-12-10T01:36:41+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "16554c",
+    "feed_name": "GitHub Security Lab",
+    "title": "Creative coding from algoraves to quantum computing",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+    "summary": "This is a podcast interview with computational artist Char Stiles. The discussion focuses on continuous learning and creative coding, spanning topics from algoraves to quantum computing.",
+    "bullets": [
+      "Interview with Char Stiles",
+      "Focus on continuous learning",
+      "Creative coding topics",
+      "Algoraves and quantum computing mentioned"
+    ],
+    "published": "2026-12-09T18:29:37+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "f70619",
+    "feed_name": "GitHub Security Lab",
+    "title": "12 years of the GitHub Security Bug Bounty program",
+    "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+    "summary": "GitHub's Security Bug Bounty program is celebrating 12 years. The program saw significant changes in 2026, including its highest bounty payout and a restructuring focused on core researchers.",
+    "bullets": [
+      "12-year anniversary of GitHub Security Bug Bounty.",
+      "2026 saw program restructuring.",
+      "Highest bounty payout achieved.",
+      "Focus on core researchers."
+    ],
+    "published": "2026-12-09T17:01:50+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "67cd38",
+    "feed_name": "BleepingComputer",
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "summary": "HashiCorp has suspended its HCP Terraform cloud services due to a security breach. Attackers gained unauthorized access to the environment. The company is continuing to investigate the incident.",
+    "bullets": [
+      "HashiCorp cloud services suspended",
+      "HCP Terraform affected",
+      "Unauthorized access discovered",
+      "Investigation ongoing"
+    ],
+    "published": "2026-12-09T23:05:10+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "e573f4",
+    "feed_name": "BleepingComputer",
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+    "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+    "summary": "Cloud infrastructure provider Latitude.sh experienced a cyberattack impacting its management platform and virtual machines. The breach on their bare metal host led to customer servers being compromised.",
+    "bullets": [
+      "Latitude.sh cyberattack",
+      "Management platform disruption",
+      "Virtual machine impact",
+      "Bare metal host breached",
+      "Customer servers hacked"
+    ],
+    "published": "2026-12-09T20:57:15+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "f012d9",
+    "feed_name": "BleepingComputer",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+    "summary": "A ClickFix campaign is targeting cryptocurrency users by exploiting the OpenCode app. Malicious instructions are delivered to AI agents via scripts on compromised Windows systems.",
+    "bullets": [
+      "ClickFix campaign targets crypto users",
+      "Abuses legitimate OpenCode app",
+      "Delivers malicious instructions to AI agents",
+      "Uses scripts on Windows systems"
+    ],
+    "published": "2026-12-09T20:11:08+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "78b86c",
+    "feed_name": "BleepingComputer",
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+    "summary": "A vulnerability named IIS2Bleed affects Windows IIS and ASP.NET. Attackers can steal sensitive data from server memory. This could potentially lead to remote code execution.",
+    "bullets": [
+      "IIS2Bleed vulnerability (CVE-2026-145705)",
+      "Impacts Windows IIS/ASP.NET",
+      "Allows memory reading",
+      "Potential for RCE"
+    ],
+    "published": "2026-12-09T15:52:58+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "b03ced",
+    "feed_name": "BleepingComputer",
+    "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+    "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+    "summary": "Social engineering attacks in 2026 highlighted flaws in how companies verify employee identities. These attacks, including impersonation of IT support and fake job offers, stressed the need for better identity security measures. Specops Software discusses lessons learned and how to improve onboarding and account recovery processes.",
+    "bullets": [
+      "2026 social engineering attacks exploited identity verification weaknesses.",
+      "Attacks included IT support impersonation and fraudulent recruitment.",
+      "Focus on strengthening identity security.",
+      "Improve onboarding and account recovery."
+    ],
+    "published": "2026-12-09T15:01:11+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "8f29a3",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+    "summary": "Microsoft has released a fix for problems affecting SQL Server performance and stability. These issues were triggered by Windows updates installed after the October 2026 Patch Tuesday. The update resolves these known issues.",
+    "bullets": [
+      "Microsoft fixed SQL Server issues",
+      "Issues caused by Windows updates",
+      "Updates released after Oct 2026 Patch Tuesday",
+      "Resolved performance and stability problems"
+    ],
+    "published": "2026-12-09T11:56:28+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "990368",
+    "feed_name": "BleepingComputer",
+    "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+    "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+    "summary": "A new ransomware group known as Emperador is employing a novel method to evade detection. They are utilizing a custom tool named SystemKiller, which is signed by Microsoft, to disable security software from numerous vendors before initiating file encryption.",
+    "bullets": [
+      "Emperador ransomware group identified.",
+      "Uses 'SystemKiller' tool.",
+      "Tool is Microsoft-signed.",
+      "Disables security products from 30+ vendors.",
+      "Used before file encryption."
+    ],
+    "published": "2026-12-09T11:00:00+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "a83790",
+    "feed_name": "BleepingComputer",
+    "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+    "summary": "Ivanti has released a patch for a critical vulnerability affecting its IT Service Management (ITSM) platforms. The flaw allows for remote code execution on vulnerable systems.",
+    "bullets": [
+      "Ivanti ITSM platforms affected",
+      "Maximum severity RCE flaw",
+      "Patch released",
+      "Unpatched systems at risk"
+    ],
+    "published": "2026-12-09T10:50:25+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "914f23",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft fixes boot issues caused by recent Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+    "summary": "Microsoft has released updates to fix boot issues encountered on Windows 11 systems. These problems were linked to outdated PxHlpa64.sys drivers and affected installations since October 2026.",
+    "bullets": [
+      "Microsoft fixed Windows boot problems.",
+      "Issue caused by outdated PxHlpa64.sys drivers.",
+      "Affects Windows 11 updates since Oct 2026."
+    ],
+    "published": "2026-12-09T09:44:22+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "d9cd4d",
+    "feed_name": "BleepingComputer",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+    "summary": "A critical vulnerability named NemesIIS (CVE-2026-142748) affects Microsoft IIS and ASP.NET. This flaw allows for zero-click attacks via a single unauthenticated HTTP request. Exploitation can lead to breaches in corporate applications like Exchange, RD Web Access, and Citrix.",
+    "bullets": [
+      "NemesIIS vulnerability (CVE-2026-142748)",
+      "Affects Microsoft IIS and ASP.NET",
+      "Enables zero-click attacks",
+      "Requires only one unauthenticated HTTP request",
+      "Impacts Exchange, RD Web Access, Citrix"
+    ],
+    "published": "2026-12-09T09:00:37+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "3c88d0",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+    "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+    "summary": "GitHub Copilot app now supports working with Word, Excel, and PowerPoint files. This allows users to draft plans, build presentations, and analyze data without leaving the Copilot app.",
+    "bullets": [
+      "Copilot app now handles Word, Excel, PowerPoint.",
+      "Draft product plans.",
+      "Build release presentations.",
+      "Analyze data."
+    ],
+    "published": "2026-12-10T06:51:01+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "ba5656",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Severity filters for GitHub Copilot code review",
+    "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+    "summary": "GitHub Copilot code review now allows users to filter comments by severity. This new repository setting lets you choose which severity levels are posted on your pull requests.",
+    "bullets": [
+      "New severity filters for GitHub Copilot code review.",
+      "Filter comments posted on pull requests.",
+      "Repository setting controls severity levels."
+    ],
+    "published": "2026-12-09T22:36:10+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
+  },
+  {
+    "id": "297330",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "GitHub Copilot in Visual Studio — November update",
+    "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+    "summary": "The November update for GitHub Copilot in Visual Studio offers enhanced customization options. Users now have greater control over context, permissions, and integrated tools.",
+    "bullets": [
+      "GitHub Copilot in Visual Studio update",
+      "November 2026 release",
+      "Enhanced customization",
+      "More control over context",
+      "Permissions and tools adjustments"
+    ],
+    "published": "2026-12-07T23:47:58+00:00",
+    "seen": "2026-12-10",
+    "promoted": false
   }
 ]

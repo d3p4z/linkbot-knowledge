@@ -2683,5 +2683,305 @@
     "published": "2026-12-07T23:47:58+00:00",
     "seen": "2026-12-10",
     "promoted": false
+  },
+  {
+    "id": "0e8dea",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #357 - Mitigeddon, Patching Playbook, Sample ARTEX Dataset",
+    "url": "https://tldrsec.com/p/tldr-sec-357",
+    "summary": "This item covers a new site with real-world exploitation data for impactful CVEs. It also discusses lessons learned from over 500 open-source patches and a public dataset of a simulated company compromise.",
+    "bullets": [
+      "New site: real-world CVE exploitation/prevalence data",
+      "Trail of Bits: 500+ OSS patches, skills & lessons",
+      "ARTEX dataset: simulated company compromise write-up",
+      "Mitigeddon mentioned"
+    ],
+    "published": "2026-12-10T15:30:00+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "53b353",
+    "feed_name": "Google Project Zero",
+    "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+    "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
+    "summary": "This post discusses challenges in testing complex binary parsers like compression libraries, noting that manually auditing and using LLMs is time-consuming. To improve testability, the author experimented with agents to build tools for generating syntactically valid but semantically invalid binary data. This aims to speed up the process of reaching deep code paths and testing vulnerability hypotheses.",
+    "bullets": [
+      "Testing complex binary parsers (e.g., zlib) is difficult.",
+      "Manual audits and LLMs are slow for finding bugs.",
+      "Agents can generate invalid binary data for better testing.",
+      "Tools create syntactically valid, semantically invalid bitstreams.",
+      "Goal: Improve testability and speed up vulnerability discovery."
+    ],
+    "published": "2026-12-10T08:00:00+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "7be688",
+    "feed_name": "GitHub Security Lab",
+    "title": "Update on the May 2026 GitHub security incident",
+    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "summary": "GitHub has completed its review of a security incident that occurred in May 2026. This post details the root cause, the impact of the incident, and the changes being implemented as a result.",
+    "bullets": [
+      "Review of May 2026 GitHub security incident completed.",
+      "Details on root cause provided.",
+      "Impact of the incident discussed.",
+      "Changes being made shared."
+    ],
+    "published": "2026-12-10T22:01:44+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "52b9d1",
+    "feed_name": "BleepingComputer",
+    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "summary": "An exposed ransomware server showed that attackers compromised 238 FortiGate firewalls in 27 countries. The campaign aimed to steal credentials and access corporate networks for ransomware attacks.",
+    "bullets": [
+      "Ransomware server exposed",
+      "238 FortiGate firewalls compromised",
+      "27 countries affected",
+      "Credential theft and network breaches",
+      "Ransomware attack campaign"
+    ],
+    "published": "2026-12-10T23:15:51+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "0030c6",
+    "feed_name": "BleepingComputer",
+    "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+    "summary": "Palo Alto Networks has identified a high-severity vulnerability in its PAN-OS software. Threat actors are actively attempting to exploit this flaw in firewall appliances.",
+    "bullets": [
+      "Palo Alto Networks PAN-OS flaw",
+      "High-severity vulnerability",
+      "Actively targeted by threat actors",
+      "Affects firewall appliances"
+    ],
+    "published": "2026-12-10T22:37:40+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "0eb9eb",
+    "feed_name": "BleepingComputer",
+    "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+    "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+    "summary": "A new industrial control systems (ICS) malware named TurnTag has been identified. This malware has been used in attacks against U.S. water utilities, specifically targeting Rockwell Automation controllers.",
+    "bullets": [
+      "New ICS malware: TurnTag",
+      "Targeted U.S. water utilities",
+      "Manipulated Rockwell controller settings"
+    ],
+    "published": "2026-12-10T21:38:10+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "567997",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "summary": "Microsoft has issued an emergency security patch for a critical zero-day vulnerability affecting Internet Information Services (IIS). Attackers were actively exploiting this vulnerability before the patch was released.",
+    "bullets": [
+      "Emergency patch for IIS zero-day",
+      "Vulnerability exploited in attacks",
+      "Critical security update released"
+    ],
+    "published": "2026-12-10T20:18:19+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "ead427",
+    "feed_name": "BleepingComputer",
+    "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+    "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+    "summary": "The FBI has disclosed that the ShinyHunters extortion gang breached their systems, compromising the personal data of at least 100,000 individuals. The agency anticipates that the actual number of affected people will be considerably higher than initially reported.",
+    "bullets": [
+      "FBI breach by ShinyHunters",
+      "100,000+ people's data compromised",
+      "Sensitive personal information exposed",
+      "Number of victims likely to increase"
+    ],
+    "published": "2026-12-10T19:39:59+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "06176b",
+    "feed_name": "BleepingComputer",
+    "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+    "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+    "summary": "This article discusses threat hunting using Wazuh to find advanced attacks that bypass traditional security. It covers identifying compromised AWS keys, Linux attacks using eBPF, and Windows persistence methods.",
+    "bullets": [
+      "Threat hunting with Wazuh",
+      "Detects evasion techniques (stolen creds, legitimate tools)",
+      "Finds compromised AWS keys",
+      "Identifies eBPF Linux attacks",
+      "Uncovers Windows persistence"
+    ],
+    "published": "2026-12-10T17:28:06+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "478d62",
+    "feed_name": "BleepingComputer",
+    "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+    "summary": "Fortinet has issued a warning about a critical vulnerability affecting FortiManager and FortiAnalyzer. This authentication bypass flaw, tracked as CVE-2026-147577, is actively being exploited by attackers. Customers are urged to address this issue promptly.",
+    "bullets": [
+      "Critical FortiManager/FortiAnalyzer vulnerability (CVE-2026-147577)",
+      "Authentication bypass flaw",
+      "Actively exploited in attacks",
+      "Fortinet warning issued"
+    ],
+    "published": "2026-12-10T17:14:11+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "efb2d2",
+    "feed_name": "BleepingComputer",
+    "title": "Nestlé confirms cyberattack impacting customer, partner data",
+    "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+    "summary": "Nestlé has confirmed a cyberattack. Attackers gained access to systems containing data on employees, consumers, and business partners.",
+    "bullets": [
+      "Nestlé cyberattack confirmed",
+      "Customer data accessed",
+      "Partner data accessed",
+      "Employee data accessed"
+    ],
+    "published": "2026-12-10T14:04:41+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "f2e7ee",
+    "feed_name": "BleepingComputer",
+    "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+    "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+    "summary": "OpenAI is reporting outages affecting ChatGPT web and Codex. Users are experiencing errors with conversation loading, Projects, GPTs, and other features. OpenAI is working on a fix for these issues.",
+    "bullets": [
+      "ChatGPT web experiencing elevated errors",
+      "Users can't load conversations, access Projects/GPTs",
+      "Codex Web also affected by problems",
+      "OpenAI is rolling out a fix"
+    ],
+    "published": "2026-12-10T12:15:11+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "40b940",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft fixes printing issues triggered by security updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+    "summary": "Microsoft has released a fix for a printing problem affecting Windows. This issue arose after installing the November 2026 security updates and caused printing problems with documents that had complex formatting.",
+    "bullets": [
+      "Microsoft fixed a printing bug.",
+      "Bug caused by November 2026 security updates.",
+      "Affected documents with complex formatting.",
+      "Printing functionality restored."
+    ],
+    "published": "2026-12-10T10:52:26+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "362267",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Issue statuses and repository boards preview improvements",
+    "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+    "summary": "GitHub has released improvements to the public preview of issue statuses and repository boards. These updates are based on user feedback received since the initial launch.",
+    "bullets": [
+      "Improvements made to issue statuses and repository boards.",
+      "Feature was in public preview.",
+      "Updates based on user feedback."
+    ],
+    "published": "2026-12-10T19:43:04+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "4a4294",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Programmatic tool calling in GitHub Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+    "summary": "GitHub Copilot is introducing programmatic tool calling, currently in public preview. This feature is available for the Copilot CLI, the Copilot app, Visual Studio Code, and the Copilot SDK.",
+    "bullets": [
+      "Programmatic tool calling in GitHub Copilot now available",
+      "Public preview for Copilot CLI, app, VS Code, and SDK",
+      "Enables programmatic interaction with Copilot features"
+    ],
+    "published": "2026-12-10T19:34:24+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "edc89b",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Issue artifacts are now generally available",
+    "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+    "summary": "Issue artifacts are now generally available on GitHub. This feature allows users to attach agent-generated outputs and other relevant context directly to an issue. It provides a centralized location for plans, research, links, and visualizations related to an issue.",
+    "bullets": [
+      "Issue artifacts are now generally available.",
+      "Attach agent outputs and context to issues.",
+      "Keep plans, research, links, and visualizations with issues."
+    ],
+    "published": "2026-12-10T18:37:50+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "7068a0",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "View and remove organization access to your npm packages",
+    "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+    "summary": "Users can now manage organization access to their npm packages. A new section on npmjs.com allows viewing and revoking this access. This feature is available for package maintainers.",
+    "bullets": [
+      "Manage npm package organization access",
+      "New 'Organizations' section on npmjs.com",
+      "View and remove access",
+      "For package maintainers"
+    ],
+    "published": "2026-12-10T17:57:14+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "c25240",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+    "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+    "summary": "GitHub Desktop 4.0 introduces per-account commit identities, allowing different commit information for each account. It also integrates GitHub Copilot to group changes into focused commits.",
+    "bullets": [
+      "GitHub Desktop 4.0 released",
+      "Per-account commit identity",
+      "Copilot assists with commit grouping"
+    ],
+    "published": "2026-12-10T17:56:49+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
+  },
+  {
+    "id": "6d7391",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Image generation in GitHub Copilot is generally available",
+    "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+    "summary": "Image generation is now generally available in GitHub Copilot. Users can describe the image they need in chat and receive a usable file for their projects.",
+    "bullets": [
+      "GitHub Copilot image generation now GA",
+      "Describe desired image in chat",
+      "Get usable project file"
+    ],
+    "published": "2026-12-10T17:42:01+00:00",
+    "seen": "2026-12-11",
+    "promoted": false
   }
 ]

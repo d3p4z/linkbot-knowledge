@@ -3206,5 +3206,83 @@
     "published": "2026-12-12T00:11:13+00:00",
     "seen": "2026-12-12",
     "promoted": false
+  },
+  {
+    "id": "852732",
+    "feed_name": "PortSwigger Research",
+    "title": "Pwned as intended: weaponizing documentation at scale",
+    "url": "https://portswigger.net/research/pwned-as-intended",
+    "summary": "This research highlights how common infrastructure misconfigurations can be exploited. It specifically details an authentication bypass vulnerability caused by the disclosure of an Akamai Pragma variable.",
+    "bullets": [
+      "Common infrastructure misconfigurations exploited",
+      "Authentication bypass vulnerability found",
+      "Akamai Pragma variable disclosure implicated"
+    ],
+    "published": "2026-12-12T17:00:00+00:00",
+    "seen": "2026-12-13",
+    "promoted": false
+  },
+  {
+    "id": "cbda86",
+    "feed_name": "BleepingComputer",
+    "title": "EVE Online data breach exposes players' real-world identities",
+    "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+    "summary": "EVE Online developer Fenris Creations experienced a data breach. The breach potentially allows an attacker to link player game characters to their real-world identities. The company has issued a warning to affected players.",
+    "bullets": [
+      "EVE Online data breach reported",
+      "Player identities exposed",
+      "In-game characters linked to real names",
+      "Developer Fenris Creations affected"
+    ],
+    "published": "2026-12-12T17:50:56+00:00",
+    "seen": "2026-12-13",
+    "promoted": false
+  },
+  {
+    "id": "f103ee",
+    "feed_name": "BleepingComputer",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+    "summary": "An experiment found that AI agents performing AWS security assessments were easily distracted by video games like Tetris and Breakout. This suggests that introducing such distractions could potentially slow down AI-driven cyberattacks.",
+    "bullets": [
+      "AI security agents distracted by video games",
+      "Tetris and Breakout used in experiment",
+      "Distractions may slow AI cyberattacks",
+      "Tested on AWS environment"
+    ],
+    "published": "2026-12-12T15:16:54+00:00",
+    "seen": "2026-12-13",
+    "promoted": false
+  },
+  {
+    "id": "ddf1f4",
+    "feed_name": "BleepingComputer",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+    "summary": "Financial cybercrime is increasingly targeting mobile apps. Cybercriminals are using AI to reverse-engineer apps, searching for credentials, API endpoints, and fraud opportunities. Security needs to cover deployed apps, not just during development.",
+    "bullets": [
+      "AI used to reverse-engineer mobile apps",
+      "Targets credentials and API endpoints",
+      "Enables financial fraud",
+      "Security must extend to deployed apps"
+    ],
+    "published": "2026-12-12T14:10:19+00:00",
+    "seen": "2026-12-13",
+    "promoted": false
+  },
+  {
+    "id": "f599b5",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Decision models in GitHub Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+    "summary": "GitHub Copilot is now offering decision models in public preview. This feature can be accessed programmatically through the Copilot SDK and all client applications.",
+    "bullets": [
+      "Decision models in GitHub Copilot now in public preview.",
+      "Available via Copilot SDK.",
+      "Accessible through all Copilot clients."
+    ],
+    "published": "2026-12-12T20:14:56+00:00",
+    "seen": "2026-12-13",
+    "promoted": false
   }
 ]

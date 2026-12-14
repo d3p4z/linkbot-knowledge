@@ -3284,5 +3284,20 @@
     "published": "2026-12-12T20:14:56+00:00",
     "seen": "2026-12-13",
     "promoted": false
+  },
+  {
+    "id": "04a7fa",
+    "feed_name": "BleepingComputer",
+    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+    "summary": "Cloudflare is discontinuing its 1.1.1.1 DNS service in Belgium starting January 2, 2027. This action is a result of a court order mandating the blocking of access to websites that infringe copyright.",
+    "bullets": [
+      "Cloudflare 1.1.1.1 DNS service stopping in Belgium",
+      "Effective January 2, 2027",
+      "Reason: Court order to block copyright-infringing sites"
+    ],
+    "published": "2026-12-13T15:26:13+00:00",
+    "seen": "2026-12-14",
+    "promoted": false
   }
 ]

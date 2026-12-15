@@ -3299,5 +3299,195 @@
     "published": "2026-12-13T15:26:13+00:00",
     "seen": "2026-12-14",
     "promoted": false
+  },
+  {
+    "id": "476bc7",
+    "feed_name": "BleepingComputer",
+    "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+    "summary": "Hackers have compromised the official notification feed for the Popup Maker WordPress plugin. This supply-chain attack was used to inject malicious JavaScript, potentially backdooring websites that use the plugin.",
+    "bullets": [
+      "Popup Maker plugin feed poisoned",
+      "Supply-chain attack used",
+      "Malicious JavaScript distributed",
+      "WordPress websites targeted"
+    ],
+    "published": "2026-12-14T21:56:54+00:00",
+    "seen": "2026-12-15",
+    "promoted": false
+  },
+  {
+    "id": "e58f2f",
+    "feed_name": "BleepingComputer",
+    "title": "Official Windows Mailbird installer compromised to push malware",
+    "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+    "summary": "The official installer and update packages for the Mailbird email client have been compromised. This supply-chain attack injected malware that granted attackers access to Windows systems.",
+    "bullets": [
+      "Mailbird installer/updates compromised",
+      "Supply-chain attack",
+      "Malware delivered",
+      "Gained Windows system access"
+    ],
+    "published": "2026-12-14T20:59:49+00:00",
+    "seen": "2026-12-15",
+    "promoted": false
+  },
+  {
+    "id": "8eb48f",
+    "feed_name": "BleepingComputer",
+    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+    "summary": "A critical vulnerability in the Python fastcore library has gone unpatched for five months since its disclosure. Proof-of-concept exploit code is also available for this flaw.",
+    "bullets": [
+      "Critical Python fastcore vulnerability unpatched",
+      "Flaw disclosed 5 months ago",
+      "Proof-of-concept exploit available"
+    ],
+    "published": "2026-12-14T19:32:22+00:00",
+    "seen": "2026-12-15",
+    "promoted": false
+  },
+  {
+    "id": "f27bb3",
+    "feed_name": "BleepingComputer",
+    "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "summary": "An international law enforcement operation has significantly disrupted the Akira ransomware gang. The operation resulted in the arrest of a suspect in Romania, the seizure or disruption of over 300 servers and domains, and the confiscation of millions in cryptocurrency and fiat currency.",
+    "bullets": [
+      "Akira ransomware gang targeted",
+      "International law enforcement operation",
+      "Suspect arrested in Romania",
+      "300+ servers/domains disrupted",
+      "Over €3M seized in crypto/fiat"
+    ],
+    "published": "2026-12-14T16:36:17+00:00",
+    "seen": "2026-12-15",
+    "promoted": false
+  },
+  {
+    "id": "b84dd7",
+    "feed_name": "BleepingComputer",
+    "title": "Backup is now a security control: Building the 2027 MSP stack",
+    "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+    "summary": "Attackers are targeting backup systems as part of ransomware attacks to eliminate recovery options. Kaseya discusses why MSPs need to treat backups as a fundamental security control. The goal is to enhance client resilience by integrating prevention, detection, and recovery measures.",
+    "bullets": [
+      "Backups are now a security control.",
+      "Ransomware targets backups to prevent recovery.",
+      "MSPs must integrate backups into security.",
+      "Focus on prevention, detection, and recovery.",
+      "Build the 2027 MSP security stack."
+    ],
+    "published": "2026-12-14T15:01:11+00:00",
+    "seen": "2026-12-15",
+    "promoted": false
+  },
+  {
+    "id": "0f408e",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+    "summary": "A flaw in Microsoft 365, called SoftSeal, was exploited by attackers. This allowed them to send over 10 million phishing emails impersonating over 100 major brands. These malicious emails bypassed Microsoft 365's own email authentication checks.",
+    "bullets": [
+      "Microsoft 365 flaw named SoftSeal.",
+      "Attackers sent >10M phishing emails.",
+      "Impersonated 100+ brands.",
+      "Bypassed Microsoft 365 authentication."
+    ],
+    "published": "2026-12-14T14:04:56+00:00",
+    "seen": "2026-12-15",
+    "promoted": false
+  },
+  {
+    "id": "d559bb",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+    "summary": "Microsoft is reminding administrators that Windows Server 2016 will end its support next month. This means it will no longer receive security updates.",
+    "bullets": [
+      "Windows Server 2016 end of support",
+      "No more security updates",
+      "Reminder for administrators"
+    ],
+    "published": "2026-12-14T12:53:26+00:00",
+    "seen": "2026-12-15",
+    "promoted": false
+  },
+  {
+    "id": "a0b056",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft says December security updates may fail on some PCs",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+    "summary": "Microsoft is investigating issues where their December 2026 security updates might fail to install on some PCs. This problem appears to be related to systems that have installed updates released since October.",
+    "bullets": [
+      "December 2026 security updates may fail",
+      "Affects systems after installing Oct+ updates",
+      "Microsoft is investigating"
+    ],
+    "published": "2026-12-14T11:46:23+00:00",
+    "seen": "2026-12-15",
+    "promoted": false
+  },
+  {
+    "id": "026818",
+    "feed_name": "BleepingComputer",
+    "title": "Deloitte discloses data breach affecting employee payroll info",
+    "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+    "summary": "Deloitte, a major accounting and consulting firm, has reported a data breach. Attackers gained access to employee payroll records and personal information during an incident in September.",
+    "bullets": [
+      "Deloitte data breach disclosed",
+      "Employee payroll info compromised",
+      "Personal data accessed by attackers",
+      "Breach occurred in September"
+    ],
+    "published": "2026-12-14T10:40:07+00:00",
+    "seen": "2026-12-15",
+    "promoted": false
+  },
+  {
+    "id": "bbb5f9",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+    "summary": "Microsoft has issued an emergency update to fix Bluetooth problems on Windows 11. These issues arose after users installed the KB5135566 security update, specifically affecting hands-free calling.",
+    "bullets": [
+      "Emergency update released by Microsoft",
+      "Fixes Windows 11 Bluetooth issues",
+      "Problem occurred after KB5135566 update",
+      "Affected hands-free calling"
+    ],
+    "published": "2026-12-14T08:44:29+00:00",
+    "seen": "2026-12-15",
+    "promoted": false
+  },
+  {
+    "id": "2fdcf6",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "npm to end direct publishing with bypass-2FA tokens",
+    "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+    "summary": "npm plans to end direct publishing using access tokens that bypass two-factor authentication (2FA). This change is scheduled for February 28, 2027. After this date, npm will automatically expire these tokens.",
+    "bullets": [
+      "npm ending bypass-2FA tokens for direct publishing",
+      "Effective date: February 28, 2027",
+      "Tokens bypassing 2FA will be expired",
+      "Impacts direct publishing workflow"
+    ],
+    "published": "2026-12-14T20:10:38+00:00",
+    "seen": "2026-12-15",
+    "promoted": false
+  },
+  {
+    "id": "9bacb3",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Package firewall now supports Python packages",
+    "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+    "summary": "GitHub's package firewall now checks Python packages from PyPI against enterprise policies. This extends the protection previously available only for npm packages.",
+    "bullets": [
+      "Package firewall now supports Python (PyPI).",
+      "Previously only supported npm.",
+      "Checks against enterprise policy."
+    ],
+    "published": "2026-12-14T18:23:16+00:00",
+    "seen": "2026-12-15",
+    "promoted": false
   }
 ]

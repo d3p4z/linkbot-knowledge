@@ -1,20 +1,5 @@
 [
   {
-    "id": "0c4aa3",
-    "feed_name": "tl;dr sec",
-    "title": "[tl;dr sec] #353 - A Thousand Fewer Paths to Root, Kubernetes Security Logging, Post-AI Security Floor",
-    "url": "https://tldrsec.com/p/tldr-sec-353",
-    "summary": "This item covers significant findings in Linux privilege escalation, strategies for securing Kubernetes logging, and key security considerations in the age of advanced AI.",
-    "bullets": [
-      "OpenAI found 948 Linux LPEs.",
-      "Building a K8s security logging platform.",
-      "3 post-AI security priorities."
-    ],
-    "published": "2026-11-05T15:30:00+00:00",
-    "seen": "2026-11-15",
-    "promoted": false
-  },
-  {
     "id": "52aa18",
     "feed_name": "GitHub Changelog - Supply Chain Security",
     "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
@@ -3488,6 +3473,356 @@
     ],
     "published": "2026-12-14T18:23:16+00:00",
     "seen": "2026-12-15",
+    "promoted": false
+  },
+  {
+    "id": "e77b64",
+    "feed_name": "GitHub Security Lab",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "summary": "GitHub Copilot Fusion demonstrated significant energy savings in coding agent tasks. An analysis with Microsoft's AI for Good Lab showed it used 41% less energy per attempt compared to the next best performer on Terminal-Bench 4.1.",
+    "bullets": [
+      "GitHub Copilot Fusion energy savings",
+      "41% less energy per attempt",
+      "Analysis with Microsoft's AI for Good Lab",
+      "Tested on Terminal-Bench 4.1"
+    ],
+    "published": "2026-12-15T16:00:00+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "54c342",
+    "feed_name": "Krebs on Security",
+    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "summary": "New AI attack tools are causing widespread data breaches and outages. These tools exploit existing technical debt and unpatched vulnerabilities rather than zero-days. Cybercriminals are having significant success by quickly finding these organizational weak spots.",
+    "bullets": [
+      "AI attack tools increase data breaches/outages",
+      "Platforms streamline and speed up intrusions",
+      "Exploit existing tech debt/vulnerabilities",
+      "Not reliant on zero-day exploits",
+      "Rapidly find organizational weaknesses"
+    ],
+    "published": "2026-12-16T03:00:29+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "73a16a",
+    "feed_name": "BleepingComputer",
+    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "summary": "Spanish payment processor Redsys reported a breach of its e-commerce payment gateway. Attackers reportedly exposed data from around 500,000 payment cards.",
+    "bullets": [
+      "Redsys payment gateway breached",
+      "500,000 credit cards exposed",
+      "Spanish e-commerce processor affected"
+    ],
+    "published": "2026-12-15T20:53:52+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "bcf8c8",
+    "feed_name": "BleepingComputer",
+    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "summary": "A supply-chain attack used AI to compromise DEUTZ SerDia software updates. This attack delivered an information-stealing malware to hundreds of organizations. The compromised software is used for diagnosing DEUTZ engines.",
+    "bullets": [
+      "AI-powered supply-chain attack detected",
+      "DEUTZ SerDia software updates hijacked",
+      "Infostealer malware distributed",
+      "Hundreds of organizations affected"
+    ],
+    "published": "2026-12-15T20:00:03+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "2ee7f4",
+    "feed_name": "BleepingComputer",
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+    "summary": "A phishing kit named Hostile Harbor is automating Microsoft 365 account takeovers. It has already compromised over 2,800 accounts in 265 organizations, establishing persistent access very quickly.",
+    "bullets": [
+      "Hostile Harbor phishing kit identified.",
+      "Automated M365 account takeovers.",
+      "2,800+ accounts compromised.",
+      "265 organizations affected.",
+      "Persistent access in 18 seconds."
+    ],
+    "published": "2026-12-15T16:18:25+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "655bfc",
+    "feed_name": "BleepingComputer",
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "summary": "Trend Micro reported a data breach resulting from threat actors exploiting the NemesIIS vulnerability in Microsoft IIS. The attackers successfully stole customer information and credentials for the partner portal.",
+    "bullets": [
+      "Trend Micro data breach disclosed.",
+      "Exploited NemesIIS vulnerability (Microsoft IIS).",
+      "Customer data stolen.",
+      "Partner portal credentials compromised."
+    ],
+    "published": "2026-12-15T16:00:30+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "652490",
+    "feed_name": "BleepingComputer",
+    "title": "Cloud security: Credentials can be rotated, but trust can't",
+    "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+    "summary": "A recent HCP Terraform security incident shows the dangers of cloud environments relying on CI/CD platforms for credentials. Token Security argues that simply rotating credentials isn't enough. The article discusses investigating, restricting, and revoking federated trust.",
+    "bullets": [
+      "Cloud trust issues with CI/CD platforms",
+      "HCP Terraform incident example",
+      "Credential rotation is not enough",
+      "Investigate federated trust",
+      "Restrict and revoke trust relationships"
+    ],
+    "published": "2026-12-15T15:01:11+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "a4608a",
+    "feed_name": "BleepingComputer",
+    "title": "Woolworths reports $180 million sales loss after cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+    "summary": "Australian retailer Woolworths experienced $180 million in sales losses due to a cyberattack. The attack forced the company to temporarily disable its online shopping services.",
+    "bullets": [
+      "Woolworths reports $180M sales loss.",
+      "Cyberattack caused the loss.",
+      "Online shopping was shut down."
+    ],
+    "published": "2026-12-15T11:14:19+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "c5a660",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+    "summary": "Microsoft is warning users that PCs lacking a Trusted Platform Module (TPM) 2.0 might face performance problems and system freezes. These issues could arise after installing the November 2026 security updates.",
+    "bullets": [
+      "Microsoft warning issued",
+      "PCs without TPM 2.0 affected",
+      "Potential for performance issues",
+      "Risk of system freezes",
+      "Impacted by November 2026 security updates"
+    ],
+    "published": "2026-12-15T09:54:27+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "de37b1",
+    "feed_name": "BleepingComputer",
+    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+    "summary": "Attackers are automating exploitation of the NemesIIS vulnerability (CVE-2026-142748) against Microsoft IIS and ASP.NET systems. They are using self-spreading malware to scan for and exploit these vulnerable systems.",
+    "bullets": [
+      "NemesIIS vulnerability (CVE-2026-142748) being exploited",
+      "Targets Microsoft IIS and ASP.NET systems",
+      "Exploitation automated with self-spreading malware",
+      "Malware scans for vulnerable systems"
+    ],
+    "published": "2026-12-15T08:55:30+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "c0dbc5",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+    "summary": "Microsoft is releasing an emergency hotpatch to fix Windows startup issues. These problems affect devices that recently installed specific December 2026 hotpatch updates.",
+    "bullets": [
+      "Emergency hotpatch for Windows startup failures.",
+      "Affects devices with KB5135659, KB5143900, or KB5143900 updates.",
+      "Updates installed in December 2026."
+    ],
+    "published": "2026-12-15T08:47:51+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "10191d",
+    "feed_name": "BleepingComputer",
+    "title": "Barnes & Noble discloses data breach exposing customer info",
+    "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+    "summary": "Barnes & Noble has reported a data breach. Hackers gained access to customer information by compromising one of the company's service providers.",
+    "bullets": [
+      "Barnes & Noble data breach",
+      "Customer information exposed",
+      "Third-party service provider compromised"
+    ],
+    "published": "2026-12-15T07:29:12+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "97f26e",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Secret scanning adds detectors for Datadog and Siemens",
+    "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+    "summary": "Secret scanning has been updated to include new detectors. It can now identify Datadog v2 application keys and Siemens code tokens within repositories.",
+    "bullets": [
+      "Secret scanning updated",
+      "New detectors added",
+      "Datadog v2 app keys detected",
+      "Siemens code tokens detected"
+    ],
+    "published": "2026-12-16T02:20:04+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "bd9aec",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "On-demand secret scanning expands to VS Code Chat",
+    "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+    "summary": "On-demand secret scanning is now available in VS Code Chat's Copilot harness sessions. This feature was already supported in Copilot CLI, the Copilot app, and SDK integrations. Secret scanning remains an opt-in feature.",
+    "bullets": [
+      "Secret scanning now in VS Code Chat Copilot sessions",
+      "Also available in Copilot CLI, app, SDKs",
+      "Feature is opt-in"
+    ],
+    "published": "2026-12-16T02:12:13+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "20de76",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "GitHub Copilot models deprecated on December 14, 2026",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+    "summary": "GitHub Copilot is deprecating certain models on December 14, 2026. This change affects various GitHub Copilot features like Copilot Chat, inline edits, and code completions. Claude Haiku is specifically mentioned as one of the deprecated models.",
+    "bullets": [
+      "GitHub Copilot models deprecated Dec 14, 2026.",
+      "Affects Copilot Chat, inline edits, code completions.",
+      "Claude Haiku is a deprecated model."
+    ],
+    "published": "2026-12-15T21:59:30+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "9a15d0",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+    "summary": "Moonshot AI's Kimi K3.1 Pro model is now available in GitHub Copilot. This model is designed for multi-step coding tasks and is an open-weight model.",
+    "bullets": [
+      "Kimi K3.1 Pro now in GitHub Copilot",
+      "Moonshot AI's model",
+      "For multi-step coding tasks",
+      "Open-weight model"
+    ],
+    "published": "2026-12-15T21:31:11+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "2db02a",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+    "summary": "GitHub Enterprise Cloud now offers data residency options in India and Brazil. This allows customers to choose specific locations for their code and repository data.",
+    "bullets": [
+      "GitHub Enterprise Cloud general availability",
+      "Data residency in India",
+      "Data residency in Brazil",
+      "Customer flexibility in data location"
+    ],
+    "published": "2026-12-15T21:10:27+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "c2d453",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "GitHub Enterprise Server 3.23 is now generally available",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+    "summary": "GitHub Enterprise Server version 3.23 has been released and is now generally available. This release includes new capabilities across the platform. Specific highlights are mentioned in the full release notes.",
+    "bullets": [
+      "GHES 3.23 now available",
+      "Introduces new platform capabilities",
+      "Highlights detailed in release"
+    ],
+    "published": "2026-12-15T20:55:08+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "09c845",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "GitHub Copilot now supports computer use in cloud sessions",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+    "summary": "GitHub Copilot now offers cloud-based computer use. This feature allows users to run, test, and debug applications in the cloud without local setup. The functionality is available on Linux and in cloud sessions.",
+    "bullets": [
+      "Copilot supports cloud sessions",
+      "Run, test, debug apps in cloud",
+      "No local setup needed",
+      "Available on Linux"
+    ],
+    "published": "2026-12-15T15:42:40+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "d5628c",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Pull request artifacts are now in public preview",
+    "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+    "summary": "Pull requests now have a new Artifacts tab. This feature is in public preview and provides a dedicated space for attaching various types of evidence related to code changes. This includes analysis, demos, and interactive evidence.",
+    "bullets": [
+      "New 'Artifacts' tab for Pull Requests",
+      "Public preview release",
+      "Store analysis, demos, and interactive evidence",
+      "Attached to code changes"
+    ],
+    "published": "2026-12-15T15:42:40+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "2aa102",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+    "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+    "summary": "Agent Merge is a new feature from Copilot that automatically fixes blockers in pull requests to speed up merging. It's now available in the cloud, with added review fixes and easier rollout capabilities.",
+    "bullets": [
+      "Agent Merge automatically fixes pull request blockers.",
+      "Speeds up pull request merging.",
+      "Available in the cloud.",
+      "Adds review fixes.",
+      "Easier rollout at scale."
+    ],
+    "published": "2026-12-15T15:42:40+00:00",
+    "seen": "2026-12-16",
+    "promoted": false
+  },
+  {
+    "id": "df552e",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Copilot Automations: easier sharing and new tools",
+    "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+    "summary": "GitHub Copilot Automations now support easier sharing between repositories and with other users via links. New capabilities include working with issue and pull request artifacts and switching between branches.",
+    "bullets": [
+      "Easier sharing of automations between repos",
+      "Share automations via a link",
+      "Work with issue/PR artifacts",
+      "Switch between branches"
+    ],
+    "published": "2026-12-15T15:42:40+00:00",
+    "seen": "2026-12-16",
     "promoted": false
   }
 ]

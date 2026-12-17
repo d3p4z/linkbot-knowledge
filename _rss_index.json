@@ -3824,5 +3824,328 @@
     "published": "2026-12-15T15:42:40+00:00",
     "seen": "2026-12-16",
     "promoted": false
+  },
+  {
+    "id": "0c4aa3",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #353 - A Thousand Fewer Paths to Root, Kubernetes Security Logging, Post-AI Security Floor",
+    "url": "https://tldrsec.com/p/tldr-sec-353",
+    "summary": "This item covers recent security findings, including OpenAI's discovery of numerous Linux local privilege escalation vulnerabilities. It also discusses building Kubernetes security logging platforms and outlines three key security priorities in an AI-driven landscape.",
+    "bullets": [
+      "OpenAI found 948 Linux LPEs.",
+      "Guide to Kubernetes security logging.",
+      "3 security priorities post-AI.",
+      "Fewer paths to root.",
+      "Post-AI security floor."
+    ],
+    "published": "2026-11-05T15:30:00+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "59bc88",
+    "feed_name": "GitHub Security Lab",
+    "title": "How to use evals to make GitHub Copilot more effective",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "summary": "This post explains how to use evals to improve the effectiveness of GitHub Copilot. It offers a guide for enhancing daily skills with the tool.",
+    "bullets": [
+      "Using evals to improve GitHub Copilot.",
+      "Step-by-step guide for enhancing skills.",
+      "Focus on making Copilot more effective."
+    ],
+    "published": "2026-12-16T17:31:44+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "6ebcee",
+    "feed_name": "BleepingComputer",
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+    "summary": "The US Department of Justice has confirmed a cyberattack targeting its emergency communications system. The attack utilized AI and exploited the NemesIIS vulnerability.",
+    "bullets": [
+      "DOJ confirms cyberattack",
+      "AI-powered attack",
+      "Exploited NemesIIS vulnerability",
+      "Compromised emergency communications"
+    ],
+    "published": "2026-12-17T01:34:34+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "f9e248",
+    "feed_name": "BleepingComputer",
+    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+    "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+    "summary": "Luxury watchmaker OMEGA has revealed a data breach. Hackers exploited a vulnerability in a third-party component to access customer data.",
+    "bullets": [
+      "OMEGA impacted by data breach",
+      "Third-party component vulnerability exploited",
+      "Customer personal data accessed"
+    ],
+    "published": "2026-12-16T22:32:21+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "11522e",
+    "feed_name": "BleepingComputer",
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+    "summary": "Hostelworld experienced a data breach where attackers accessed guest booking and contact details. The breach occurred due to a vulnerability in the company's IT systems.",
+    "bullets": [
+      "Hostelworld data breach",
+      "Guest booking info compromised",
+      "Contact details exposed",
+      "Exploited IT system vulnerability"
+    ],
+    "published": "2026-12-16T21:37:40+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "e32369",
+    "feed_name": "BleepingComputer",
+    "title": "Resy dining reservation service taken offline after security incident",
+    "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+    "summary": "The dining reservation service Resy has been taken offline due to a security incident. The company is investigating suspicious activity that caused the outage. The service was down for over seven hours.",
+    "bullets": [
+      "Resy dining reservation service impacted",
+      "Investigating suspicious activity",
+      "Service offline for >7 hours",
+      "Restaurant booking system down"
+    ],
+    "published": "2026-12-16T20:46:03+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "cb98bf",
+    "feed_name": "BleepingComputer",
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+    "summary": "Hackers are actively exploiting a critical vulnerability in Fortinet FortiWeb devices. This flaw allows them to bypass authentication, create unauthorized administrator accounts, and access internal systems.",
+    "bullets": [
+      "Critical FortiWeb authentication bypass flaw exploited",
+      "Hackers create rogue admin accounts",
+      "Backdoor access gained",
+      "Device configurations stolen",
+      "Access to internal applications achieved"
+    ],
+    "published": "2026-12-16T20:42:34+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "c9aff8",
+    "feed_name": "BleepingComputer",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+    "summary": "Cisco has issued a warning about a critical vulnerability in its Secure Firewall ASA and FTD software. This flaw, rated at maximum severity, allows for remote code execution. The vulnerability is already being actively exploited by attackers.",
+    "bullets": [
+      "Critical Cisco firewall vulnerability",
+      "Affects ASA and FTD software",
+      "Maximum severity rating",
+      "Remote code execution possible",
+      "Actively exploited in attacks"
+    ],
+    "published": "2026-12-16T19:04:36+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "180b05",
+    "feed_name": "BleepingComputer",
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "summary": "A critical vulnerability in Oracle Database, present for 24 years, allows remote attackers to execute commands with system privileges. This flaw, dubbed Oracle24Shell, is exploitable pre-authentication and leverages the default configuration.",
+    "bullets": [
+      "Oracle24Shell RCE vulnerability discovered",
+      "Present for 24 years in Oracle Database",
+      "Pre-authentication exploit",
+      "Allows remote command execution",
+      "Achieves system privileges"
+    ],
+    "published": "2026-12-16T18:15:05+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "a873c0",
+    "feed_name": "BleepingComputer",
+    "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+    "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+    "summary": "A new UEFI wiper called 'RandReaper' has been observed in attacks. It is written in Rust and disguises its destructive actions as a Windows CHKDSK process. The malware targets both fixed and removable drives for data erasure.",
+    "bullets": [
+      "RandReaper UEFI wiper detected",
+      "Written in Rust",
+      "Disguised as Windows CHKDSK",
+      "Wipes fixed and removable drives",
+      "Used in attack on Israeli company"
+    ],
+    "published": "2026-12-16T16:46:07+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "394048",
+    "feed_name": "BleepingComputer",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+    "summary": "CISA has issued a warning about attackers exploiting critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace. These flaws allow for unauthenticated access and the execution of arbitrary commands.",
+    "bullets": [
+      "CISA alert issued",
+      "Exploits target VMware vCenter Server",
+      "Exploits target ONLYOFFICE Workspace",
+      "Unauthenticated access achieved",
+      "Arbitrary command execution possible"
+    ],
+    "published": "2026-12-16T15:28:51+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "676c4d",
+    "feed_name": "BleepingComputer",
+    "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+    "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "summary": "Security teams are struggling to keep up with CISA's growing list of exploited vulnerabilities. The real challenge is identifying actual exposure. Runtime visibility, continuous intelligence, and container hardening are suggested solutions for prioritizing remediation.",
+    "bullets": [
+      "CISA's Known Exploited Vulnerabilities catalog is expanding.",
+      "Security teams face pressure to assess actual exposure.",
+      "Runtime visibility is key.",
+      "Continuous vulnerability intelligence helps.",
+      "Container hardening is recommended.",
+      "Prioritizing remediation is the goal."
+    ],
+    "published": "2026-12-16T15:00:10+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "ff101e",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "GitHub Copilot is now generally available in Xcode",
+    "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+    "summary": "GitHub Copilot is now available in Xcode's stable version, not just the beta. This integration allows developers to use Copilot's coding assistance directly within Xcode.",
+    "bullets": [
+      "GitHub Copilot now generally available in Xcode.",
+      "No beta Xcode needed.",
+      "Integrated directly into Xcode's coding assistant.",
+      "Brings agentic coding capabilities."
+    ],
+    "published": "2026-12-17T01:09:56+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "6b5455",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+    "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+    "summary": "GitHub CLI is changing its default behavior for new sign-ins. Starting with version 2.108, the CLI will request short-lived OAuth access tokens when signing in via the OAuth device flow.",
+    "bullets": [
+      "GitHub CLI 2.108+ changes default token behavior.",
+      "New sign-ins use short-lived OAuth tokens by default.",
+      "Applies to OAuth device flow sign-ins."
+    ],
+    "published": "2026-12-16T21:58:26+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "bdff53",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Enterprise teams now support up to 15,000 members",
+    "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+    "summary": "GitHub Enterprise Cloud teams now support up to 15,000 members, a significant increase from the previous limit. This change allows for better management of access and seat assignments for larger groups without needing to split them across multiple teams.",
+    "bullets": [
+      "Team member limit increased to 15,000",
+      "Applies to GitHub Enterprise Cloud",
+      "Simplifies access management for large groups",
+      "Eliminates need for splitting large teams"
+    ],
+    "published": "2026-12-16T21:24:56+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "c30a16",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Assign code scanning alerts to agentic autofix via REST API",
+    "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+    "summary": "GitHub now allows assigning code scanning alerts to agentic autofix sessions using the REST API. This feature enables automating workflows for up to 25 alerts in the same repository. It mirrors the functionality available through the UI.",
+    "bullets": [
+      "Assign code scanning alerts via REST API",
+      "Target: Agentic autofix sessions",
+      "Up to 25 alerts per repo",
+      "Automates workflow similar to UI"
+    ],
+    "published": "2026-12-16T19:42:21+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "90b941",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "MCP Apps in the GitHub Copilot app",
+    "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+    "summary": "GitHub Copilot app now supports interactive Model Context Protocol (MCP) Apps. This feature is currently in public preview.",
+    "bullets": [
+      "MCP Apps available in GitHub Copilot app",
+      "Public preview feature",
+      "Enhances Copilot functionality"
+    ],
+    "published": "2026-12-16T16:50:08+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "0e2dea",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "New IP ranges for GitHub Enterprise Importer",
+    "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+    "summary": "GitHub Enterprise Importer is adding new outbound IP ranges. If you use an allowlist for migrations, you must add these six new ranges due to an infrastructure transition.",
+    "bullets": [
+      "New IP ranges for GitHub Enterprise Importer migrations.",
+      "Six outbound IP ranges to be added.",
+      "Required for allowlisted migrations to GitHub Enterprise Cloud.",
+      "Part of an infrastructure transition."
+    ],
+    "published": "2026-12-16T16:11:41+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "638f5b",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Download GitHub Enterprise Server licenses with the REST API",
+    "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+    "summary": "GitHub Enterprise owners can now download their latest metered GitHub Enterprise Server licenses using the REST API. This new feature allows for automated license retrieval, eliminating the need to visit the website manually.",
+    "bullets": [
+      "Download GitHub Enterprise Server licenses via REST API",
+      "Automates license retrieval",
+      "No website visit needed"
+    ],
+    "published": "2026-12-16T14:49:35+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
+  },
+  {
+    "id": "8f9e6c",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Weekly scheduled AI scans for repositories",
+    "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+    "summary": "AI scans for repositories can now be scheduled to run weekly on the default branch. This allows for continuous scanning without manual initiation. The feature can be enabled in repository settings.",
+    "bullets": [
+      "Weekly AI scans now available for repositories",
+      "Scans run automatically on default branch",
+      "Enable in repository settings",
+      "Reduces need for manual scans"
+    ],
+    "published": "2026-12-16T11:50:25+00:00",
+    "seen": "2026-12-17",
+    "promoted": false
   }
 ]

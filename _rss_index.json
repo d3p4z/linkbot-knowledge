@@ -4147,5 +4147,321 @@
     "published": "2026-12-16T11:50:25+00:00",
     "seen": "2026-12-17",
     "promoted": false
+  },
+  {
+    "id": "f8be41",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #358 - Dynamic Weird Machine Programming, AWS re:Invent Security Talks, AI for Security Improvements at Scale",
+    "url": "https://tldrsec.com/p/tldr-sec-358",
+    "summary": "This feed item covers a new dynamic payload customization exploitation technique. It also highlights AWS re:Invent security talks and discusses using AI for security improvements. Lessons learned from a large token security sprint are also mentioned.",
+    "bullets": [
+      "New dynamic payload exploitation technique",
+      "AWS re:Invent security talks list",
+      "AI for scaling security improvements",
+      "Plaid's large token security sprint lessons"
+    ],
+    "published": "2026-12-17T19:01:34+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "43b164",
+    "feed_name": "PortSwigger Research",
+    "title": "What damage can you do with response header injection?",
+    "url": "https://portswigger.net/research/response-header-injection",
+    "summary": "This post explores response header injection, often considered a low-impact vulnerability. It demonstrates how a single injected header can lead to silent secret exfiltration, browser cache poisoning, and session manipulation.",
+    "bullets": [
+      "Response header injection vulnerability",
+      "Silent secret exfiltration",
+      "Browser cache poisoning",
+      "Session fixing/manipulation"
+    ],
+    "published": "2026-12-17T13:56:31+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "9cbec5",
+    "feed_name": "GitHub Security Lab",
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "summary": "This article addresses frequently asked questions from GitHub Copilot Day. It covers how GitHub Copilot Fusion selects models and discusses topics like fine-tuning code reviews, building automations, and managing AI costs.",
+    "bullets": [
+      "Copilot Fusion model selection explained",
+      "Fine-tuning code reviews",
+      "Building automations with Copilot",
+      "Predicting AI costs"
+    ],
+    "published": "2026-12-17T23:34:10+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "6e210f",
+    "feed_name": "BleepingComputer",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "summary": "Booking.com has alerted users to a data breach originating from a third-party identity verification service. The breach potentially exposed sensitive personal information, including data from identification documents.",
+    "bullets": [
+      "Booking.com data breach",
+      "Third-party service involved",
+      "ID verification data exposed",
+      "Potential exposure of sensitive PII"
+    ],
+    "published": "2026-12-17T20:19:23+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "236cdd",
+    "feed_name": "BleepingComputer",
+    "title": "Redis suffers security breach exposing customer database backups",
+    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "summary": "Redis has reported a security breach affecting its development and release infrastructure. Attackers gained unauthorized access, potentially exposing customer database backups.",
+    "bullets": [
+      "Redis security incident reported",
+      "Development/release infrastructure compromised",
+      "Unauthorized access gained",
+      "Customer database backups potentially exposed"
+    ],
+    "published": "2026-12-17T19:24:00+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "78819e",
+    "feed_name": "BleepingComputer",
+    "title": "Germany sends Android device alerts to Keenadu malware victims",
+    "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+    "summary": "Germany's BSI has taken down the Keenadu Android backdoor's communication channels. Infected devices are now receiving pop-up warnings directly from the malware, facilitated by the BSI.",
+    "bullets": [
+      "Germany's BSI sinkholed Keenadu malware.",
+      "Android backdoor communications disrupted.",
+      "Infected devices get pop-up warnings.",
+      "Warnings delivered via the malware itself."
+    ],
+    "published": "2026-12-17T17:32:37+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "7de5c7",
+    "feed_name": "BleepingComputer",
+    "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+    "summary": "PHP has released security updates addressing multiple vulnerabilities. Two critical flaws in Apache mod_php could allow unauthenticated attackers to execute code remotely on web servers.",
+    "bullets": [
+      "PHP security updates released",
+      "Two critical RCE flaws fixed",
+      "Affects Apache mod_php",
+      "Remote code execution possible"
+    ],
+    "published": "2026-12-17T16:38:25+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "c364de",
+    "feed_name": "BleepingComputer",
+    "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+    "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+    "summary": "The FTC is pursuing a $1 billion settlement with Google. The action is based on allegations that Google violated children's privacy rules. Specifically, the charges involve the Children's Online Privacy Protection Rule (COPPA) and the FTC Act.",
+    "bullets": [
+      "FTC seeking $1B Google settlement",
+      "Allegations of COPPA violations",
+      "Also FTC Act violations",
+      "Concerns children's privacy"
+    ],
+    "published": "2026-12-17T15:29:51+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "78ce31",
+    "feed_name": "BleepingComputer",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+    "summary": "NemesIIS attacks have advanced from initial reconnaissance to deploying ransomware. ThreatLocker details how to investigate compromises, confirm patches, and reduce exploitation impact.",
+    "bullets": [
+      "NemesIIS attacks now include ransomware.",
+      "Compromised IIS servers pose risks.",
+      "Investigate potential compromises.",
+      "Verify patches to limit impact."
+    ],
+    "published": "2026-12-17T15:01:11+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "e07af9",
+    "feed_name": "BleepingComputer",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+    "summary": "Attackers are actively exploiting a critical vulnerability in SAP NetWeaver. This flaw allows them to bypass authentication and impersonate other users.",
+    "bullets": [
+      "Max-severity SAP NetWeaver flaw exploited",
+      "Attackers bypass authentication",
+      "Users impersonated"
+    ],
+    "published": "2026-12-17T14:27:54+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "c82b33",
+    "feed_name": "BleepingComputer",
+    "title": "TikTok fined $2 bilion in Europe over addictive design",
+    "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+    "summary": "TikTok has been fined nearly $2 billion by the European Commission for violating the EU's Digital Services Act. The fine is due to concerns over the platform's addictive design and its impact on user well-being.",
+    "bullets": [
+      "TikTok fined €1.91 billion (~$2 billion)",
+      "Reason: Breached EU Digital Services Act",
+      "Issue: Addictive design affecting user well-being",
+      "Largest EU fine for DSA violation"
+    ],
+    "published": "2026-12-17T13:24:48+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "76b542",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+    "summary": "Microsoft has identified an issue where the December 2026 security update fails to install. Users may need to perform a full Windows reinstallation to resolve this problem.",
+    "bullets": [
+      "December 2026 security update failure",
+      "Windows reinstallation may be required",
+      "Microsoft acknowledges the issue"
+    ],
+    "published": "2026-12-17T12:21:42+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "6715e0",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+    "summary": "Microsoft has issued a warning that attackers are actively exploiting a critical vulnerability in the Windows HTTP.sys kernel driver. This flaw, recently patched, is now being used in active attacks.",
+    "bullets": [
+      "Windows IIS2Bleed flaw",
+      "High-severity flaw in HTTP.sys",
+      "Now being exploited by attackers",
+      "Microsoft issued a warning"
+    ],
+    "published": "2026-12-17T11:19:46+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "71b662",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Corrected VS Code agent counts in Copilot usage metrics",
+    "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+    "summary": "A bug in Copilot usage metrics has been corrected. The issue caused activity from the Copilot agent in Visual Studio Code to be counted twice. This correction does not change actual Copilot usage by developers, only the way it is reported.",
+    "bullets": [
+      "Copilot usage metrics bug fixed",
+      "VS Code agent activity counted twice",
+      "Actual developer usage unchanged",
+      "Only metric reporting affected"
+    ],
+    "published": "2026-12-18T00:58:37+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "c95c04",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "GitHub Copilot app versions now available in the usage metrics API",
+    "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+    "summary": "GitHub Copilot usage metrics now include the latest Copilot app version for each user. This information is available in per-user usage reports.",
+    "bullets": [
+      "Copilot app versions now in usage metrics API.",
+      "See latest Copilot version per user.",
+      "Available in per-user usage reports."
+    ],
+    "published": "2026-12-18T00:46:43+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "66f996",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "List GitHub Code Quality findings with the GitHub MCP server",
+    "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+    "summary": "The GitHub MCP server has a new tool called list_code_quality_findings. This tool allows AI agents to find and triage GitHub Code Quality findings directly in a repository. Developers no longer need to manually look up finding numbers first.",
+    "bullets": [
+      "GitHub MCP server updated",
+      "New tool: list_code_quality_findings",
+      "AI agents can find/triage findings",
+      "No need to look up finding numbers first"
+    ],
+    "published": "2026-12-17T21:38:38+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "3f92ba",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Rerun checks and manage reviews from pull request Overview",
+    "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+    "summary": "GitHub has updated the pull request Overview page. This update allows users to rerun failed checks and manage reviews more easily. These improvements are currently in public preview.",
+    "bullets": [
+      "Easier check reruns on PR Overview",
+      "Streamlined review management",
+      "New PR Overview page features",
+      "Public preview available"
+    ],
+    "published": "2026-12-17T20:17:50+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "274b55",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Customize GitHub Copilot in the cloud with dotfiles",
+    "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+    "summary": "GitHub Copilot now supports cloud customization. Users can sync personal skills, custom agents, and instructions to the cloud by pushing them to their dotfiles repository.",
+    "bullets": [
+      "Copilot customization in the cloud",
+      "Sync personal skills, agents, instructions",
+      "Use dotfiles repository for syncing"
+    ],
+    "published": "2026-12-17T17:45:23+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "65485e",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Secret risk assessments now show enterprise public leaks",
+    "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+    "summary": "GitHub Secret Scanning now provides secret risk assessments for enterprises. These assessments show the number of secrets found in public repositories attributed to your enterprise. This is available even if GitHub Secret Scanning is not enabled for your organization.",
+    "bullets": [
+      "Secret risk assessments now available for enterprises.",
+      "Shows count of secrets in public GitHub repos.",
+      "Works even without Secret Scanning enabled.",
+      "Helps identify potential public data leaks."
+    ],
+    "published": "2026-12-17T16:46:51+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
+  },
+  {
+    "id": "6fba0c",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "GitHub Code Quality checks billing before you enable it",
+    "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+    "summary": "GitHub now requires billing to be set up for your organization or enterprise before enabling Code Quality checks on private or internal repositories. This change affects GitHub Team and GitHub Enterprise Cloud plans.",
+    "bullets": [
+      "Billing required for Code Quality checks.",
+      "Applies to private/internal repos.",
+      "Affects Team and Enterprise Cloud.",
+      "Check is done before enabling the feature."
+    ],
+    "published": "2026-12-17T16:20:31+00:00",
+    "seen": "2026-12-18",
+    "promoted": false
   }
 ]

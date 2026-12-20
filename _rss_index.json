@@ -4716,5 +4716,37 @@
     "published": "2026-12-18T13:32:36+00:00",
     "seen": "2026-12-19",
     "promoted": false
+  },
+  {
+    "id": "50a4a3",
+    "feed_name": "BleepingComputer",
+    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+    "summary": "Threat actors are exploiting GitHub bug reports for popular AI code projects like OpenAI Codex and Anthropic Claude Code. They are posting fake code fixes that contain malicious PowerShell commands, tricking users into installing malware.",
+    "bullets": [
+      "Fake fixes on GitHub bug reports",
+      "Targeting OpenAI Codex and Claude Code repos",
+      "Malicious PowerShell commands used",
+      "Users tricked into installing malware"
+    ],
+    "published": "2026-12-19T15:26:32+00:00",
+    "seen": "2026-12-20",
+    "promoted": false
+  },
+  {
+    "id": "f05239",
+    "feed_name": "BleepingComputer",
+    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+    "summary": "Konami announced a data breach affecting its online store, Konami Style. Hackers accessed systems containing account data from as far back as 2003. Up to 2.24 million accounts may have been impacted.",
+    "bullets": [
+      "Konami Style breached",
+      "Account data accessed",
+      "Data up to 2003 affected",
+      "2.24 million accounts impacted"
+    ],
+    "published": "2026-12-19T15:17:34+00:00",
+    "seen": "2026-12-20",
+    "promoted": false
   }
 ]

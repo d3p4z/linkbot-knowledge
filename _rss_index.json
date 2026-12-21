@@ -4748,5 +4748,38 @@
     "published": "2026-12-19T15:17:34+00:00",
     "seen": "2026-12-20",
     "promoted": false
+  },
+  {
+    "id": "2ecbe9",
+    "feed_name": "BleepingComputer",
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+    "summary": "A critical vulnerability in Keycloak, an authentication and access management tool, is reportedly being exploited in the wild. This flaw allows attackers to bypass authentication, including multi-factor authentication, to hijack user and administrator accounts.",
+    "bullets": [
+      "Keycloak critical vulnerability",
+      "Authentication bypass",
+      "Account takeover",
+      "Admin accounts targeted",
+      "MFA bypassed"
+    ],
+    "published": "2026-12-21T03:53:54+00:00",
+    "seen": "2026-12-21",
+    "promoted": false
+  },
+  {
+    "id": "b80083",
+    "feed_name": "BleepingComputer",
+    "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+    "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+    "summary": "A hacker received a 100-month prison sentence for participating in Russian state-sponsored cyberattacks. These attacks targeted and disrupted systems within the U.S. energy sector, specifically at oil and gas infrastructure.",
+    "bullets": [
+      "Hacker sentenced to 100 months.",
+      "Worked with Russian state-sponsored group.",
+      "Targeted U.S. energy sector.",
+      "Disrupted oil and gas facilities."
+    ],
+    "published": "2026-12-20T15:26:44+00:00",
+    "seen": "2026-12-21",
+    "promoted": false
   }
 ]

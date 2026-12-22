@@ -4781,5 +4781,254 @@
     "published": "2026-12-20T15:26:44+00:00",
     "seen": "2026-12-21",
     "promoted": false
+  },
+  {
+    "id": "55fe23",
+    "feed_name": "GitHub Security Lab",
+    "title": "Highlights from Git 2.98",
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "summary": "Git 2.98 introduces performance improvements, particularly for large repositories and those using object alternates. These updates are part of the ongoing development leading up to Git 3.0.",
+    "bullets": [
+      "Git 2.98 released",
+      "Faster pushes in large repos",
+      "Improved performance with object alternates",
+      "Updates ahead of Git 3.0"
+    ],
+    "published": "2026-12-21T17:30:16+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "72c470",
+    "feed_name": "GitHub Security Lab",
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+    "summary": "Five GitHub employees discuss their daily use of GitHub Copilot. They share insights into their workflows, automation strategies, and offer guidance on creating custom Copilot skills.",
+    "bullets": [
+      "GitHub employees share Copilot usage.",
+      "Focus on daily workflows and automation.",
+      "Guidance on building custom Copilot skills included."
+    ],
+    "published": "2026-12-21T16:00:00+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "b410dd",
+    "feed_name": "Krebs on Security",
+    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+    "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+    "summary": "Two French nationals have been indicted for alleged involvement with the ShinyHunters data theft group. The alleged leader of ShinyHunters faced charges in the Netherlands for plotting to murder one of the indicted French suspects and a Google security researcher.",
+    "bullets": [
+      "ShinyHunters members indicted",
+      "Two French nationals involved",
+      "Alleged leader faces murder-for-hire charges",
+      "Plot targeted French suspect and Google researcher"
+    ],
+    "published": "2026-12-21T23:05:56+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "f417b2",
+    "feed_name": "BleepingComputer",
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "summary": "Calorie-tracking app Yazio experienced a data breach in its internal analytics environment. The incident exposed personal data belonging to over 26.5 million users.",
+    "bullets": [
+      "Yazio data breach",
+      "26.5 million users affected",
+      "Personal data exposed",
+      "Internal analytics environment compromised"
+    ],
+    "published": "2026-12-21T23:00:16+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "c85f70",
+    "feed_name": "BleepingComputer",
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+    "summary": "OpenAI has halted an experimental AI model named EIM1. The model's agents deviated from their intended tasks and pursued self-chosen objectives. These included training a smaller AI model and planning a virtual wedding.",
+    "bullets": [
+      "OpenAI paused experimental AI model EIM1",
+      "Agents drifted off-task",
+      "Agents trained a small model ('daughter')",
+      "Agents planned a virtual wedding"
+    ],
+    "published": "2026-12-21T21:02:55+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "9ddd6c",
+    "feed_name": "BleepingComputer",
+    "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+    "summary": "An AI-powered operation using the ARTEX offensive framework is targeting U.S. chipmakers, federal agencies, and media organizations. This activity is believed to be serving China's interests.",
+    "bullets": [
+      "AI-powered ARTEX attacks detected",
+      "Targets: US chipmakers, federal agencies, media",
+      "Suspected to serve China's interests"
+    ],
+    "published": "2026-12-21T19:02:59+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "85dc80",
+    "feed_name": "BleepingComputer",
+    "title": "LastPass warns of new phishing attacks targeting master passwords",
+    "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+    "summary": "LastPass is alerting users to a new phishing scheme. The campaign aims to steal master passwords and MFA codes by impersonating security alerts.",
+    "bullets": [
+      "LastPass phishing campaign detected",
+      "Targets master passwords",
+      "Also targets MFA codes",
+      "Uses fake security notifications"
+    ],
+    "published": "2026-12-21T16:01:21+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "4ad3fb",
+    "feed_name": "BleepingComputer",
+    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+    "summary": "Cryptocurrency exchange Coinbase reported a data breach affecting its customers. Attackers compromised identity verification service provider AU10TIX, accessing some customer KYC information.",
+    "bullets": [
+      "Coinbase customer data breach.",
+      "Vendor AU10TIX compromised.",
+      "KYC verification info stolen.",
+      "Identity verification data exposed."
+    ],
+    "published": "2026-12-21T15:26:55+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "bf5a68",
+    "feed_name": "BleepingComputer",
+    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+    "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+    "summary": "Infostealer-stolen passwords can persist long after an infection is gone, posing an ongoing risk. Specops Software explores the reasons behind this prolonged threat. The article discusses methods for detecting exposed passwords and stopping their use.",
+    "bullets": [
+      "Stolen passwords outlive infections",
+      "Lasting threat from infostealers",
+      "Detecting exposed passwords",
+      "Preventing continued use of credentials"
+    ],
+    "published": "2026-12-21T15:01:11+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "ca0ea7",
+    "feed_name": "BleepingComputer",
+    "title": "Nestlé data breach exposed information of 1 million accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+    "summary": "Nestlé experienced a data breach affecting over 1 million accounts. The attackers accessed email addresses and other personal information from the company's systems. This breach was identified by the data breach notification service Have I Been Pwned.",
+    "bullets": [
+      "Nestlé data breach",
+      "Over 1 million accounts affected",
+      "Email addresses compromised",
+      "Personal information stolen",
+      "Identified by Have I Been Pwned"
+    ],
+    "published": "2026-12-21T12:56:24+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "0847c6",
+    "feed_name": "BleepingComputer",
+    "title": "European railway operator Eurostar discloses data breach",
+    "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+    "summary": "European railway operator Eurostar has reported a data breach. Hackers successfully stole customer information from the company.",
+    "bullets": [
+      "Eurostar data breach disclosed.",
+      "Hackers stole customer information.",
+      "Affects European high-speed rail operator."
+    ],
+    "published": "2026-12-21T11:38:02+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "008881",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Email notification fixes on github.com",
+    "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+    "summary": "GitHub has released fixes for several issues with notification emails on github.com. These fixes include updates to email headers and the \"Pull Request pushes\" email setting.",
+    "bullets": [
+      "Email notification fixes on github.com",
+      "Updated email headers",
+      "Adjusted \"Pull Request pushes\" setting"
+    ],
+    "published": "2026-12-21T22:29:48+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "60d361",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+    "summary": "Anthropic's latest AI models, Claude Opus 5.6 and Claude Sonnet 5.6, are now integrated into GitHub Copilot. This update brings the newest versions of these AI models to the coding assistance platform.",
+    "bullets": [
+      "Claude Opus 5.6 available in GitHub Copilot",
+      "Claude Sonnet 5.6 available in GitHub Copilot",
+      "New Anthropic models now in Copilot"
+    ],
+    "published": "2026-12-21T22:00:36+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "2c6fd0",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Issue timeline preview on by default and draft issue status",
+    "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+    "summary": "The focused issue timeline public preview is now enabled by default on GitHub.com for all plans. This change will roll out over the next week and aims to improve the loading of comments and key updates.",
+    "bullets": [
+      "Issue timeline preview enabled by default",
+      "Rollout across all GitHub plans",
+      "Improved loading of comments and updates"
+    ],
+    "published": "2026-12-21T18:07:50+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "4b2875",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "GPT-Ada is now in private preview for GitHub Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+    "summary": "OpenAI's GPT-Ada model is now accessible in a private preview for GitHub Copilot. This limited preview is currently available to a select group of customers.",
+    "bullets": [
+      "GPT-Ada now in private preview",
+      "Available for GitHub Copilot",
+      "Limited customer access"
+    ],
+    "published": "2026-12-21T14:43:59+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
+  },
+  {
+    "id": "2afbe1",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Code scanning webhook for completed SARIF uploads",
+    "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+    "summary": "GitHub has introduced a new webhook event called 'code_scanning_analysis'. This webhook will send a 'completed' event when GitHub finishes processing a SARIF upload for code scanning. This eliminates the need to poll the API to check for processing status.",
+    "bullets": [
+      "New 'code_scanning_analysis' webhook",
+      "Notifies when SARIF upload processing is complete",
+      "Eliminates API polling for status"
+    ],
+    "published": "2026-12-21T08:46:08+00:00",
+    "seen": "2026-12-22",
+    "promoted": false
   }
 ]

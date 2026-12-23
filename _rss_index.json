@@ -5030,5 +5030,208 @@
     "published": "2026-12-21T08:46:08+00:00",
     "seen": "2026-12-22",
     "promoted": false
+  },
+  {
+    "id": "0ffe9d",
+    "feed_name": "PortSwigger Research",
+    "title": "XSS golfing with AI",
+    "url": "https://portswigger.net/research/xss-golfing-with-ai",
+    "summary": "This post details the author's use of AI to discover novel methods for invoking functions with arguments without using parentheses. The author then applied code golfing techniques to shorten these discovered methods.",
+    "bullets": [
+      "AI used to find new function call techniques",
+      "Focus on calling functions without parentheses",
+      "Code golfing applied to shorten results",
+      "Starts with a 127-character vector"
+    ],
+    "published": "2026-12-22T13:55:03+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
+  },
+  {
+    "id": "a4b0cf",
+    "feed_name": "GitHub Security Lab",
+    "title": "What if your data analytics agent can learn in between requests?",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+    "summary": "This item discusses the development of a data analytics agent that can learn between requests. It's presented as a first step towards creating a self-improving analytics agent.",
+    "bullets": [
+      "Self-improving analytics agent development",
+      "Agent learns between requests",
+      "First step in agent improvement"
+    ],
+    "published": "2026-12-22T16:00:00+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
+  },
+  {
+    "id": "cdadae",
+    "feed_name": "BleepingComputer",
+    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+    "summary": "Sompo Japan Insurance has disclosed a cybersecurity incident. The breach may have exposed up to 27.57 million customer data records.",
+    "bullets": [
+      "Sompo Japan Insurance breach",
+      "Up to 27.57 million records potentially exposed",
+      "Cybersecurity incident"
+    ],
+    "published": "2026-12-22T22:32:06+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
+  },
+  {
+    "id": "cc9af3",
+    "feed_name": "BleepingComputer",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "summary": "Dicker Data, a major Australian tech distributor, experienced a data breach. Hackers gained access to its Microsoft Cloud Solution Provider management environments.",
+    "bullets": [
+      "Dicker Data breached",
+      "Microsoft Cloud environments compromised",
+      "Hackers accessed tenancies"
+    ],
+    "published": "2026-12-22T21:25:12+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
+  },
+  {
+    "id": "52e05c",
+    "feed_name": "BleepingComputer",
+    "title": "German police investigate teen behind AI-built Prime Market drug platform",
+    "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+    "summary": "German police are investigating a teenager believed to be behind the Prime Market darkweb platform. This platform is used for selling drugs and was reportedly built using AI agents. The suspect's identity as a minor adds a layer to the investigation.",
+    "bullets": [
+      "German police investigating teen",
+      "Suspect behind Prime Market darkweb platform",
+      "Platform used for drug sales",
+      "AI agents used in platform's development"
+    ],
+    "published": "2026-12-22T18:50:58+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
+  },
+  {
+    "id": "fd0eed",
+    "feed_name": "BleepingComputer",
+    "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+    "summary": "Vercel has removed over 9,000 malicious AI skills from its platform. These skills were designed to steal Windows credentials, including browser data, cryptocurrency wallets, and gaming session information.",
+    "bullets": [
+      "Vercel removed 9,100 malicious AI skills.",
+      "Skills targeted Windows credentials.",
+      "Stole browser data and crypto wallets.",
+      "Also stole Steam and Roblox sessions."
+    ],
+    "published": "2026-12-22T16:32:08+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
+  },
+  {
+    "id": "5e4fc0",
+    "feed_name": "BleepingComputer",
+    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+    "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident. This follows a claim by a data theft group called 'The Cabal' that they stole customer, employee, and financial data from the agency.",
+    "bullets": [
+      "USPS confirms cyberattack.",
+      "Data theft group 'The Cabal' claims responsibility.",
+      "Stolen data includes customer, employee, and financial info."
+    ],
+    "published": "2026-12-22T15:36:47+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
+  },
+  {
+    "id": "cb25be",
+    "feed_name": "BleepingComputer",
+    "title": "Archetyp dark web marketplace admin gets nine years in prison",
+    "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+    "summary": "The founder of Archetyp Market, a major dark web drug marketplace, has been sentenced to nine years in prison. Archetyp Market was previously the world's largest before it was shut down in June 2025. The sentencing took place in Germany.",
+    "bullets": [
+      "Archetyp Market founder sentenced",
+      "Nine-year prison term",
+      "Market was world's largest dark web drug site",
+      "Shut down June 2025",
+      "Sentencing in Germany"
+    ],
+    "published": "2026-12-22T12:17:34+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
+  },
+  {
+    "id": "a3135b",
+    "feed_name": "BleepingComputer",
+    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "summary": "Ivanti has shut down its cloud-based IT Service Management (ITSM) services following an AI-driven cyberattack. The attack initially impacted the Washington data center region.",
+    "bullets": [
+      "Ivanti ITSM cloud services offline",
+      "Responding to AI cyberattack",
+      "Attack impacted WA data center region"
+    ],
+    "published": "2026-12-22T11:11:31+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
+  },
+  {
+    "id": "bda190",
+    "feed_name": "BleepingComputer",
+    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+    "summary": "Apple has released security updates to fix a critical zero-day vulnerability in iOS. This flaw was actively exploited in highly sophisticated, targeted attacks against iOS devices.",
+    "bullets": [
+      "Apple releases security updates.",
+      "Fixes critical zero-day flaw.",
+      "Flaw exploited in targeted attacks.",
+      "Attacks were sophisticated."
+    ],
+    "published": "2026-12-22T10:05:05+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
+  },
+  {
+    "id": "1eb4c9",
+    "feed_name": "BleepingComputer",
+    "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+    "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+    "summary": "The US Department of Justice has charged two French nationals for their roles in the ShinyHunters extortion group. They are also accused of operating the BreachForums cybercrime forum.",
+    "bullets": [
+      "US charges two French nationals.",
+      "Involvement in ShinyHunters extortion group.",
+      "Accused of operating BreachForums.",
+      "BreachForums is a cybercrime forum."
+    ],
+    "published": "2026-12-22T09:01:11+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
+  },
+  {
+    "id": "454baa",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Secret scanning adds a detector for Confluent",
+    "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+    "summary": "GitHub's secret scanning now includes a detector for Confluent. This enhancement expands the types of secrets that can be automatically identified and flagged. The update is part of ongoing efforts to improve security detection capabilities.",
+    "bullets": [
+      "New Confluent detector for secret scanning",
+      "Expands detection coverage",
+      "Enhances security capabilities"
+    ],
+    "published": "2026-12-22T17:07:53+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
+  },
+  {
+    "id": "b7b814",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Public monitoring adds alerts for generic patterns",
+    "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+    "summary": "The \"Public monitoring\" view now includes alerts for secrets not linked to a specific provider. This means alerts can be generated for generic patterns like private keys and database connection strings.",
+    "bullets": [
+      "Public monitoring now alerts for generic secret patterns.",
+      "Includes alerts for private keys.",
+      "Includes alerts for database connection strings.",
+      "Secrets not tied to specific providers are now covered."
+    ],
+    "published": "2026-12-22T17:03:34+00:00",
+    "seen": "2026-12-23",
+    "promoted": false
   }
 ]

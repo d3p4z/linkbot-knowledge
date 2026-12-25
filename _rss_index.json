@@ -5392,5 +5392,101 @@
     "published": "2026-12-23T18:35:45+00:00",
     "seen": "2026-12-24",
     "promoted": false
+  },
+  {
+    "id": "a6fe28",
+    "feed_name": "BleepingComputer",
+    "title": "Singapore healthcare data breach impacts 1.1 million people",
+    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "summary": "Singapore's NHG Health experienced a data breach affecting 1.1 million individuals. The country's health minister suggested that artificial intelligence might have been used by attackers.",
+    "bullets": [
+      "1.1 million people affected by Singapore healthcare data breach.",
+      "NHG Health is the organization impacted.",
+      "AI tools potentially used by threat actors.",
+      "Health minister commented on the breach."
+    ],
+    "published": "2026-12-24T20:35:45+00:00",
+    "seen": "2026-12-25",
+    "promoted": false
+  },
+  {
+    "id": "eb23ca",
+    "feed_name": "BleepingComputer",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "summary": "KFC Japan has announced a data breach that could affect up to 17.45 million customers. The breach occurred through a third-party cloud-based data analytics service, compromising personal information of KFC app users.",
+    "bullets": [
+      "KFC Japan data breach",
+      "Up to 17.45 million customers affected",
+      "Third-party service compromised",
+      "Personal data of app users exposed"
+    ],
+    "published": "2026-12-24T14:00:43+00:00",
+    "seen": "2026-12-25",
+    "promoted": false
+  },
+  {
+    "id": "6abdb8",
+    "feed_name": "BleepingComputer",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "summary": "PaperCut, a printing software company, is alerting users to zero-day attacks targeting its NG and MF servers. Hackers are leveraging AI tools to exploit complex vulnerability chains in internet-facing servers.",
+    "bullets": [
+      "PaperCut NG/MF servers are under attack.",
+      "Zero-day vulnerabilities are being exploited.",
+      "Hackers are using AI tools in attacks.",
+      "Attacks target internet-facing servers."
+    ],
+    "published": "2026-12-24T13:02:50+00:00",
+    "seen": "2026-12-25",
+    "promoted": false
+  },
+  {
+    "id": "27fb75",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "summary": "Microsoft has released mitigations for a security flaw affecting the Windows Server Message Block (SMB) protocol. This unpatched vulnerability allows attackers to gain unauthorized access to shared files, enabling them to read, modify, or delete data without proper credentials.",
+    "bullets": [
+      "Unpatched Windows SMB flaw disclosed",
+      "Attackers can access shared files without credentials",
+      "Allows reading, modifying, or deleting files",
+      "Microsoft provides mitigations"
+    ],
+    "published": "2026-12-24T10:50:25+00:00",
+    "seen": "2026-12-25",
+    "promoted": false
+  },
+  {
+    "id": "0f1867",
+    "feed_name": "BleepingComputer",
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+    "summary": "MongoDB has issued a warning about a critical vulnerability affecting Ops Manager. This flaw could allow attackers to reset the Global Owner account password. Successful exploitation would grant attackers full administrative privileges.",
+    "bullets": [
+      "Critical MongoDB Ops Manager vulnerability",
+      "Allows admin password reset",
+      "Gains Global Owner account access",
+      "Leads to full admin privileges"
+    ],
+    "published": "2026-12-24T09:49:51+00:00",
+    "seen": "2026-12-25",
+    "promoted": false
+  },
+  {
+    "id": "dd9eda",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Automations cron trigger and more in Copilot for JetBrains",
+    "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+    "summary": "GitHub Copilot for JetBrains has new features including inline chat handoff and improved scheduling options for automations. The update also introduces more ways to initiate remote sessions and adds support for MCP elicitation.",
+    "bullets": [
+      "Inline chat handoff",
+      "More automation scheduling options (cron trigger)",
+      "New remote session initiation methods",
+      "MCP elicitation support"
+    ],
+    "published": "2026-12-24T19:35:18+00:00",
+    "seen": "2026-12-25",
+    "promoted": false
   }
 ]

@@ -5504,5 +5504,68 @@
     "published": "2026-12-25T15:21:32+00:00",
     "seen": "2026-12-26",
     "promoted": false
+  },
+  {
+    "id": "4eab40",
+    "feed_name": "BleepingComputer",
+    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "summary": "Orlando Health experienced IT system disruptions due to an AI-powered cyberattack. The attack, identified as ARTEX, forced the healthcare organization to take systems offline.",
+    "bullets": [
+      "Orlando Health impacted by cyberattack",
+      "ARTEX AI-powered attack confirmed",
+      "IT systems taken offline"
+    ],
+    "published": "2026-12-26T16:49:38+00:00",
+    "seen": "2026-12-27",
+    "promoted": false
+  },
+  {
+    "id": "7139de",
+    "feed_name": "BleepingComputer",
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "summary": "Coinbase has confirmed a Christmas Day exploit where threat actors stole corporate funds. This follows reports of over $86 million in suspicious cryptocurrency withdrawals from the platform.",
+    "bullets": [
+      "Coinbase Christmas Day exploit confirmed",
+      "Corporate funds stolen",
+      "Reports of $86M+ in suspicious withdrawals"
+    ],
+    "published": "2026-12-26T15:32:34+00:00",
+    "seen": "2026-12-27",
+    "promoted": false
+  },
+  {
+    "id": "c16b5a",
+    "feed_name": "BleepingComputer",
+    "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "summary": "Kali Linux has released its final update of the year, version 2026.4. This release includes five new hacking tools and the GNOME 51 desktop environment. It also features security updates and enhanced NetHunter support for smartwatches.",
+    "bullets": [
+      "Kali Linux 2026.4 released",
+      "Includes 5 new hacking tools",
+      "Features GNOME 51 desktop environment",
+      "Security updates included",
+      "Improved NetHunter for smartwatches"
+    ],
+    "published": "2026-12-26T14:31:40+00:00",
+    "seen": "2026-12-27",
+    "promoted": false
+  },
+  {
+    "id": "62e920",
+    "feed_name": "GitHub Changelog - Supply Chain Security",
+    "title": "Secret scanning adds Anthropic and Baseten detectors",
+    "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+    "summary": "GitHub's secret scanning now detects secrets for Anthropic and Baseten. This update expands the types of sensitive information that can be automatically identified and flagged.",
+    "bullets": [
+      "Secret scanning updated.",
+      "Adds Anthropic detectors.",
+      "Adds Baseten detectors.",
+      "Expands detection coverage."
+    ],
+    "published": "2026-12-26T20:43:11+00:00",
+    "seen": "2026-12-27",
+    "promoted": false
   }
 ]

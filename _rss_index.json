@@ -5597,5 +5597,148 @@
     "published": "2026-12-27T15:37:46+00:00",
     "seen": "2026-12-28",
     "promoted": false
+  },
+  {
+    "id": "c84e67",
+    "feed_name": "GitHub Security Lab",
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "summary": "GitHub is re-architecting its DNS infrastructure to create a simpler and more resilient system. This effort aims to address challenges in identifying root causes of DNS lookup failures.",
+    "bullets": [
+      "Re-architecting GitHub's DNS",
+      "Building a simpler DNS stack",
+      "Building a more resilient DNS stack",
+      "Addressing DNS lookup failure causes"
+    ],
+    "published": "2026-12-28T16:00:00+00:00",
+    "seen": "2026-12-29",
+    "promoted": false
+  },
+  {
+    "id": "c6b782",
+    "feed_name": "BleepingComputer",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "summary": "Japan's Digital Agency announced a cybersecurity incident where government systems were accessed without authorization. This breach could have exposed the personal data of up to 300,000 individuals. In response, some online services have been suspended.",
+    "bullets": [
+      "Japan's Digital Agency reports a breach.",
+      "Unauthorized access to government systems.",
+      "Potentially exposed 300,000 people's data.",
+      "Some online services suspended."
+    ],
+    "published": "2026-12-28T22:51:08+00:00",
+    "seen": "2026-12-29",
+    "promoted": false
+  },
+  {
+    "id": "18adaa",
+    "feed_name": "BleepingComputer",
+    "title": "Blackboard confirms security breach behind global LMS outage",
+    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "summary": "Blackboard experienced a global Learning Management System (LMS) outage. The company has confirmed that the outage was caused by a security breach that affected some of their customer environments.",
+    "bullets": [
+      "Blackboard LMS outage confirmed.",
+      "Cause: Security breach.",
+      "Affected: Some customer environments."
+    ],
+    "published": "2026-12-28T21:37:41+00:00",
+    "seen": "2026-12-29",
+    "promoted": false
+  },
+  {
+    "id": "a202cc",
+    "feed_name": "BleepingComputer",
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "summary": "Self-hosted HaloPSA platforms are being targeted by hackers exploiting a critical zero-day vulnerability. The exploit code is now publicly available, putting unpatched systems at risk. HaloPSA is advising affected users to take their platforms offline.",
+    "bullets": [
+      "HaloPSA self-hosted platforms under attack",
+      "Exploiting critical zero-day vulnerability",
+      "Exploit code is publicly available",
+      "Unpatched systems are vulnerable",
+      "Users advised to go offline"
+    ],
+    "published": "2026-12-28T19:59:35+00:00",
+    "seen": "2026-12-29",
+    "promoted": false
+  },
+  {
+    "id": "26bdf6",
+    "feed_name": "BleepingComputer",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "summary": "AI company Mistral AI has reported a security breach. Attackers gained access to their Vibe sandboxes in early November. The company is advising customers to rotate their credentials.",
+    "bullets": [
+      "Mistral AI security breach disclosed",
+      "Attackers accessed Vibe sandboxes",
+      "Breach occurred in early November",
+      "Users advised to rotate credentials"
+    ],
+    "published": "2026-12-28T15:45:22+00:00",
+    "seen": "2026-12-29",
+    "promoted": false
+  },
+  {
+    "id": "b97ad3",
+    "feed_name": "BleepingComputer",
+    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "summary": "Anthropic has disabled a device-fingerprinting feature in its Claude Desktop application following privacy concerns. A researcher discovered a data-collection module named Umber Finch within the app.",
+    "bullets": [
+      "Anthropic removes Claude Desktop system scanner",
+      "Privacy backlash over data collection",
+      "Umber Finch module identified",
+      "Feature disabled on Windows and macOS"
+    ],
+    "published": "2026-12-28T15:23:54+00:00",
+    "seen": "2026-12-29",
+    "promoted": false
+  },
+  {
+    "id": "3c772d",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft to disable Exchange Online basic auth by default in January",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "summary": "Microsoft will disable SMTP basic authentication for Exchange Online by default starting in January 2027. This change affects how some applications connect to Exchange Online.",
+    "bullets": [
+      "Exchange Online basic auth disabled by default",
+      "Starting January 2027",
+      "Impacts SMTP basic authentication",
+      "Microsoft issuing customer warnings"
+    ],
+    "published": "2026-12-28T14:39:18+00:00",
+    "seen": "2026-12-29",
+    "promoted": false
+  },
+  {
+    "id": "ea4d21",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft Teams now lets admins block custom file extensions",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "summary": "Microsoft Teams is introducing a new feature for administrators. This feature allows them to block specific file extensions that are often linked to security threats.",
+    "bullets": [
+      "Teams admins can now block file extensions.",
+      "Feature targets security threat file types.",
+      "Admins can customize blocked extensions."
+    ],
+    "published": "2026-12-28T13:28:56+00:00",
+    "seen": "2026-12-29",
+    "promoted": false
+  },
+  {
+    "id": "a5597d",
+    "feed_name": "BleepingComputer",
+    "title": "Academic publishing giant Springer Nature hit by cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "summary": "Academic publishing company Springer Nature experienced a cyberattack that was detected on Christmas Eve. In response, the company has taken some of its systems and digital platforms offline for investigation.",
+    "bullets": [
+      "Springer Nature hit by cyberattack",
+      "Attack detected Christmas Eve",
+      "Systems and platforms offline",
+      "Investigation underway"
+    ],
+    "published": "2026-12-28T12:23:41+00:00",
+    "seen": "2026-12-29",
+    "promoted": false
   }
 ]

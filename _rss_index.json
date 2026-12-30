@@ -5740,5 +5740,179 @@
     "published": "2026-12-28T12:23:41+00:00",
     "seen": "2026-12-29",
     "promoted": false
+  },
+  {
+    "id": "376c6c",
+    "feed_name": "GitHub Security Lab",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "summary": "This item features an interview with Niels Provos, co-creator of bcrypt. He discusses topics including writing crypto code, honeypots, securing AI agents, and anticipating potential security failures.",
+    "bullets": [
+      "Interview with Niels Provos (bcrypt co-creator)",
+      "Topics: crypto code, honeypots",
+      "Focus on AI agent security",
+      "Discusses anticipating security failures",
+      "Mention of Google Safe Browsing and 'the forge'"
+    ],
+    "published": "2026-12-29T16:00:00+00:00",
+    "seen": "2026-12-30",
+    "promoted": false
+  },
+  {
+    "id": "a6403c",
+    "feed_name": "Krebs on Security",
+    "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "summary": "KrebsOnSecurity.com is celebrating its 17th anniversary. Despite publishing fewer stories this year, the blog saw record readership, thanks to its audience including long-time readers, newcomers, and critics.",
+    "bullets": [
+      "KrebsOnSecurity.com turns 17.",
+      "Tumultuous year tested security knowledge.",
+      "Record readership despite fewer stories in 2026.",
+      "Thanks to all readers."
+    ],
+    "published": "2026-12-29T23:17:21+00:00",
+    "seen": "2026-12-30",
+    "promoted": false
+  },
+  {
+    "id": "b4a470",
+    "feed_name": "BleepingComputer",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "summary": "PaperCut released urgent patches for its NG and MF print management software. The updates address seven security vulnerabilities. Some of these flaws were actively exploited in attacks targeting internet-facing servers.",
+    "bullets": [
+      "PaperCut NG and MF patched",
+      "Seven vulnerabilities fixed",
+      "Some flaws were zero-days",
+      "Attacks targeted internet-exposed servers"
+    ],
+    "published": "2026-12-29T20:36:45+00:00",
+    "seen": "2026-12-30",
+    "promoted": false
+  },
+  {
+    "id": "50ff8f",
+    "feed_name": "BleepingComputer",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "summary": "A critical Remote Code Execution (RCE) vulnerability, CVE-2026-81735, has been discovered in ByteDance's open-source AI agent, UI-TARS. Attackers are actively exploiting this flaw to run commands without needing authentication.",
+    "bullets": [
+      "Critical RCE flaw in ByteDance's UI-TARS AI agent",
+      "CVE-2026-81735 exploited in attacks",
+      "Allows unauthenticated command execution"
+    ],
+    "published": "2026-12-29T19:17:32+00:00",
+    "seen": "2026-12-30",
+    "promoted": false
+  },
+  {
+    "id": "3e397f",
+    "feed_name": "BleepingComputer",
+    "title": "Wyoming declares state of emergency after flood of cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "summary": "Wyoming has declared a state of emergency due to numerous cyberattacks. The most recent attacks targeted government systems this month, prompting the declaration.",
+    "bullets": [
+      "Wyoming state of emergency declared",
+      "Due to multiple cyberattacks",
+      "Recent attacks hit government systems"
+    ],
+    "published": "2026-12-29T16:32:43+00:00",
+    "seen": "2026-12-30",
+    "promoted": false
+  },
+  {
+    "id": "b90e21",
+    "feed_name": "BleepingComputer",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "summary": "Google has confirmed a cybersecurity breach where hackers accessed a cloud testing environment. The attackers stole code from two of its Gemini artificial intelligence models. The breach targeted a specific testing environment.",
+    "bullets": [
+      "Hackers breached Google's cloud testing environment.",
+      "Code stolen from Gemini AI models.",
+      "Incident confirmed by Google.",
+      "Targeted AI model code."
+    ],
+    "published": "2026-12-29T15:00:16+00:00",
+    "seen": "2026-12-30",
+    "promoted": false
+  },
+  {
+    "id": "9aa068",
+    "feed_name": "BleepingComputer",
+    "title": "Hidden Claude Code data collector used on less than 10% of users",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "summary": "Anthropic has removed a hidden data collection feature from Claude Desktop. This mechanism, which performed device fingerprinting, was used on a small percentage of users. All data collected by this feature is being deleted.",
+    "bullets": [
+      "Anthropic removed device-fingerprinting mechanism",
+      "Mechanism was in Claude Desktop",
+      "Used on less than 10% of users",
+      "All collected data is being deleted"
+    ],
+    "published": "2026-12-29T14:43:10+00:00",
+    "seen": "2026-12-30",
+    "promoted": false
+  },
+  {
+    "id": "9abb75",
+    "feed_name": "BleepingComputer",
+    "title": "Red Hat takes Ansible Galaxy offline following security breach",
+    "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "summary": "Red Hat has taken its Ansible Galaxy community hub offline due to a security breach. The company is currently investigating the incident, which was reported by cybersecurity firm Lava.",
+    "bullets": [
+      "Ansible Galaxy offline",
+      "Investigating security breach",
+      "Lava reported incident"
+    ],
+    "published": "2026-12-29T12:28:42+00:00",
+    "seen": "2026-12-30",
+    "promoted": false
+  },
+  {
+    "id": "010c95",
+    "feed_name": "BleepingComputer",
+    "title": "Microsoft Defender fails to block malicious sites on iPhones",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+    "summary": "Microsoft Defender for Endpoint Web Protection is failing to block malicious websites on iPhones. Users who updated to iOS 27 can still access sites that IT teams have blocked.",
+    "bullets": [
+      "Microsoft Defender issue on iPhones",
+      "iOS 27 affected",
+      "Malicious sites not blocked",
+      "Web Protection failure"
+    ],
+    "published": "2026-12-29T10:56:50+00:00",
+    "seen": "2026-12-30",
+    "promoted": false
+  },
+  {
+    "id": "ff2e8f",
+    "feed_name": "BleepingComputer",
+    "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+    "summary": "CISA has confirmed that a SonicWall authentication bypass vulnerability, recently patched, is actively being exploited. Federal agencies have been instructed to secure their systems by Thursday.",
+    "bullets": [
+      "CISA confirms SonicWall auth bypass exploitation",
+      "Recently patched vulnerability",
+      "Active attacks observed",
+      "Federal agencies given deadline"
+    ],
+    "published": "2026-12-29T09:16:32+00:00",
+    "seen": "2026-12-30",
+    "promoted": false
+  },
+  {
+    "id": "04e6f5",
+    "feed_name": "BleepingComputer",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "summary": "Citrix announced a data breach affecting its Endpoint Management cloud service. Attackers gained access on Christmas Eve and stole sensitive information such as credentials and API keys. The company is advising customers to rotate their credentials.",
+    "bullets": [
+      "Citrix Endpoint Management cloud service breached",
+      "Breach occurred on Christmas Eve",
+      "Credentials and API keys stolen",
+      "Customers urged to rotate credentials"
+    ],
+    "published": "2026-12-29T08:14:58+00:00",
+    "seen": "2026-12-30",
+    "promoted": false
   }
 ]

@@ -5914,5 +5914,153 @@
     "published": "2026-12-29T08:14:58+00:00",
     "seen": "2026-12-30",
     "promoted": false
+  },
+  {
+    "id": "832e0f",
+    "feed_name": "GitHub Security Lab",
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+    "summary": "This post highlights popular GitHub Blog articles from 2026. The content focuses on topics such as coding agents, automation, and the inner workings of Git. It aims to revisit stories that readers engaged with for building with agents and automating tasks.",
+    "bullets": [
+      "Top GitHub Blog posts of 2026",
+      "Focus on coding agents",
+      "Explores automation",
+      "Covers Git internals",
+      "Reader favorites for building and automation"
+    ],
+    "published": "2026-12-30T16:00:00+00:00",
+    "seen": "2026-12-31",
+    "promoted": false
+  },
+  {
+    "id": "8df0c9",
+    "feed_name": "BleepingComputer",
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "summary": "The NSA has confirmed that new AI-driven mathematical discoveries have created weaknesses in widely used encryption algorithms. This includes elliptic curve cryptography, which is vital for securing web traffic, software, and remote logins.",
+    "bullets": [
+      "NSA confirms ECC, DSA, Diffie-Hellman weaknesses",
+      "AI labs made new mathematical discoveries",
+      "Encryption algorithms put at risk",
+      "Affects web traffic security",
+      "Impacts software and remote logins"
+    ],
+    "published": "2026-12-30T22:47:28+00:00",
+    "seen": "2026-12-31",
+    "promoted": false
+  },
+  {
+    "id": "20bd52",
+    "feed_name": "BleepingComputer",
+    "title": "Princess Cruises phishing emails use real customer booking data",
+    "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+    "summary": "Princess Cruises customers are being targeted by a phishing campaign. The scam emails use real booking data and company emails to appear legitimate. The goal is to trick recipients into divulging their credit card information.",
+    "bullets": [
+      "Princess Cruises phishing campaign identified",
+      "Uses real customer booking data",
+      "Emails appear to be from Princess Cruises",
+      "Aims to steal credit card information"
+    ],
+    "published": "2026-12-30T16:31:42+00:00",
+    "seen": "2026-12-31",
+    "promoted": false
+  },
+  {
+    "id": "534e27",
+    "feed_name": "BleepingComputer",
+    "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+    "summary": "Hackers using SynkLoader malware in fake IT support scams exfiltrated over 43GB of data from a single organization rapidly. The data transfer to the cloud took approximately 80 minutes.",
+    "bullets": [
+      "Fake IT support scams used for data theft.",
+      "SynkLoader malware involved.",
+      "44 GB of data exfiltrated.",
+      "Transfer took 80 minutes.",
+      "Data moved to the cloud."
+    ],
+    "published": "2026-12-30T15:26:18+00:00",
+    "seen": "2026-12-31",
+    "promoted": false
+  },
+  {
+    "id": "81b408",
+    "feed_name": "BleepingComputer",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+    "summary": "The Apache Software Foundation (ASF) has revealed a security breach. Attackers accessed internal systems and backups during an incident in early December. The foundation has since reset credentials.",
+    "bullets": [
+      "ASF discloses breach",
+      "Attackers accessed internal systems",
+      "Backups were accessed",
+      "Incident occurred in early December",
+      "Credentials reset"
+    ],
+    "published": "2026-12-30T13:58:29+00:00",
+    "seen": "2026-12-31",
+    "promoted": false
+  },
+  {
+    "id": "06a675",
+    "feed_name": "BleepingComputer",
+    "title": "Webinar: Why protecting passwords is no longer enough",
+    "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+    "summary": "A webinar will discuss how attackers can compromise corporate accounts without stealing passwords. The session, co-hosted with Nord Security, will cover browser-based attacks and the security weaknesses they exploit.",
+    "bullets": [
+      "Webinar on protecting corporate accounts",
+      "Focus on browser-based attacks",
+      "Beyond password protection",
+      "Exposes security blind spots"
+    ],
+    "published": "2026-12-30T13:10:18+00:00",
+    "seen": "2026-12-31",
+    "promoted": false
+  },
+  {
+    "id": "1ce9c6",
+    "feed_name": "BleepingComputer",
+    "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "summary": "A severe 26-year-old vulnerability in the GNU C Library (glibc) has been discovered. This flaw allows local attackers with low privileges to gain administrative (root) access on most Linux distributions.",
+    "bullets": [
+      "26-year-old Linux glibc flaw identified",
+      "Local privilege escalation vulnerability",
+      "Grants root access",
+      "Affects default installations of major distros"
+    ],
+    "published": "2026-12-30T12:51:52+00:00",
+    "seen": "2026-12-31",
+    "promoted": false
+  },
+  {
+    "id": "17ad2f",
+    "feed_name": "BleepingComputer",
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+    "summary": "Coinbase has reported a crypto theft incident that occurred on Christmas Day. The exchange states that no customer funds were affected by this security breach.",
+    "bullets": [
+      "Coinbase experienced a theft incident.",
+      "Incident occurred on Christmas Day.",
+      "No customer funds were stolen."
+    ],
+    "published": "2026-12-30T09:16:32+00:00",
+    "seen": "2026-12-31",
+    "promoted": false
+  },
+  {
+    "id": "dfe1a8",
+    "feed_name": "BleepingComputer",
+    "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+    "summary": "A newly disclosed 12-year-old Linux kernel flaw, named BunkerBuster, allows remote attackers to bypass IPv6 firewall rules. This vulnerability can grant access to restricted network services such as SSH, even when firewalls are configured to block external connections.",
+    "bullets": [
+      "Linux kernel flaw: BunkerBuster",
+      "Bypasses IPv6 firewall rules",
+      "Allows access to restricted services (e.g., SSH)",
+      "Remote attackers can exploit",
+      "Flaw is 12 years old"
+    ],
+    "published": "2026-12-30T08:14:11+00:00",
+    "seen": "2026-12-31",
+    "promoted": false
   }
 ]

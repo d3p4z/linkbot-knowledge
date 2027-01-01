@@ -6062,5 +6062,84 @@
     "published": "2026-12-30T08:14:11+00:00",
     "seen": "2026-12-31",
     "promoted": false
+  },
+  {
+    "id": "6ee9ca",
+    "feed_name": "BleepingComputer",
+    "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "summary": "Virginia Governor Abigail Spanberger has declared a state of emergency due to increasing cyberattacks targeting state agencies. These escalating threats are reportedly fueled by artificial intelligence.",
+    "bullets": [
+      "Virginia state of emergency declared",
+      "Targeting state agencies",
+      "AI-powered cyberattacks",
+      "Escalating threat"
+    ],
+    "published": "2026-12-31T20:56:54+00:00",
+    "seen": "2027-01-01",
+    "promoted": false
+  },
+  {
+    "id": "543b93",
+    "feed_name": "BleepingComputer",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "summary": "Anthropic has confirmed it was targeted by unsuccessful cyberattacks. These attacks occurred around the same time hackers breached Google and stole code from its Gemini AI models.",
+    "bullets": [
+      "Anthropic targeted by cyberattacks",
+      "Attacks were unsuccessful",
+      "Coincided with Google AI breach",
+      "Hackers stole Gemini AI code"
+    ],
+    "published": "2026-12-31T16:14:11+00:00",
+    "seen": "2027-01-01",
+    "promoted": false
+  },
+  {
+    "id": "12909d",
+    "feed_name": "BleepingComputer",
+    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "summary": "Vail Resorts experienced a data breach affecting nearly 9 million guests. Personal information, including email addresses, was stolen and subsequently published by the Inception extortion gang.",
+    "bullets": [
+      "Vail Resorts data breach",
+      "8.9 million guests impacted",
+      "Email addresses leaked",
+      "Inception extortion gang claimed responsibility"
+    ],
+    "published": "2026-12-31T15:49:47+00:00",
+    "seen": "2027-01-01",
+    "promoted": false
+  },
+  {
+    "id": "4b4aab",
+    "feed_name": "BleepingComputer",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "summary": "Zoho has reported a data breach resulting from hackers compromising the work accounts of two employees. The attackers utilized a social engineering attack to gain access.",
+    "bullets": [
+      "Zoho data breach confirmed",
+      "Hackers compromised employee accounts",
+      "Social engineering attack used"
+    ],
+    "published": "2026-12-31T14:45:30+00:00",
+    "seen": "2027-01-01",
+    "promoted": false
+  },
+  {
+    "id": "31df50",
+    "feed_name": "BleepingComputer",
+    "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+    "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "summary": "A new flaw has been found in the Vim text editor that affects Linux and macOS. Opening specially crafted text files with Vim can lead to arbitrary command execution on the system.",
+    "bullets": [
+      "Vim text editor vulnerability discovered.",
+      "Affects Linux and Unix-like systems.",
+      "Allows command execution via crafted files.",
+      "Exploitable when opening specific files."
+    ],
+    "published": "2026-12-31T08:15:23+00:00",
+    "seen": "2027-01-01",
+    "promoted": false
   }
 ]

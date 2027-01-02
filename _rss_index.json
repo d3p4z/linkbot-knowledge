@@ -4896,5 +4896,554 @@
     "published": "2027-01-01T13:31:39+00:00",
     "seen": "2027-01-02",
     "promoted": false
+  },
+  {
+    "id": "c09e41",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #355 - Cyber Chaos Monkey, Offsec Harness Index, Top 10 AWS Security Research of 2026",
+    "url": "https://tldrsec.com/p/tldr-sec-355",
+    "summary": "This item covers a range of cybersecurity topics including an AI agent system at Shopify that performs continuous attacks on its production infrastructure. It also mentions an index of open-source offensive AI agent harnesses and highlights top AWS security research from 2026.",
+    "bullets": [
+      "Shopify's AI agent attacking production infra",
+      "Open-source offensive AI agent harnesses",
+      "Top AWS security research of 2026"
+    ],
+    "published": "2026-11-19T15:30:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "e18afd",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #354 - ARTEX & Agentic Hacking in the Wild, The Patchless Window, Backporting Security Fixes",
+    "url": "https://tldrsec.com/p/tldr-sec-354",
+    "summary": "This item discusses ARTEX and agentic hacking threats seen in the wild. It also covers the security challenges posed by the delay between a patch release and its implementation by defenders. Finally, it touches on security fixes that might be missing from stable software releases.",
+    "bullets": [
+      "ARTEX and agentic hacking in the wild.",
+      "The gap between patch release and defender response.",
+      "Stable releases may lack many security patches."
+    ],
+    "published": "2026-11-12T15:30:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "a18e01",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #352 - Unprompted Slides, AWS AI Post-compromise Trends, Malicious LLM API Routers",
+    "url": "https://tldrsec.com/p/tldr-sec-352",
+    "summary": "This item covers security topics including patching binary vulnerabilities and finding cloud vulnerabilities. It also discusses trends in AWS AI compromise, specifically how different models handle AWS credentials and how malicious LLM API routers steal credentials and inject code.",
+    "bullets": [
+      "Patching binary vulns",
+      "Cloud vuln discovery",
+      "AWS AI post-compromise trends",
+      "LLM API routers stealing creds",
+      "Malicious code injection via LLM routers"
+    ],
+    "published": "2026-10-29T14:30:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "13795c",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #351 - PHP2Shell, Autopatching Skills, AWS Pathrunner",
+    "url": "https://tldrsec.com/p/tldr-sec-351",
+    "summary": "This feed item covers three security topics. It discusses experiences with PHP2Shell and related resources. It also highlights two new open-source skills from Trail of Bits and a tool for automating AWS IAM privilege escalation exploitation.",
+    "bullets": [
+      "PHP2Shell experience",
+      "Trail of Bits OSS skills",
+      "AWS IAM privilege escalation automation"
+    ],
+    "published": "2026-10-22T14:30:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "6e75fc",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #350 - Reverse Engineer Anything, Tracking AI-integrated Malware, Test-driving Jev",
+    "url": "https://tldrsec.com/p/tldr-sec-350",
+    "summary": "This item discusses a new open-source tool that uses natural language for reverse engineering binaries and applications. It also covers a new malware hunting toolkit from Cisco Talos and a test of Jev for identity resolution.",
+    "bullets": [
+      "OSS tool for reverse engineering with natural language.",
+      "Cisco Talos hunting toolkit.",
+      "Testing Jev for identity resolution."
+    ],
+    "published": "2026-10-15T14:30:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "6f785a",
+    "feed_name": "tl;dr sec",
+    "title": "[tl;dr sec] #349 - Vulns & Exploits in the AI Era, Package Manager Sandboxing, Testing AI Sandboxes",
+    "url": "https://tldrsec.com/p/tldr-sec-349",
+    "summary": "This item discusses current trends in AI vulnerabilities and exploits. It also covers how package managers approach sandboxing and the testing of AI sandboxes, specifically mentioning Vercel and Perplexity.",
+    "bullets": [
+      "AI vulns & exploits trends",
+      "Package manager sandboxing",
+      "Testing AI sandboxes (Vercel, Perplexity)"
+    ],
+    "published": "2026-10-08T14:30:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "8c1700",
+    "feed_name": "PortSwigger Research",
+    "title": "HyperText Mischief Language",
+    "url": "https://portswigger.net/research/hypertext-mischief-language",
+    "summary": "This post details attacks against fifteen popular HTML sanitizers. The author explains how they exploited vulnerabilities by manipulating native DOM functions and overflowing HTML entities. The goal was to cause the sanitizers to fail.",
+    "bullets": [
+      "Attacks on 15 popular HTML sanitizers",
+      "Exploiting DOM function manipulation",
+      "Causing sanitizer failures via HTML entity overflow"
+    ],
+    "published": "2026-12-02T14:30:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "c18fb7",
+    "feed_name": "PortSwigger Research",
+    "title": "The bug bounty website that tried to hack me",
+    "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
+    "summary": "A bug bounty hunter with over a decade of experience reports an unusual incident. For the first time in their career, a website they were testing as part of a bug bounty program allegedly attempted to hack them in return.",
+    "bullets": [
+      "Bug bounty hunter's experience since 2008",
+      "Claims a website tried to hack them back",
+      "This is a first-time occurrence for the hunter",
+      "Incident happened during a bug bounty review"
+    ],
+    "published": "2026-11-30T15:41:06+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "958840",
+    "feed_name": "PortSwigger Research",
+    "title": "Achieving the impossible: XSS in innerHTML without equals",
+    "url": "https://portswigger.net/research/achieving-the-impossible-xss-in-innerhtml-without-equals",
+    "summary": "This post introduces Masato Kinugawa, a web security researcher. He will be discussing how to achieve cross-site scripting (XSS) in innerHTML without using an equals sign.",
+    "bullets": [
+      "Guest post by Masato Kinugawa",
+      "Web security researcher",
+      "Topic: XSS in innerHTML",
+      "Focus: Exploiting without an equals sign"
+    ],
+    "published": "2026-11-18T14:39:45+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "6e666e",
+    "feed_name": "PortSwigger Research",
+    "title": "Blind trust: stealing credentials through CSP",
+    "url": "https://portswigger.net/research/blind-trust-stealing-credentials-through-csp",
+    "summary": "This item discusses a vulnerability where Content Security Policy (CSP) can be bypassed to steal credentials. While CSP typically prevents attacks, a misconfiguration allowing a trusted domain can lead to exploitation.",
+    "bullets": [
+      "CSP bypass allows credential theft",
+      "Exploits misconfigured allow-listed domains",
+      "CSP is usually a defense against HTML injection/XSS"
+    ],
+    "published": "2026-11-11T14:26:01+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "dea192",
+    "feed_name": "PortSwigger Research",
+    "title": "Making HTTP header injection critical with one prompt",
+    "url": "https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt",
+    "summary": "A new scan check has been introduced that allows HTTP header injection to be escalated to a CRLF-Powered Desync. This can be exploited with a single prompt to redirect random users to a collaborator's server.",
+    "bullets": [
+      "New scan check for HTTP header injection.",
+      "Escalates to CRLF-Powered Desync.",
+      "Exploitable with a single prompt.",
+      "Redirects random users to a collaborator."
+    ],
+    "published": "2026-11-04T15:12:29+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "b52ab9",
+    "feed_name": "Google Project Zero",
+    "title": "VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?",
+    "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+    "summary": "This post details research into Oracle VirtualBox's process hardening mechanisms on Windows. It revisits and expands on previous findings from 2017 and 2020, identifying new bypasses and a broken fix related to Windows updates.",
+    "bullets": [
+      "VirtualBox process hardening on Windows investigated.",
+      "Previous bypasses from 2017 and 2020 reviewed.",
+      "Three new bypasses for protected processes found.",
+      "A broken fix for a 2020 bypass discovered.",
+      "Issues relate to kernel driver access and COM runtime."
+    ],
+    "published": "2026-11-23T08:00:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "bd2f75",
+    "feed_name": "Google Project Zero",
+    "title": "Policy and Disclosure: 2026 Edition",
+    "url": "https://projectzero.google/2026/11/disclosure-policy.html",
+    "summary": "Project Zero is updating its vulnerability disclosure policy due to the increasing risk from AI-assisted vulnerability discovery. The previous 90+30 day timeline is no longer sufficient to protect users from faster exploitation.",
+    "bullets": [
+      "Project Zero policy update (2026 Edition)",
+      "Previous policy: 90 days remediation + 30 days soak time",
+      "AI increases speed of vulnerability discovery/exploitation",
+      "Higher immediate risk to users",
+      "Need for faster vendor remediation"
+    ],
+    "published": "2026-11-13T08:00:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "4b134c",
+    "feed_name": "Google Project Zero",
+    "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
+    "url": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
+    "summary": "A comparison of two Google tools, Fuzzilli (fuzzer) and BigSleep (AI/LLM), for finding JavaScript engine vulnerabilities in Chrome's V8 engine showed BigSleep found more bugs over six months. However, a significant portion of vulnerabilities were only discoverable by one method, suggesting both fuzzing and AI analysis are complementary and recommended for vendors.",
+    "bullets": [
+      "Fuzzilli (fuzzer) vs. BigSleep (AI) for V8 engine bugs",
+      "BigSleep found more vulnerabilities in the last 6 months",
+      "Significant overlap, but many bugs unique to each method",
+      "Fuzzing and AI are complementary approaches",
+      "Vendors should use both for maximum vulnerability discovery"
+    ],
+    "published": "2026-10-27T07:00:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "df64f3",
+    "feed_name": "Google Project Zero",
+    "title": "How to fix a bug in a fix",
+    "url": "https://projectzero.google/2026/10/emergency-patching.html",
+    "summary": "This post discusses systems vendors can use to fix vulnerabilities faster than their normal update process, especially when immediate user harm is a concern. It aims to provide a reference for vendors to implement or improve such systems and encourage proactive planning for urgent fixes.",
+    "bullets": [
+      "Faster vulnerability fixes for vendors",
+      "Addresses urgent user harm",
+      "Overview of existing vendor systems",
+      "Guidance for implementation/enhancement",
+      "Encourages pre-incident planning"
+    ],
+    "published": "2026-10-06T07:00:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "aeff1d",
+    "feed_name": "Google Project Zero",
+    "title": "Windows Exploitation Techniques: Dangling COM Object Registrations",
+    "url": "https://projectzero.google/2026/09/windows-dangling-com.html",
+    "summary": "This post details a privilege escalation vulnerability in Windows, CVE-2026-66804, stemming from an incomplete fix for a previous bug. The issue involves a dangling COM object registration for the CrossDevice COM object.",
+    "bullets": [
+      "Windows privilege escalation bug: CVE-2026-66804",
+      "Incomplete fix for \"Dark Elevator\" (CVE-2026-50343)",
+      "Root cause: Dangling COM object registration",
+      "Affected object: CrossDevice COM",
+      "CLSID: {E9F83CF2-E0C0-4CA7-AF01-E90C70BEF496}"
+    ],
+    "published": "2026-09-21T07:00:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "f8ca6c",
+    "feed_name": "Google Project Zero",
+    "title": "Testing race conditions with memory access tracing and stack-based delay injection",
+    "url": "https://projectzero.google/2026/09/maccconc-race-condition.html",
+    "summary": "This item discusses challenges in testing race conditions, which are security bugs dependent on specific multi-threaded execution interleavings. It covers difficulties in confirming bug candidates, writing reliable regression tests, and enabling fuzzers to discover these bugs effectively.",
+    "bullets": [
+      "Race conditions cause many security bugs.",
+      "Difficult to confirm discovered race bugs.",
+      "Hard to write reliable regression tests for races.",
+      "Fuzzing struggles to trigger race condition interleavings."
+    ],
+    "published": "2026-09-08T07:00:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "1635f6",
+    "feed_name": "Google Project Zero",
+    "title": "A 0-click exploit chain for the Pixel 10: When a Door Closes, a Window Opens",
+    "url": "https://projectzero.google/2026/05/pixel-10-exploit.html",
+    "summary": "Researchers have developed a two-exploit chain to achieve root access on Google Pixel 10 devices from a zero-click context. They adapted a previous exploit for the Pixel 9, updating offsets for the Pixel 10's specific library version. A key challenge was bypassing the Pixel 10's use of RET PAC instead of -fstack-protector, which was overcome by overwriting initialization code.",
+    "bullets": [
+      "Pixel 10 zero-click to root exploit chain developed",
+      "Adapted from a Pixel 9 exploit chain",
+      "Updated offsets for Pixel 10 library",
+      "Bypassed RET PAC protection using initialization code overwrite"
+    ],
+    "published": "2026-05-13T07:00:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "dc2fd5",
+    "feed_name": "Google Project Zero",
+    "title": "On the Effectiveness of Mutational Grammar Fuzzing",
+    "url": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
+    "summary": "This post discusses mutational grammar fuzzing, a technique that uses predefined grammars to mutate samples while maintaining their structure. It notes the technique's effectiveness, particularly when coverage-guided, but also highlights its less obvious flaws. The author plans to introduce these flaws and a simple technique to address them.",
+    "bullets": [
+      "Mutational grammar fuzzing uses grammars to guide mutations.",
+      "Maintains sample structure during mutation.",
+      "Coverage-guided approach saves effective samples.",
+      "Technique has found complex bugs (XSLT, JIT).",
+      "Author identifies flaws in the approach.",
+      "Proposes a simple technique to counter flaws."
+    ],
+    "published": "2026-03-05T08:00:00+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "c60340",
+    "feed_name": "watchTowr Labs",
+    "title": "Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560)",
+    "url": "https://labs.watchtowr.com/barracuda-networks-is-your-new-best-friend-barracuda-email-security-gateway-pre-auth-remote-root-rce-cve-2026-116606-cve-2026-111560/",
+    "summary": "This post discusses vulnerabilities found in Barracuda's Email Security Gateway (ESG). It highlights pre-authentication remote root command execution (RCE) with CVE IDs CVE-2026-116606 and CVE-2026-111560.",
+    "bullets": [
+      "Barracuda Email Security Gateway (ESG) vulnerabilities.",
+      "Pre-authentication Remote Root RCE.",
+      "CVE-2026-116606 and CVE-2026-111560.",
+      "watchTowr Labs blog post."
+    ],
+    "published": "2026-11-05T21:19:58+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "239648",
+    "feed_name": "watchTowr Labs",
+    "title": "Death By A Thousand PaperCuts (PaperCut Pre-Auth RCE Chain and Patch Bypasses WT-2026-0141-0144/CVE-2026-82077/CVE-2026-82078/CVE-2026-81578)",
+    "url": "https://labs.watchtowr.com/death-by-a-thousand-papercuts-papercut-pre-auth-rce-chain-and-patch-bypasses-wt-2026-0141-0144-cve-2026-82077-cve-2026-82078-cve-2026-81578/",
+    "summary": "This item details a chain of pre-authentication Remote Code Execution (RCE) vulnerabilities in PaperCut software. The complexity is noted due to PaperCut bundling multiple vulnerabilities and subsequent patch bypasses under single CVE IDs.",
+    "bullets": [
+      "PaperCut pre-auth RCE vulnerability chain",
+      "Multiple related CVEs and watchTowr IDs",
+      "Patch bypasses also present",
+      "Confusing vulnerability assignment by PaperCut"
+    ],
+    "published": "2026-10-09T17:31:14+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "ebb661",
+    "feed_name": "watchTowr Labs",
+    "title": "You Won’t Hear About These, Even In Myths (Atlassian Jira, Confluence (and more) Pre-Auth Arbitrary File Read CVE-2026-21589)",
+    "url": "https://labs.watchtowr.com/you-wont-hear-about-these-even-in-myths-atlassian-jira-confluence-and-more-pre-auth-arbitrary-file-read-cve-2026-21589/",
+    "summary": "This post discusses a pre-authentication arbitrary file read vulnerability affecting Atlassian Jira and Confluence, identified as CVE-2026-21589. The author expresses frustration with security practices, noting a decline despite 'secure by design' claims.",
+    "bullets": [
+      "CVE-2026-21589: Atlassian Jira/Confluence vulnerability",
+      "Pre-authentication arbitrary file read",
+      "Concerns about declining security practices",
+      "Critique of 'secure by design' approach"
+    ],
+    "published": "2026-10-06T17:01:36+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "08f5f4",
+    "feed_name": "watchTowr Labs",
+    "title": "Here We Go Again (Citrix NetScaler DTLS Preauth Memory Overflow CVE-2026-88772)",
+    "url": "https://labs.watchtowr.com/here-we-go-again-citrix-netscaler-dtls-preauth-memory-overflow-cve-2026-88772/",
+    "summary": "This post discusses a pre-authentication memory overflow vulnerability in Citrix NetScaler, identified as CVE-2026-88772. It appears to be a follow-up to a previous vulnerability (CVE-2026-88771) discussed in a linked article. The research showcases capabilities for preemptive exposure management.",
+    "bullets": [
+      "Citrix NetScaler DTLS Preauth Memory Overflow",
+      "CVE-2026-88772",
+      "Follows up on CVE-2026-88771",
+      "Related to Preemptive Exposure Management"
+    ],
+    "published": "2026-09-29T13:55:35+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "440ccb",
+    "feed_name": "watchTowr Labs",
+    "title": "Oh Look, The Foot Gun Went Off Again (Citrix NetScaler PreAuth Command Injection CVE-2026-88771)",
+    "url": "https://labs.watchtowr.com/oh-look-the-foot-gun-went-off-again-citrix-netscaler-preauth-command-injection-cve-2026-88771/",
+    "summary": "A pre-authentication command injection vulnerability (CVE-2026-88771) has been discovered in Citrix NetScaler. The article expresses frustration that these vulnerabilities seem to become widely known before Citrix is aware of them.",
+    "bullets": [
+      "Citrix NetScaler CVE-2026-88771",
+      "Pre-authentication command injection",
+      "Vulnerability known before vendor awareness",
+      "Second \"foot gun\" incident"
+    ],
+    "published": "2026-09-28T10:55:54+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "6afb3d",
+    "feed_name": "watchTowr Labs",
+    "title": "Is This A Joke? In The Auth Header? (F5 BIG-IP UnAuth Heap-Overflow to RCE CVE-2026-94127)",
+    "url": "https://labs.watchtowr.com/is-this-a-joke-in-the-auth-header-f5-big-ip-unauth-heap-overflow-to-rce-cve-2026-94127/",
+    "summary": "This item discusses a heap overflow vulnerability in F5 BIG-IP, identified as CVE-2026-94127. The vulnerability allows for remote code execution (RCE) and is triggered through the authentication header.",
+    "bullets": [
+      "F5 BIG-IP vulnerability",
+      "CVE-2026-94127",
+      "Unauthenticated Heap-Overflow",
+      "Remote Code Execution (RCE)",
+      "Exploited via Auth Header"
+    ],
+    "published": "2026-09-23T23:19:19+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "383398",
+    "feed_name": "watchTowr Labs",
+    "title": "You’re Back In The Room (Citrix NetScaler Pre-Auth RCE CVE-2026-8452(?))",
+    "url": "https://labs.watchtowr.com/youre-back-in-the-room-citrix-netscaler-pre-auth-rce-cve-2026-8452/",
+    "summary": "This item discusses a potential pre-authentication Remote Code Execution (RCE) vulnerability in Citrix NetScaler, potentially designated CVE-2026-8452. The excerpt uses a metaphor of onboarding at a new job to describe the situation.",
+    "bullets": [
+      "Citrix NetScaler vulnerability",
+      "Pre-authentication RCE",
+      "CVE-2026-8452 (potential)",
+      "Onboarding metaphor used"
+    ],
+    "published": "2026-08-14T07:08:20+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "23edf7",
+    "feed_name": "watchTowr Labs",
+    "title": "It’s 37oC, And All We Can Think About Is ColdFusion (Adobe ColdFusion Security Bulletin APSB26-68 CVE Bonanza)",
+    "url": "https://labs.watchtowr.com/its-37oc-and-all-we-can-think-about-is-coldfusion-adobe-coldfusion-security-bulletin-apsb26-68-cve-bonanza/",
+    "summary": "This post discusses Adobe ColdFusion security vulnerabilities, referencing Adobe ColdFusion Security Bulletin APSB26-68. The author expresses low confidence in the fixes due to the number of vulnerabilities addressed and some not mentioned.",
+    "bullets": [
+      "Adobe ColdFusion security vulnerabilities discussed",
+      "Referenced APSB26-68",
+      "Author lacks confidence in fixes",
+      "Concerns about unmentioned vulnerabilities"
+    ],
+    "published": "2026-07-02T16:38:28+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "14bbe4",
+    "feed_name": "watchTowr Labs",
+    "title": "CitrixBleed To Infinity And Beyond (Citrix NetScaler Pre-Auth Memory Overread CVE-2026-8451)",
+    "url": "https://labs.watchtowr.com/citrixbleed-to-infinity-and-beyond-citrix-netscaler-pre-auth-memory-overread-cve-2026-8451/",
+    "summary": "This item discusses the CitrixBleed vulnerability, identified as CVE-2026-8451. It specifically mentions a pre-authentication memory overread flaw in Citrix NetScaler. The author expresses a sense of predictable recurring issues in the security landscape.",
+    "bullets": [
+      "CitrixBleed vulnerability detailed",
+      "CVE-2026-8451",
+      "Citrix NetScaler pre-auth memory overread",
+      "Recurring security issues"
+    ],
+    "published": "2026-06-30T19:35:58+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "0029ef",
+    "feed_name": "watchTowr Labs",
+    "title": "Enterprise Tech In, Shell Out (Progress Kemp LoadMaster Uninitialized Heap to Pre-Auth RCE CVE-2026-8037)",
+    "url": "https://labs.watchtowr.com/enterprise-tech-in-shell-out-progress-kemp-loadmaster-uninitialized-heap-to-pre-auth-rce-cve-2026-8037/",
+    "summary": "This post details a pre-authentication Remote Code Execution (RCE) vulnerability, CVE-2026-8037, found in Progress Kemp LoadMaster. This load balancer is often deployed at the network edge, making it a potential entry point for attackers.",
+    "bullets": [
+      "Progress Kemp LoadMaster vulnerability",
+      "Pre-auth RCE (CVE-2026-8037)",
+      "Load balancer at network edge",
+      "Potential entry point for attackers"
+    ],
+    "published": "2026-06-29T19:24:54+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "0289ac",
+    "feed_name": "Krebs on Security",
+    "title": "Lawmakers Probe Data Security at ID Verification Firms",
+    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+    "summary": "Lawmakers are investigating ID verification firms due to a data breach at IDScan.net that exposed millions of driver's licenses. A study also found many ID verification kiosk vendors lack transparency in their data handling policies.",
+    "bullets": [
+      "Lawmakers probing ID verification firms' data security.",
+      "IDScan.net breach exposed 153M+ driver's licenses.",
+      "Study: Many kiosk vendors lack data policy transparency.",
+      "Image handling and retention policies unclear."
+    ],
+    "published": "2026-12-02T15:17:48+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "108860",
+    "feed_name": "Krebs on Security",
+    "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+    "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+    "summary": "The CTO of RansomwareHelp.com has been indicted for wire fraud. The company falsely claimed to use advanced tools to restore ransomware-locked data. In reality, they paid attackers for keys and charged victims for nonexistent work.",
+    "bullets": [
+      "RansomwareHelp.com CTO indicted for wire fraud.",
+      "Company claimed advanced recovery methods.",
+      "Actually paid attackers for decryption keys.",
+      "Charged victims for unperformed work.",
+      "FBI sting operation uncovered the scheme."
+    ],
+    "published": "2026-11-21T00:36:39+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "572b72",
+    "feed_name": "Krebs on Security",
+    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+    "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+    "summary": "Attackers exploited Optimizely, a website customization tool, to distribute malware on popular websites. This allowed them to A/B test malicious software, including data-stealing exploits, on visitors to sites like the BBC, CNN, and Zoom.",
+    "bullets": [
+      "Optimizely exploited for malware distribution",
+      "Used to A/B test malware on top websites",
+      "Malware included data-stealing exploits",
+      "Affected major sites like BBC, CNN, Equifax, Ledger, Zoom",
+      "Highlights issues with third-party content security"
+    ],
+    "published": "2026-11-18T02:52:04+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "d32970",
+    "feed_name": "Krebs on Security",
+    "title": "Who Runs the Ransomware Group Qilin?",
+    "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+    "summary": "The ransomware group Qilin has become the most active affiliate program, targeting over 365 organizations recently. Investigations into operational security mistakes suggest the administrator is a 36-year-old man from St. Petersburg, Russia.",
+    "bullets": [
+      "Qilin: world's most active ransomware affiliate",
+      "365+ victim organizations in 3 months",
+      "Admin missteps point to one person",
+      "Suspected admin: 36-year-old male",
+      "Location: St. Petersburg, Russia"
+    ],
+    "published": "2026-11-11T18:06:01+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
+  },
+  {
+    "id": "56e8f2",
+    "feed_name": "Krebs on Security",
+    "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+    "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+    "summary": "Microsoft released its monthly Patch Tuesday updates, fixing nearly 1,100 security vulnerabilities across its Windows operating systems and software. This includes 63 critical flaws, with one being a zero-day vulnerability in Microsoft Outlook. Other major software vendors like Adobe, Apple, Google, and Mozilla also issued important security updates.",
+    "bullets": [
+      "Microsoft Patch Tuesday addresses ~1,100 vulnerabilities",
+      "Includes 63 critical flaws",
+      "Zero-day in Microsoft Outlook fixed",
+      "Updates also from Adobe, Apple, Google, Mozilla"
+    ],
+    "published": "2026-11-10T21:55:03+00:00",
+    "seen": "2027-01-02",
+    "promoted": false
   }
 ]
